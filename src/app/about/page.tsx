@@ -104,7 +104,7 @@ export default function AboutPage() {
                   I began freelancing as an AI Automation specialist, driving immediate, measurable growth for international businesses. But working with those early tools revealed a critical truth: <em className="text-zinc-200">the standard no-code automations and generic AI templates were fundamentally fragile and flawed.</em>
                 </p>
                 <p>
-                  I doubled down on Data Science and Machine Learning to demystify AI from the mathematical ground up. That led to designing novel algorithmic pipelines, authoring peer-reviewed causal research (<strong className="text-white">Dubstrata Causal-FM</strong> on SSRN), and establishing <strong className="text-white">Techfusion Automata</strong>.
+                  I doubled down on Data Science and Machine Learning to demystify AI from the mathematical ground up. That led to designing novel algorithmic pipelines, authoring working papers on SSRN (<strong className="text-white">Dubstrata Causal-FM</strong>, Abstract IDs: 7528238 &amp; 7377639), and establishing <strong className="text-white">Techfusion Automata</strong>.
                 </p>
               </div>
 
@@ -185,12 +185,36 @@ export default function AboutPage() {
                     Techfusion Ventures <ExternalLink className="w-3 h-3 text-zinc-400" />
                   </a>
                   <a 
-                    href="https://www.muzikhuzwayo.xyz" 
+                    href="https://muzikhuzwayo.xyz" 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-300 hover:text-white transition-colors inline-flex items-center gap-1.5"
                   >
                     Personal Site <ExternalLink className="w-3 h-3 text-zinc-400" />
+                  </a>
+                  <a 
+                    href="https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-300 hover:text-white transition-colors inline-flex items-center gap-1.5"
+                  >
+                    LinkedIn <ExternalLink className="w-3 h-3 text-zinc-400" />
+                  </a>
+                  <a 
+                    href="https://github.com/MuzikayiseKhuzwayo" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-300 hover:text-white transition-colors inline-flex items-center gap-1.5"
+                  >
+                    GitHub <ExternalLink className="w-3 h-3 text-zinc-400" />
+                  </a>
+                  <a 
+                    href="https://www.youtube.com/@MuziKhuzwayoSystems" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-300 hover:text-white transition-colors inline-flex items-center gap-1.5"
+                  >
+                    YouTube <ExternalLink className="w-3 h-3 text-zinc-400" />
                   </a>
                   <a 
                     href="https://x.com/3mk4y_" 

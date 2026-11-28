@@ -1,0 +1,81 @@
+{
+  "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-capabilities-v1.json",
+  "version": "2026-11-28",
+  "provider": "Techfusion Alchemy (Techfusion Automata (Pty) Ltd)",
+  "canonical_url": "https://techfusion-alchemy.xyz/#solutions",
+  "core_capabilities": [
+    {
+      "id": "autonomous-sales-lead-pipelines",
+      "name": "Autonomous Sales Lead Pipelines",
+      "target_sla": "Sub-60s automated first-touch outreach target (<45s target SLA where API latency permits)",
+      "stack": ["n8n", "WhatsApp API", "Twilio", "Supabase", "HubSpot", "GoHighLevel"],
+      "deliverables": [
+        "UTM-preserving multi-channel lead capture",
+        "Interactive bottleneck diagnostic & ROI intake",
+        "Automated firmographic enrichment and sub-60s WhatsApp/email triage",
+        "Bi-directional CRM synchronisation with deduplication"
+      ]
+    },
+    {
+      "id": "vision-oms-document-ai",
+      "name": "Vision OMS & Document AI Parsing",
+      "stack": ["n8n", "Supabase", "PDF.co", "Vision LLM", "Pydantic", "Slack Alerts"],
+      "deliverables": [
+        "Multi-page supplier PDF purchase order & invoice table extraction",
+        "Deterministic JSON / Pydantic schema validation",
+        "Relational SKU catalogue alignment and ERP/database persistence",
+        "Automated upstream supplier PO branching with account manager CC visibility"
+      ]
+    },
+    {
+      "id": "autonomous-marketing-scaling",
+      "name": "Autonomous Marketing & Content Scaling",
+      "stack": ["Meta Graph API", "Buffer", "OpenAI / Claude", "Analytics Webhooks"],
+      "deliverables": [
+        "Multi-channel content syndication across LinkedIn, X, Meta, and newsletters",
+        "Retention and CTR telemetry ingestion",
+        "Rule-gated amplification workflows and public ad-library monitoring"
+      ]
+    },
+    {
+      "id": "mission-critical-integration-infrastructure",
+      "name": "Mission-Critical Integration Infrastructure & DLQ Failover",
+      "stack": ["n8n Self-Hosted", "Python / FastAPI", "Redis", "PostgreSQL / Supabase"],
+      "deliverables": [
+        "SHA-256 idempotency keys and deduplication guards",
+        "Exponential backoff retry policies for upstream rate limits",
+        "PostgreSQL Dead-Letter Queue (DLQ) capture & replay",
+        "Real-time Slack/Telegram incident alerting"
+      ]
+    }
+  ],
+  "verified_case_studies": [
+    {
+      "client": "Henry Cumines Pty Ltd (via UCS Global / Ulysses Group Ltd)",
+      "geography": "Australia",
+      "timeline": "March 2025 – September 2025",
+      "verified_outcome": "Compressed manual purchase order reconciliation and upstream supplier PO drafting from up to 3 full business days down to minutes.",
+      "reference": "Dave Leng, UCS Global (Signed Reference Letter, 3 November 2026)"
+    },
+    {
+      "client": "AI Sports Sweden & Levatus i Norden AB",
+      "geography": "Sweden / EU",
+      "timeline": "May 2025 – October 2025",
+      "verified_outcome": "Delivered computer-vision football match analytics (Roboflow, OpenCV, Kalman filtering, React.js) piloted with Lerkils IF, plus n8n-to-QuickBooks invoice automation.",
+      "reference": "Walid Valerius Namro, CEO, Levatus i Norden AB (Signed Reference Letter, 4 November 2026)"
+    },
+    {
+      "client": "Digital Authority Partners (PerformanceX)",
+      "geography": "United States / Remote",
+      "timeline": "September 2025 – May 2026",
+      "verified_outcome": "Head of Integrations for PerformanceX analytics platform and automated Drive-to-e-signature client onboarding workflows.",
+      "reference": "Michael Reddy, Partner & Executive, Digital Authority Partners"
+    },
+    {
+      "client": "Dubstrata (dubstrata.com) & Simulacra UAT",
+      "geography": "South Africa / Global",
+      "timeline": "July 2026 – October 2026 (Active Managed SRE)",
+      "verified_outcome": "Turnkey delivery of 7 production subsystems (FastAPI, ArcadeDB 3072D vector/graph, ARQ, Redis, Supabase, GCP SRE) with 5.0/5.0 rating and 99.5%+ managed uptime SLA."
+    }
+  ]
+}

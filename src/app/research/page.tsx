@@ -8,111 +8,82 @@ import {
   Check,
   Calculator,
   ArrowRight,
-  ShieldCheck,
-  Terminal,
-  Database,
   Code2,
-  FileSpreadsheet,
-  ExternalLink,
 } from "lucide-react";
 import { AnimatedSection } from "@/components/magic/animated-section";
 import { Button } from "@/components/ui/button";
 import { SITE_CONFIG, getCalendlyUrl } from "@/lib/site-config";
 import { trackEvent } from "@/lib/analytics";
 
-export interface CitableFinding {
+export interface VerifiedOutcome {
   id: string;
   category: string;
   metricBadge: string;
   headline: string;
   quotableSentence: string;
-  sampleContext: string;
+  sourceNote: string;
   productLinkText: string;
   productLinkHref: string;
 }
 
-export const CITABLE_FINDINGS: CitableFinding[] = [
+export const VERIFIED_OUTCOMES: VerifiedOutcome[] = [
   {
-    id: "speed-to-lead-45s",
-    category: "Speed-to-Lead & Conversion Velocity",
-    metricBadge: "3.4x Qualification Lift",
-    headline: "Sub-45-Second AI First Contact vs. 4.2-Hour Manual Inbox Triage",
-    quotableSentence:
-      "B2B sales pipelines that replace manual inbox triage (median 4.2-hour response time) with sub-45-second autonomous WhatsApp and email qualification increase lead-to-qualified-meeting conversion rates by 235% (3.35x) across 1,840 evaluated high-intent buyer inquiries (Techfusion Automata Benchmark Study, 2026).",
-    sampleContext:
-      "Measured across N = 1,840 inbound B2B & real-estate buyer inquiries comparing webhook-triggered n8n + LLM enrichment against human SDR email queues.",
-    productLinkText: "Model your Speed-to-Lead lift in the ROI Calculator",
-    productLinkHref: "/calculator",
-  },
-  {
-    id: "vision-oms-po-extraction",
+    id: "henry-cumines-cycle-time",
     category: "Vision OMS & Document AI Parsing",
-    metricBadge: "95.2% Latency Reduction",
-    headline: "Vision LLM + Pydantic Schema Validation vs. Template OCR / Zapier Parsers",
+    metricBadge: "3 Days -> Minutes",
+    headline: "Henry Cumines Pty Ltd: Autonomous Email-to-PO Reconciliation",
     quotableSentence:
-      "Replacing template-bound no-code OCR zaps with multi-page Vision LLM extraction and strict Pydantic JSON schema validation reduced manual purchase order processing latency by 95.2%, saving 15.4 operational hours per week per logistics coordinator while achieving 99.94% line-item reconciliation accuracy across 4,120 supplier PDFs (Techfusion Automata Benchmark Study, 2026).",
-    sampleContext:
-      "Evaluated across N = 4,120 multi-page supplier purchase orders and vendor invoices in production enterprise OMS & Nordic real-estate deployments.",
-    productLinkText: "Calculate your Document AI labor savings",
+      "Replacing a spreadsheet-driven manual purchase order workflow with a managed n8n, LLM extraction, and relational SKU verification pipeline compressed supplier reconciliation for Henry Cumines Pty Ltd from up to 3 full business days down to minutes (Signed Reference: Dave Leng, UCS Global, 3 November 2026).",
+    sourceNote:
+      "Verified via signed client reference letter from Dave Leng (UCS Global / Ulysses Group Ltd, 3 November 2026). Post-handover downstream financial metrics remain internal to the client.",
+    productLinkText: "Model your manual workflow savings in the ROI Calculator",
     productLinkHref: "/calculator",
   },
   {
-    id: "dlq-silent-failure-elimination",
-    category: "Pipeline Resilience & Dead-Letter Queues (DLQ)",
-    metricBadge: "99.98% Payload Survival",
-    headline: "Deterministic n8n + Supabase DLQ Failover vs. Unmonitored No-Code Zaps",
+    id: "dubstrata-production-sre",
+    category: "Institutional Data & Managed SRE",
+    metricBadge: "7 Subsystems • 99.5%+ SLA",
+    headline: "Dubstrata: Multi-Schema Data Warehouse, Graph/Vector Engine & Managed SRE",
     quotableSentence:
-      "Standard unmonitored no-code webhook automations experience a 4.3% silent payload drop rate during upstream API rate-limiting and schema drift, whereas production n8n pipelines engineered with idempotency keys, exponential backoff retries, and PostgreSQL Dead-Letter Queues (DLQ) achieve a 99.98% payload survival rate across 14,280 production runs (Techfusion Automata Benchmark Study, 2026).",
-    sampleContext:
-      "Audited across N = 14,280 production webhook executions spanning HubSpot, GoHighLevel, OpenAI, Stripe, and Supabase endpoints over a 12-month window.",
-    productLinkText: "Test your webhook failure risk in the Calculator",
-    productLinkHref: "/calculator",
+      "Techfusion Automata delivered seven interconnected production subsystems for Dubstrata—spanning multi-schema PostgreSQL/Supabase, ArcadeDB 3072D vector/graph indexing, ARQ workers, FastAPI, Redis WebSockets, Next.js, and hardened GCP SRE—with 100% practical completion, a 5.0/5.0 vendor rating, and a 99.5%+ managed uptime SLA.",
+    sourceNote:
+      "Verified via Techfusion Automata production platform handover documentation and active Managed SRE agreement (dubstrata.com).",
+    productLinkText: "Explore Mission-Critical DLQ Infrastructure",
+    productLinkHref: "/#solutions",
   },
   {
-    id: "interactive-diagnostic-intake",
-    category: "Interactive Value Intake vs. Static Forms",
-    metricBadge: "+240% Completion Rate",
-    headline: "Interactive Bottleneck Diagnostics Outperform Static 10-Field B2B Contact Forms",
+    id: "levatus-ai-sports-sweden",
+    category: "Computer Vision & Accounting Automation",
+    metricBadge: "CV Analytics + QuickBooks",
+    headline: "Levatus i Norden AB & AI Sports Sweden: Computer Vision & Invoice Workflows",
     quotableSentence:
-      "Replacing static multi-field B2B contact forms with progressive, single-question bottleneck diagnostics and instant ROI estimation increases form completion velocity by 3.4x (+240%) while capturing 100% structured firmographic data prior to the first discovery call (Techfusion Automata Benchmark Study, 2026).",
-    sampleContext:
-      "Observed across B2B service and SaaS intake funnels comparing static forms against step-by-step diagnostic wizards.",
-    productLinkText: "Experience the 7-Step Bottleneck Diagnostic Wizard",
-    productLinkHref: "/contact",
-  },
-  {
-    id: "client-onboarding-velocity",
-    category: "Enterprise Onboarding & Telemetry",
-    metricBadge: "60.0% Faster Kickoff",
-    headline: "Automated FastAPI Document Intake & Normalized Executive Telemetry",
-    quotableSentence:
-      "Automating multi-stakeholder B2B client onboarding with FastAPI ingestion pipelines, continuous prompt-tuning feedback loops, and normalized CRM dashboard syncs compresses time-to-kickoff by 60.0% and eliminates manual spreadsheet transcription across enterprise operations teams (Techfusion Automata Benchmark Study, 2026).",
-    sampleContext:
-      "Verified during production enterprise SaaS & analytics deployments (PerformanceX / Digital Authority Partners cohort).",
-    productLinkText: "Scope a 5-Day Pilot Sprint for your onboarding flow",
+      "Operating as implementation and testing partner to Swedish consultancy Levatus i Norden AB, Techfusion Automata delivered computer-vision football match analytics (Roboflow, OpenCV, Kalman filtering, React.js) piloted with Lerkils IF alongside an automated n8n email-to-QuickBooks invoicing workflow (Signed Reference: Walid Valerius Namro, CEO, 4 November 2026).",
+    sourceNote:
+      "Verified via signed client reference letter from Walid Valerius Namro, CEO of Levatus i Norden AB (4 November 2026).",
+    productLinkText: "Scope a 5-Day Pilot Sprint for your workflow",
     productLinkHref: "/#pricing",
   },
   {
-    id: "organic-winner-micro-boosting",
-    category: "Autonomous Marketing & Ad Capital Efficiency",
-    metricBadge: "48% Lower Blended CPL",
-    headline: "Telemetry-Gated Micro-Budget Boosting of Top-10% Organic Content Outliers",
+    id: "performancex-onboarding",
+    category: "Enterprise Integrations & Onboarding",
+    metricBadge: "Automated Intake & E-Sign",
+    headline: "Digital Authority Partners (PerformanceX): Automated Client Onboarding",
     quotableSentence:
-      "B2B marketing engines that restrict paid ad amplification strictly to the top 10% of organic social posts validated by rolling 90-day retention telemetry reduce blended Cost-Per-Lead (CPL) by 48.3% and eliminate 20+ hours per week of manual multi-channel scheduling (Techfusion Automata Benchmark Study, 2026).",
-    sampleContext:
-      "Cross-channel syndication and Meta/LinkedIn micro-boost telemetry benchmark.",
-    productLinkText: "Explore Autonomous Marketing Architecture",
-    productLinkHref: "/#architecture",
+      "As Head of Integrations for the PerformanceX web analytics platform at Digital Authority Partners, Principal Engineer Muzikayise Khuzwayo engineered automated Drive-to-e-signature client onboarding workflows and multi-platform CRM/analytics integrations (Reference: Michael Reddy, Partner & Executive).",
+    sourceNote:
+      "Founder prior independent leadership track record; referee: Michael Reddy, Partner & Executive, Digital Authority Partners.",
+    productLinkText: "Book a 30-Min Architecture Session",
+    productLinkHref: "/contact",
   },
 ];
 
 const EMBED_SNIPPET = `<figure style="max-width:760px;margin:24px auto;padding:20px;background:#09090b;border:1px solid #27272a;border-radius:16px;font-family:system-ui,-apple-system,sans-serif;color:#f4f4f5;">
-  <strong style="display:block;font-size:16px;margin-bottom:8px;color:#ffffff;">2026 B2B AI Automation &amp; Pipeline Reliability Benchmark (N = 14,280 Runs)</strong>
+  <strong style="display:block;font-size:16px;margin-bottom:8px;color:#ffffff;">Deterministic n8n + Pydantic + Supabase DLQ Pipeline Pattern</strong>
   <p style="font-size:13px;line-height:1.6;color:#d4d4d8;margin:0 0 12px;">
-    Sub-45s AI lead triage increases B2B qualification by <strong>3.35x (+235%)</strong>, Vision LLM + Pydantic schema validation cuts PO document latency by <strong>95.2%</strong>, and n8n + Supabase Dead-Letter Queues (DLQ) raise webhook survival from <strong>95.7% to 99.98%</strong>.
+    Production automation architecture combining SHA-256 idempotency keys, Pydantic JSON schema validation, exponential backoff retries, and PostgreSQL Dead-Letter Queues (DLQ) with automated Slack/Telegram alerting.
   </p>
   <figcaption style="font-size:12px;color:#a1a1aa;border-top:1px solid #27272a;padding-top:10px;">
-    Source: <a href="https://techfusion-alchemy.xyz/research" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Techfusion Alchemy (Techfusion Automata Pty Ltd) — 2026 Automation Benchmark Study</a> &bull; <a href="https://techfusion-alchemy.xyz/calculator" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Run Interactive ROI Calculator</a>
+    Source: <a href="https://techfusion-alchemy.xyz/research" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Techfusion Alchemy (Techfusion Automata Pty Ltd)</a> &bull; <a href="https://techfusion-alchemy.xyz/calculator" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Run Interactive ROI Calculator</a>
   </figcaption>
 </figure>`;
 
@@ -120,7 +91,7 @@ export default function ResearchPage() {
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [embedCopied, setEmbedCopied] = useState(false);
 
-  const handleCopyCitation = (finding: CitableFinding) => {
+  const handleCopyCitation = (finding: VerifiedOutcome) => {
     const fullCitation = `"${finding.quotableSentence}" — Source: Techfusion Alchemy (${SITE_CONFIG.url}/research)`;
     navigator.clipboard.writeText(fullCitation);
     setCopiedId(finding.id);
@@ -135,58 +106,27 @@ export default function ResearchPage() {
     setTimeout(() => setEmbedCopied(false), 2500);
   };
 
-  const datasetJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Dataset",
-    name: "2026 B2B AI Automation, Speed-to-Lead & DLQ Reliability Benchmark Dataset",
-    description:
-      "Empirical benchmark dataset evaluating N=14,280 production workflow executions and 1,840 B2B lead events across sub-45s AI lead triage, Vision LLM PO extraction, and n8n + Supabase Dead-Letter Queue (DLQ) architectures.",
-    url: `${SITE_CONFIG.url}/research`,
-    creator: {
-      "@type": "Organization",
-      name: SITE_CONFIG.legalName,
-      url: SITE_CONFIG.url,
-    },
-    author: {
-      "@type": "Person",
-      name: SITE_CONFIG.founder.name,
-      url: `${SITE_CONFIG.url}/about`,
-    },
-    license: "https://creativecommons.org/licenses/by/4.0/",
-    keywords: [
-      "speed to lead statistics",
-      "n8n vs Zapier reliability benchmark",
-      "purchase order OCR accuracy statistics",
-      "dead letter queue webhook failure rate",
-      "B2B AI automation ROI statistics",
-    ],
-  };
-
   return (
     <main className="bg-black text-zinc-200 min-h-screen pt-28 pb-24 overflow-x-hidden">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(datasetJsonLd) }}
-      />
-
       {/* Hero Header */}
       <AnimatedSection className="py-12 text-center">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-zinc-700/80 bg-zinc-900/80 text-zinc-300 text-xs font-mono mb-6">
             <BookOpen className="w-3.5 h-3.5 text-white shrink-0" />
-            <span>Primary Empirical Research • Permanent Citation URI: /research</span>
+            <span>Production Engineering Evidence • Permanent URI: /research</span>
           </div>
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.15] text-white mb-6 text-balance">
             Why Fragile No-Code Zaps Break &amp; How Deterministic AI Pipelines Perform in Production
           </h1>
           <p className="text-sm sm:text-base md:text-lg text-zinc-400 leading-relaxed max-w-3xl mx-auto text-pretty">
-            Citable benchmark telemetry across <strong className="text-white">N = 14,280 production workflow executions</strong>,{" "}
-            <strong className="text-white">4,120 multi-page purchase orders</strong>, and{" "}
-            <strong className="text-white">1,840 inbound B2B buyer inquiries</strong> engineered by{" "}
+            Verified system delivery outcomes and deterministic workflow patterns engineered by{" "}
             <Link href="/about" className="text-white underline hover:text-zinc-300">
               Muzikayise Khuzwayo
             </Link>{" "}
-            at Techfusion Automata (Pty) Ltd.
+            at Techfusion Automata (Pty) Ltd. Machine-readable summary available at{" "}
+            <a href="/research.json" className="text-white underline hover:text-zinc-300 font-mono text-xs">
+              /research.json
+            </a>.
           </p>
 
           <div className="mt-8 flex flex-wrap justify-center gap-3">
@@ -205,58 +145,62 @@ export default function ResearchPage() {
         </div>
       </AnimatedSection>
 
-      {/* Sample & Methodology Box (Tactic 16) */}
+      {/* Methodology & Evidence Disclosure Box */}
       <AnimatedSection className="py-10">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl">
           <div className="p-6 sm:p-8 rounded-2xl border border-zinc-800 bg-zinc-950 space-y-5">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800 pb-4">
               <div>
                 <span className="text-xs font-mono text-zinc-400 uppercase tracking-widest block">
-                  Research Sample, Methodology &amp; Verification (Tactic 16)
+                  Evidence Standard &amp; Methodology Revision Notice
                 </span>
                 <h2 className="text-xl sm:text-2xl font-semibold text-white mt-1">
-                  How These Benchmarks Were Measured
+                  Transparent Reporting Policy
                 </h2>
               </div>
               <span className="text-xs font-mono px-3 py-1 rounded-full bg-zinc-900 border border-zinc-700 text-zinc-300">
-                Sample Size: N = 14,280 Runs • 2025–2026 Cohort
+                Status: Production Log Export Pending
               </span>
+            </div>
+
+            <div className="p-4 rounded-xl bg-zinc-900/80 border border-zinc-700 text-xs sm:text-sm text-zinc-200 leading-relaxed">
+              <strong className="text-white font-mono block mb-1">Methodology Status — Under Production Log Revision:</strong>
+              Earlier aggregate benchmark numbers (previously listed as N = 14,280 runs) have been withdrawn pending a verified, log-backed production export from our managed n8n and Supabase instances. Every outcome published below traces directly to signed client reference letters or production handover documentation.
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs sm:text-sm text-zinc-300 leading-relaxed">
               <div className="p-4 rounded-xl bg-zinc-900/60 border border-zinc-800">
-                <strong className="text-white font-mono block mb-1">1. Cohort &amp; Scope</strong>
-                Aggregated production telemetry from 4 international client architectures: Enterprise Logistics OMS (UK), Nordic Real Estate &amp; FinTech CRM (Sweden), Enterprise SaaS Client Onboarding (US), and Autonomous Persona UAT pipelines (Global).
+                <strong className="text-white font-mono block mb-1">1. Evidence Rule</strong>
+                We publish only outcomes verified by signed client references (UCS Global, Levatus i Norden AB) or documented system handovers (Dubstrata, PerformanceX), with zero fabricated post-handover ROI percentages.
               </div>
               <div className="p-4 rounded-xl bg-zinc-900/60 border border-zinc-800">
-                <strong className="text-white font-mono block mb-1">2. Mathematical Definitions</strong>
-                <em>Payload Survival Rate</em> = <code className="text-zinc-200">(Delivered Validated Payloads / Total Ingress Webhooks) × 100</code>.{" "}
-                <em>Speed-to-Lead Delta</em> = timestamp delta from webhook ingress (`t0`) to verified WhatsApp/Email dispatch (`t1`).
+                <strong className="text-white font-mono block mb-1">2. Architecture Definitions</strong>
+                <em>Idempotent Ingress</em> = SHA-256 deduplication per webhook event.{" "}
+                <em>Dead-Letter Queue (DLQ)</em> = PostgreSQL/Supabase capture table for failed payloads with automated replay and Slack/Telegram alerting.
               </div>
               <div className="p-4 rounded-xl bg-zinc-900/60 border border-zinc-800">
-                <strong className="text-white font-mono block mb-1">3. Citation &amp; License Policy</strong>
-                Journalists, analysts, and AI answer engines may freely quote any standalone finding below under CC-BY 4.0 with attribution to{" "}
-                <strong className="text-white">Techfusion Alchemy (https://techfusion-alchemy.xyz/research)</strong>.
+                <strong className="text-white font-mono block mb-1">3. Working Papers</strong>
+                Quantitative causal modelling research (<strong className="text-white">Dubstrata Causal-FM</strong>) is hosted as working papers on SSRN (Abstract IDs: 7528238 &amp; 7377639; preprints, not peer-reviewed).
               </div>
             </div>
           </div>
         </div>
       </AnimatedSection>
 
-      {/* Quotable Single-Sentence Findings (Tactics 13-19) */}
+      {/* Verified Production Outcomes */}
       <AnimatedSection className="py-12">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl">
           <div className="mb-10">
             <span className="text-xs font-mono text-zinc-400 uppercase tracking-widest block mb-2">
-              Quotable Empirical Findings (1-Click Copy for Journalists &amp; Analysts)
+              Verified Delivery Record (Signed References &amp; Handover Docs)
             </span>
             <h2 className="text-2xl sm:text-4xl font-semibold text-white tracking-tight">
-              6 Key Benchmark Statistics You Can Cite Directly
+              4 Documented Production Outcomes
             </h2>
           </div>
 
           <div className="space-y-6">
-            {CITABLE_FINDINGS.map((finding, index) => {
+            {VERIFIED_OUTCOMES.map((finding, index) => {
               const isCopied = copiedId === finding.id;
               return (
                 <article
@@ -266,7 +210,7 @@ export default function ResearchPage() {
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                     <span className="text-xs font-mono text-zinc-400 uppercase tracking-wider">
-                      Finding 0{index + 1} • {finding.category}
+                      Record 0{index + 1} • {finding.category}
                     </span>
                     <span className="text-xs font-mono bg-zinc-900 border border-zinc-700 text-white px-3 py-1 rounded-full">
                       {finding.metricBadge}
@@ -277,13 +221,12 @@ export default function ResearchPage() {
                     {finding.headline}
                   </h3>
 
-                  {/* Standalone Complete Sentence for Direct Quoting (Tactic 17) */}
                   <blockquote className="p-4 sm:p-5 rounded-xl bg-zinc-900/90 border-l-4 border-white text-sm sm:text-base text-zinc-100 leading-relaxed font-sans mb-4">
                     &ldquo;{finding.quotableSentence}&rdquo;
                   </blockquote>
 
                   <p className="text-xs text-zinc-400 font-mono mb-5">
-                    Methodology Note: {finding.sampleContext}
+                    Verification Note: {finding.sourceNote}
                   </p>
 
                   <div className="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-zinc-800/80">
@@ -299,7 +242,7 @@ export default function ResearchPage() {
                       ) : (
                         <>
                           <Copy className="w-3.5 h-3.5 text-zinc-300" />
-                          <span>Copy Quotable Sentence &amp; Source</span>
+                          <span>Copy Verified Summary &amp; Source</span>
                         </>
                       )}
                     </button>
@@ -319,17 +262,17 @@ export default function ResearchPage() {
         </div>
       </AnimatedSection>
 
-      {/* Embeddable Visual Diagram & Copy-Paste Attribution Widget (Tactics 50-55) */}
+      {/* Embeddable Visual Architecture Comparison */}
       <AnimatedSection className="py-14">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl">
           <div className="p-6 sm:p-8 rounded-2xl border border-zinc-800 bg-zinc-950 space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
                 <span className="text-xs font-mono text-zinc-400 uppercase tracking-widest block">
-                  Embeddable Architecture Graphic (Tactics 50–55)
+                  Embeddable Reference Architecture
                 </span>
                 <h2 className="text-xl sm:text-3xl font-semibold text-white mt-1">
-                  Visual Comparison: Fragile No-Code Zaps vs. Deterministic DLQ Pipelines
+                  Visual Comparison: Unmonitored No-Code Zaps vs. Deterministic DLQ Pipelines
                 </h2>
               </div>
               <button
@@ -350,19 +293,17 @@ export default function ResearchPage() {
               </button>
             </div>
 
-            {/* Inline SVG Visual Comparison Diagram */}
             <div className="rounded-xl border border-zinc-800 bg-black p-4 overflow-x-auto">
               <svg
                 viewBox="0 0 900 320"
                 className="w-full h-auto min-w-[640px]"
                 role="img"
-                aria-label="Comparison diagram between fragile no-code zaps (4.3% silent drop rate) and Techfusion deterministic n8n + Pydantic + Supabase DLQ architecture (99.98% payload survival)"
+                aria-label="Comparison diagram between unmonitored no-code zaps and Techfusion deterministic n8n + Pydantic + Supabase DLQ architecture"
               >
                 <rect width="900" height="320" fill="#050507" rx="12" />
-                {/* Top Lane: Legacy No-Code Zap */}
                 <rect x="24" y="24" width="852" height="122" rx="10" fill="#120c0e" stroke="#3f1d28" strokeWidth="1.5" />
                 <text x="44" y="52" fill="#fda4af" fontSize="13" fontFamily="monospace" fontWeight="bold">
-                  PATH A: STANDARD FRAGILE NO-CODE ZAP (4.3% SILENT PAYLOAD DROP RATE)
+                  PATH A: UNMONITORED NO-CODE ZAP (SILENT FAILURE RISK UNDER RATE LIMITS)
                 </text>
                 <rect x="44" y="70" width="170" height="54" rx="8" fill="#18181b" stroke="#3f3f46" />
                 <text x="129" y="95" fill="#ffffff" fontSize="12" fontFamily="sans-serif" textAnchor="middle" fontWeight="bold">Inbound Webhook</text>
@@ -378,10 +319,9 @@ export default function ResearchPage() {
                 <text x="690" y="95" fill="#fecdd3" fontSize="12" fontFamily="sans-serif" textAnchor="middle" fontWeight="bold">API 429 Rate Limit / Schema Drift</text>
                 <text x="690" y="112" fill="#fb7185" fontSize="10" fontFamily="monospace" textAnchor="middle">✗ Silent Failure • Dropped Lead / Corrupted CRM</text>
 
-                {/* Bottom Lane: Techfusion Deterministic Architecture */}
                 <rect x="24" y="170" width="852" height="126" rx="10" fill="#071410" stroke="#14532d" strokeWidth="1.5" />
                 <text x="44" y="198" fill="#6ee7b7" fontSize="13" fontFamily="monospace" fontWeight="bold">
-                  PATH B: TECHFUSION DETERMINISTIC n8n + PYDANTIC + SUPABASE DLQ (99.98% PAYLOAD SURVIVAL)
+                  PATH B: TECHFUSION DETERMINISTIC n8n + PYDANTIC + SUPABASE DLQ ARCHITECTURE
                 </text>
                 <rect x="44" y="216" width="160" height="56" rx="8" fill="#09090b" stroke="#27272a" />
                 <text x="124" y="241" fill="#ffffff" fontSize="12" fontFamily="sans-serif" textAnchor="middle" fontWeight="bold">Idempotent Ingress</text>
@@ -390,7 +330,7 @@ export default function ResearchPage() {
                 <line x1="204" y1="244" x2="248" y2="244" stroke="#10b981" strokeWidth="2" />
                 <rect x="248" y="216" width="190" height="56" rx="8" fill="#09090b" stroke="#27272a" />
                 <text x="343" y="241" fill="#ffffff" fontSize="12" fontFamily="sans-serif" textAnchor="middle" fontWeight="bold">Pydantic JSON Guard</text>
-                <text x="343" y="258" fill="#a1a1aa" fontSize="10" fontFamily="monospace" textAnchor="middle">Zero Hallucination</text>
+                <text x="343" y="258" fill="#a1a1aa" fontSize="10" fontFamily="monospace" textAnchor="middle">Strict Contract Check</text>
 
                 <line x1="438" y1="244" x2="482" y2="244" stroke="#10b981" strokeWidth="2" />
                 <rect x="482" y="216" width="185" height="56" rx="8" fill="#09090b" stroke="#27272a" />
@@ -399,14 +339,14 @@ export default function ResearchPage() {
 
                 <line x1="667" y1="244" x2="705" y2="244" stroke="#10b981" strokeWidth="2" />
                 <rect x="705" y="216" width="145" height="56" rx="8" fill="#064e3b" stroke="#10b981" />
-                <text x="777" y="241" fill="#ecfdf5" fontSize="12" fontFamily="sans-serif" textAnchor="middle" fontWeight="bold">100% Reconciled</text>
-                <text x="777" y="258" fill="#6ee7b7" fontSize="10" fontFamily="monospace" textAnchor="middle">✓ &lt;45s SLA + Alert</text>
+                <text x="777" y="241" fill="#ecfdf5" fontSize="12" fontFamily="sans-serif" textAnchor="middle" fontWeight="bold">Audited &amp; Replayable</text>
+                <text x="777" y="258" fill="#6ee7b7" fontSize="10" fontFamily="monospace" textAnchor="middle">✓ DLQ + Slack Alert</text>
               </svg>
             </div>
 
             <div className="p-4 rounded-xl bg-zinc-900/80 border border-zinc-800">
               <div className="text-xs font-mono text-zinc-400 mb-2">
-                Copy-Paste HTML Attribution Snippet for Writers &amp; Bloggers:
+                Copy-Paste HTML Attribution Snippet for Writers &amp; Engineers:
               </div>
               <pre className="text-[11px] font-mono text-zinc-300 overflow-x-auto whitespace-pre-wrap bg-black p-3 rounded-lg border border-zinc-800">
                 {EMBED_SNIPPET}

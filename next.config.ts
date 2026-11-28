@@ -50,6 +50,19 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      {
+        source: '/:file(company|capabilities|pricing|research|faq).json',
+        headers: [
+          {
+            key: 'Content-Type',
+            value: 'application/json; charset=utf-8',
+          },
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=3600, s-maxage=3600',
+          },
+        ],
+      },
     ];
   },
   async redirects() {

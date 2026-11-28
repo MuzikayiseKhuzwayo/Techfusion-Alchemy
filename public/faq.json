@@ -1,0 +1,32 @@
+{
+  "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-faq-v1.json",
+  "version": "2026-11-28",
+  "provider": "Techfusion Alchemy (Techfusion Automata (Pty) Ltd)",
+  "canonical_url": "https://techfusion-alchemy.xyz/#faq",
+  "questions": [
+    {
+      "question": "How does the 5-Day Pilot Sprint work?",
+      "answer": "The 5-Day Pilot Sprint is our fixed-scope entry engagement designed to validate engineering rigor on one operational bottleneck (such as lead triage, PDF purchase order extraction, or CRM synchronisation). Within 5 business days of Statement of Work (SOW) sign-off, we deploy a self-contained production workflow with deterministic JSON schema validation, dead-letter queue (DLQ) failover, Slack/Telegram incident alerting, and a 14-day bugfix warranty."
+    },
+    {
+      "question": "Why use custom n8n, Python, and Supabase instead of standard Zapier or Make templates?",
+      "answer": "Standard no-code zaps can fail silently under rate limits, multi-page document layouts, or upstream API schema changes. We engineer deterministic backends using self-hosted or enterprise n8n, Python/FastAPI microservices, Pydantic schema contracts, idempotency keys, and PostgreSQL (Supabase) with dead-letter queues for observability and payload replay."
+    },
+    {
+      "question": "How is our proprietary company data protected under POPIA and GDPR?",
+      "answer": "Techfusion Automata (Pty) Ltd (CIPC Reg: 2026/399837/07) operates under a Zero-AI-Model-Training Guarantee and adheres to South Africa's Protection of Personal Information Act (POPIA, Act 4 of 2013) and GDPR safeguards. Client API tokens are stored in encrypted secret vaults (Supabase Vault / AWS KMS), and LLM processing is configured without third-party model training."
+    },
+    {
+      "question": "Who builds and maintains our automation pipelines?",
+      "answer": "Every architecture session, system design, and production deployment is led directly by Founder & Principal AI Engineer Muzikayise Khuzwayo (Electrical & Computer Engineering background at the University of Cape Town, Dean's Merit List, Dell Young Leaders Scholar), with no junior agency handoffs."
+    },
+    {
+      "question": "What happens if an upstream API like OpenAI, HubSpot, or WhatsApp goes down?",
+      "answer": "Every pipeline is built with exponential backoff retries, idempotency deduplication keys, and an automated Dead-Letter Queue (DLQ). If a third-party API experiences downtime, payloads are queued for replay once the service recovers, and alerts are dispatched to Slack or Telegram."
+    },
+    {
+      "question": "Who owns the intellectual property (IP) and source code after deployment?",
+      "answer": "Upon full payment of the executed Statement of Work (SOW), the client receives a perpetual, worldwide, royalty-free licence and operational ownership of the bespoke workflow schemas, custom Python scripts, and database configurations built specifically for their business."
+    }
+  ]
+}

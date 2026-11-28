@@ -223,7 +223,7 @@ const pillars: PillarConfig[] = [
         ],
         imageSrc: "/images/architecture/mkt_competitor.jpg",
         imageAlt: "Radar array sweeping across competitor cubes exposing fractures",
-        businessOutcome: "Deploy 24/7 crawlers across competitor ad libraries to uncover their longest-running campaigns and craft bulletproof counter-positioning that wins market share."
+        businessOutcome: "Deploy scheduled crawlers across public competitor ad libraries to uncover their longest-running campaigns and craft counter-positioning that wins market share."
       }
     ]
   },

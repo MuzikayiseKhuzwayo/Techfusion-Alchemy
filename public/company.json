@@ -1,0 +1,83 @@
+{
+  "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-company-v1.json",
+  "version": "2026-11-28",
+  "canonical_url": "https://techfusion-alchemy.xyz",
+  "embassy_root": "https://techfusion-alchemy.xyz/company.json",
+  "brand_name": "Techfusion Alchemy",
+  "legal_name": "Techfusion Automata (Pty) Ltd",
+  "division_relationship": "Commercial AI and workflow automation engineering division of Techfusion Automata (Pty) Ltd, under parent holding brand Techfusion Ventures",
+  "parent_organization": {
+    "name": "Techfusion Ventures / Techfusion Automata (Pty) Ltd",
+    "url": "https://techfusion-ventures.xyz"
+  },
+  "registration": {
+    "jurisdiction": "Republic of South Africa",
+    "registry": "CIPC (Companies and Intellectual Property Commission)",
+    "cipc_number": "2026/399837/07"
+  },
+  "bbbee": {
+    "status": "Level 1 Contributor",
+    "enterprise_category": "Exempted Micro Enterprise (EME)",
+    "black_ownership_percentage": 100
+  },
+  "locations": [
+    {
+      "city": "Cape Town",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "country_code": "ZA"
+    },
+    {
+      "city": "Johannesburg",
+      "region": "Gauteng",
+      "country": "South Africa",
+      "country_code": "ZA"
+    }
+  ],
+  "area_served": ["South Africa", "United Kingdom", "United States", "Sweden", "Australia", "Global"],
+  "founder": {
+    "name": "Muzikayise Wiston Khuzwayo",
+    "role": "Founder & Principal AI & Automation Engineer",
+    "about_url": "https://techfusion-alchemy.xyz/about",
+    "personal_site": "https://muzikhuzwayo.xyz",
+    "sameAs": [
+      "https://muzikhuzwayo.xyz",
+      "https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/",
+      "https://github.com/MuzikayiseKhuzwayo",
+      "https://www.youtube.com/@MuziKhuzwayoSystems",
+      "https://x.com/3mk4y_",
+      "https://www.upwork.com/freelancers/~01690494e012631bd1"
+    ]
+  },
+  "ecosystem_same_as": [
+    "https://techfusion-ventures.xyz",
+    "https://muzikhuzwayo.xyz",
+    "https://dubstrata.com",
+    "https://quantix-ai.app",
+    "https://paper.dubstrata.com"
+  ],
+  "contact": {
+    "primary_email": "muzi@techfusion-alchemy.xyz",
+    "outreach_email": "info@techfusion-alchemy.xyz",
+    "executive_email": "muzikhuzwayo@techfusion-ventures.xyz",
+    "telephone": "+27 81 813 1933",
+    "scoping_wizard_url": "https://techfusion-alchemy.xyz/contact",
+    "booking_url": "https://calendly.com/khuzwayomuzikayise/automated-growth-systems-consultation-30-minutes"
+  },
+  "governance_and_compliance": [
+    "POPIA (Act 4 of 2013) Zero-AI-Model-Training Guarantee & Section 72 Safeguards",
+    "ECTA (Act 25 of 2002) Section 43 Disclosures & Section 13 Electronic SOW Execution",
+    "PAIA (Act 2 of 2000) Section 51 Manual",
+    "CPA (Act 68 of 2008) Section 49/54/56 14-Day Defect Warranty",
+    "Cybercrimes Act (Act 19 of 2020) Encrypted Vault Controls (Supabase Vault / AWS KMS)"
+  ],
+  "machine_readable_endpoints": {
+    "llms_txt": "https://techfusion-alchemy.xyz/llms.txt",
+    "llms_full_txt": "https://techfusion-alchemy.xyz/llms-full.txt",
+    "sitemap_xml": "https://techfusion-alchemy.xyz/sitemap.xml",
+    "capabilities_json": "https://techfusion-alchemy.xyz/capabilities.json",
+    "pricing_json": "https://techfusion-alchemy.xyz/pricing.json",
+    "research_json": "https://techfusion-alchemy.xyz/research.json",
+    "faq_json": "https://techfusion-alchemy.xyz/faq.json"
+  }
+}

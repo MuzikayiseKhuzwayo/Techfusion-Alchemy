@@ -49,16 +49,25 @@ export function StructuredData() {
         logo: `${SITE_CONFIG.url}/techfusion_automata_jpg_nobg.png`,
         image: SITE_CONFIG.ogImage,
         email: SITE_CONFIG.email,
+        telephone: SITE_CONFIG.telephone,
         taxID: SITE_CONFIG.cipcReg,
-        identifier: {
-          "@type": "PropertyValue",
-          name: "CIPC Registration Number",
-          value: SITE_CONFIG.cipcReg,
-        },
+        identifier: [
+          {
+            "@type": "PropertyValue",
+            name: "CIPC Registration Number",
+            value: SITE_CONFIG.cipcReg,
+          },
+          {
+            "@type": "PropertyValue",
+            name: "B-BBEE Status",
+            value: "Level 1 Contributor (100% Black Youth-Owned EME)",
+          },
+        ],
         description:
-          "Boutique AI & backend automation engineering division of Techfusion Automata (Pty) Ltd. Specializing in sub-45s autonomous sales lead pipelines, Vision OMS document parsing, self-scaling marketing engines, and fault-tolerant n8n + Supabase infrastructure.",
+          "Commercial AI and backend automation engineering division of Techfusion Automata (Pty) Ltd. Specialising in autonomous sales lead pipelines, Vision OMS document parsing, marketing automation, and fault-tolerant n8n + Supabase infrastructure.",
         parentOrganization: {
           "@type": "Organization",
+          "@id": `${SITE_CONFIG.parentUrl}/#organization`,
           name: SITE_CONFIG.parentCompany,
           url: SITE_CONFIG.parentUrl,
         },
@@ -84,6 +93,7 @@ export function StructuredData() {
           { "@type": "Country", name: "United Kingdom" },
           { "@type": "Country", name: "United States" },
           { "@type": "Country", name: "Sweden" },
+          { "@type": "Country", name: "Australia" },
           { "@type": "Place", name: "Global" },
         ],
         knowsAbout: [
@@ -92,15 +102,27 @@ export function StructuredData() {
           "Supabase & PostgreSQL Architecture",
           "Purchase Order & Invoice Vision OCR Parsing",
           "Autonomous Sales Lead Triage",
-          "CRM Bi-Directional Synchronization (HubSpot, GoHighLevel)",
+          "CRM Bi-Directional Synchronisation (HubSpot, GoHighLevel)",
           "POPIA & GDPR Compliant AI Engineering",
           "Dead-Letter Queue (DLQ) Failover Systems",
         ],
         sameAs: [
-          SITE_CONFIG.parentUrl,
-          SITE_CONFIG.founder.upworkUrl,
-          SITE_CONFIG.founder.personalSite,
+          ...SITE_CONFIG.ecosystemUrls,
+          SITE_CONFIG.founder.linkedinUrl,
+          SITE_CONFIG.founder.githubUrl,
+          SITE_CONFIG.founder.youtubeUrl,
           SITE_CONFIG.founder.twitterUrl,
+          SITE_CONFIG.founder.upworkUrl,
+        ],
+        contactPoint: [
+          {
+            "@type": "ContactPoint",
+            contactType: "sales",
+            email: SITE_CONFIG.email,
+            telephone: SITE_CONFIG.telephone,
+            url: `${SITE_CONFIG.url}/contact`,
+            availableLanguage: ["en"],
+          },
         ],
         hasOfferCatalog: {
           "@type": "OfferCatalog",
@@ -112,7 +134,7 @@ export function StructuredData() {
                 "@type": "Service",
                 name: "The 5-Day Pilot Sprint",
                 description:
-                  "Fixed-scope 5-day sprint delivering 1 self-contained production workflow (e.g., lead triage, PO parsing, CRM sync) with deterministic JSON schemas, dead-letter queue alerting, and a 14-day bugfix warranty.",
+                  "Fixed-scope 5-business-day sprint delivering 1 self-contained production workflow (e.g. lead triage, PO parsing, CRM sync) with deterministic JSON schemas, dead-letter queue alerting, and a 14-day bugfix warranty.",
               },
             },
             {
@@ -121,7 +143,7 @@ export function StructuredData() {
                 "@type": "Service",
                 name: "Core Pipeline Build",
                 description:
-                  "Comprehensive end-to-end multi-stage automation infrastructure across n8n, Supabase, FastAPI microservices, Vision OCR, and bi-directional CRM/ERP sync with a 30-day engineering warranty.",
+                  "Milestone-based multi-stage automation infrastructure across n8n, Supabase, FastAPI microservices, Vision OCR, and bi-directional CRM/ERP sync with a 30-day engineering warranty.",
               },
             },
             {
@@ -130,7 +152,7 @@ export function StructuredData() {
                 "@type": "Service",
                 name: "Fractional Automation Lead",
                 description:
-                  "Dedicated senior ML & backend automation engineering retainer directly with Muzikayise Khuzwayo, including continuous workflow creation, 24/7 DLQ monitoring, and proactive bottleneck audits.",
+                  "Dedicated senior ML & backend automation engineering retainer directly with Muzikayise Khuzwayo (capped at 3 concurrent clients), including continuous workflow creation, automated DLQ monitoring, and proactive bottleneck audits.",
               },
             },
           ],
@@ -140,8 +162,10 @@ export function StructuredData() {
         "@type": "Person",
         "@id": `${SITE_CONFIG.url}/about#muzikayise-khuzwayo`,
         name: SITE_CONFIG.founder.name,
+        alternateName: SITE_CONFIG.founder.shortName,
         jobTitle: SITE_CONFIG.founder.role,
         url: `${SITE_CONFIG.url}/about`,
+        mainEntityOfPage: SITE_CONFIG.founder.personalSite,
         worksFor: {
           "@id": `${SITE_CONFIG.url}/#organization`,
         },
@@ -155,11 +179,24 @@ export function StructuredData() {
           "Dell Young Leaders Scholar (Top 50 University-Wide)",
         ],
         sameAs: [
-          SITE_CONFIG.founder.upworkUrl,
           SITE_CONFIG.founder.personalSite,
+          SITE_CONFIG.founder.linkedinUrl,
+          SITE_CONFIG.founder.githubUrl,
+          SITE_CONFIG.founder.youtubeUrl,
           SITE_CONFIG.founder.twitterUrl,
+          SITE_CONFIG.founder.upworkUrl,
           SITE_CONFIG.parentUrl,
+          "https://dubstrata.com",
         ],
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": `${SITE_CONFIG.url}/about#profilepage`,
+        url: `${SITE_CONFIG.url}/about`,
+        name: "About Muzikayise Khuzwayo | Founder & Principal AI Engineer",
+        mainEntity: {
+          "@id": `${SITE_CONFIG.url}/about#muzikayise-khuzwayo`,
+        },
       },
       {
         "@type": "WebSite",

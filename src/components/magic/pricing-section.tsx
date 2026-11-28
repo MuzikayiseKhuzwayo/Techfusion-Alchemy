@@ -56,7 +56,7 @@ const engagementModels = [
     features: [
       "Direct Slack/Teams channel with Muzikayise Khuzwayo",
       "Continuous workflow creation, tuning, and optimization",
-      "24/7 dead-letter queue monitoring & priority incident resolution",
+      "Automated DLQ incident alerting (Slack/Telegram) with business-hours SLA remediation",
       "Proactive bottleneck audits across your tech stack",
       "Zero agency overhead, cancel anytime with 30-day notice",
       "Strict capacity limit: capped at 3 clients concurrently"
@@ -141,6 +141,39 @@ export const PricingSection = () => {
               </Button>
             </div>
           ))}
+        </div>
+
+        {/* Transparent Engagement Scoping & Delivery SLAs */}
+        <div className="mt-12 p-6 sm:p-8 rounded-2xl border border-zinc-800 bg-zinc-950/90 max-w-5xl mx-auto">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800 pb-4 mb-5">
+            <h3 className="text-base sm:text-lg font-semibold text-white">
+              Engagement Scoping &amp; Delivery SLAs (Transparent Terms)
+            </h3>
+            <a
+              href="/pricing.json"
+              className="text-xs font-mono text-zinc-400 hover:text-white underline underline-offset-4"
+            >
+              Machine-readable /pricing.json →
+            </a>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-zinc-300 leading-relaxed">
+            <div className="p-4 rounded-xl bg-zinc-900/60 border border-zinc-800">
+              <strong className="text-white font-mono block mb-1">Pilot Sprint Turnaround &amp; Warranty</strong>
+              5 business days from SOW sign-off and credential vault access; backed by a 14-day bugfix and edge-case remediation warranty under CPA s49/s54.
+            </div>
+            <div className="p-4 rounded-xl bg-zinc-900/60 border border-zinc-800">
+              <strong className="text-white font-mono block mb-1">Scoping Baseline</strong>
+              Fixed-scope per written SOW (our interactive ROI calculator uses USD 2,500–3,500 as an illustrative pilot baseline; final pricing is confirmed after the free 30-minute Architecture Session).
+            </div>
+            <div className="p-4 rounded-xl bg-zinc-900/60 border border-zinc-800">
+              <strong className="text-white font-mono block mb-1">Support &amp; Incident Response</strong>
+              Automated Dead-Letter Queue (DLQ) Slack/Telegram alerts run continuously; engineering response SLAs are defined in writing per SOW.
+            </div>
+            <div className="p-4 rounded-xl bg-zinc-900/60 border border-zinc-800">
+              <strong className="text-white font-mono block mb-1">IP Ownership</strong>
+              Perpetual, worldwide, royalty-free licence and full operational ownership of custom workflow schemas and scripts upon full payment.
+            </div>
+          </div>
         </div>
 
         {/* Framing call-out box */}

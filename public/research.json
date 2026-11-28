@@ -1,0 +1,32 @@
+{
+  "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-research-v1.json",
+  "version": "2026-11-28",
+  "provider": "Techfusion Alchemy (Techfusion Automata (Pty) Ltd)",
+  "canonical_url": "https://techfusion-alchemy.xyz/research",
+  "status": "methodology_under_revision",
+  "disclosure": "The N=14,280 production execution, 4,120 supplier PDF, and 1,840 lead-event benchmark figures currently displayed on /research, /calculator, and /llms*.txt lack verifiable raw execution logs in the repository and conflict with N=18,400 on techfusion-ventures.xyz. They are flagged unverified pending direct production log exports from n8n/Supabase.",
+  "verified_empirical_evidence": [
+    {
+      "id": "henry-cumines-cycle-time",
+      "title": "Henry Cumines Pty Ltd Purchase Order & OMS Automation",
+      "verified_finding": "Automated email-to-PO n8n + LLM + relational SKU verification compressed supplier purchase order reconciliation from up to 3 full business days down to minutes.",
+      "source": "Signed Reference Letter, Dave Leng, UCS Global (3 November 2026)",
+      "status": "verified"
+    },
+    {
+      "id": "dubstrata-production-sre",
+      "title": "Dubstrata Institutional Data & Causal Intelligence Platform",
+      "verified_finding": "7 production subsystems delivered with 100% practical completion, 5.0/5.0 vendor rating, and 99.5%+ managed SRE uptime SLA.",
+      "source": "Techfusion Automata Production Case Study Dossier & Managed SRE Agreement",
+      "status": "verified"
+    }
+  ],
+  "working_papers": [
+    {
+      "title": "Dubstrata Causal-FM",
+      "repository": "SSRN (working paper / preprint, not peer-reviewed)",
+      "abstract_ids": ["7528238", "7377639"],
+      "author": "Muzikayise Wiston Khuzwayo"
+    }
+  ]
+}

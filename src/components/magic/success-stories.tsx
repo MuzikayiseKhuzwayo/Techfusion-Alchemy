@@ -40,13 +40,13 @@ const caseStudies: CaseStudy[] = [
     tagline: "Purchase Order & Line-Item Extraction Architecture (Vision OMS)",
     timeframe: "March 2025 – September 2025",
     badge: "Enterprise Logistics & OMS",
-    tags: ["n8n", "Supabase", "PDF.co", "Vision LLM", "Slack Alerts"],
-    problem: "Manual purchase order intake from diverse supplier PDFs required 15+ hours per week of manual data entry, creating order fulfillment lag and human keying errors.",
-    bottleneck: "Standard Zapier / no-code tools failed consistently on multi-page invoices, non-standard tabular formats, and unpredictable supplier layouts.",
-    architecture: "Evaluated legacy workflow and designed a modern Vision OMS architecture using Supabase for relational schema persistence, PDF.co / vision parsing for table extraction, and custom n8n pipelines with schema validation and real-time Slack exception dispatch.",
-    outcome: "Eliminated 95% of manual intake latency, achieved 100% structured data capture, and protected downstream inventory systems with automated schema guards.",
-    metric: "15+ Hrs/Wk Saved • Zero Dropped POs",
-    verifiedReference: "Reference: Dave Leng (Ulysses Group Ltd)"
+    tags: ["n8n", "Supabase", "PDF.co", "Vision LLM", "Email Automation"],
+    problem: "Manual purchase order intake from hundreds of international suppliers lived inside spreadsheets, requiring up to 3 full business days per supplier cycle to cross-reference SKUs and draft upstream POs.",
+    bottleneck: "Standard Zapier / no-code tools broke on multi-page invoices, non-standard tabular formats, and varying international supplier layouts.",
+    architecture: "Architected an autonomous email-to-PO pipeline on managed n8n with cost-optimized LLM extraction, relational SKU catalogue verification in Supabase/Airtable, automatic stock reservation, and upstream supplier PO drafting with account manager CC visibility.",
+    outcome: "Compressed supplier purchase order reconciliation from up to 3 full business days down to minutes. Delivered as a complete production handover (post-handover financial metrics remain internal to the client).",
+    metric: "3 Business Days -> Minutes",
+    verifiedReference: "Signed Reference: Dave Leng, UCS Global (3 November 2026)"
   },
   {
     id: "performancex",
@@ -55,43 +55,43 @@ const caseStudies: CaseStudy[] = [
     tagline: "PerformanceX Client Document Intake & Analytics Engine",
     timeframe: "September 2025 – May 2026",
     badge: "Enterprise SaaS & Analytics",
-    tags: ["FastAPI", "Continuous Data Loops", "Prompt Engineering", "CRM Sync"],
-    problem: "Multi-stakeholder corporate client onboarding involved unstandardized client intake documents, delaying project kickoff and analytics ingestion.",
-    bottleneck: "Manual transcription across spreadsheets and folders resulted in disconnected reporting metrics and delayed management insights.",
-    architecture: "Headed Integrations for PerformanceX. Architected automated internal client intake pipelines, established continuous data feedback loops for prompt tuning, and piped normalized metrics directly into manager dashboards.",
-    outcome: "Accelerated client onboarding velocity by 60%, delivering instantaneous executive telemetry and structured multi-source data ingestion.",
-    metric: "60% Faster Onboarding Velocity",
-    verifiedReference: "Reference: Michael Reddy, Partner (Digital Authority Partners)"
+    tags: ["FastAPI", "Drive-to-E-Signature", "Prompt Engineering", "CRM Sync"],
+    problem: "Multi-stakeholder corporate client onboarding involved unstandardized client intake documents and manual Drive/spreadsheet handoffs, delaying project kickoff and analytics ingestion.",
+    bottleneck: "Manual transcription across spreadsheets and folders resulted in disconnected reporting metrics and delayed management visibility.",
+    architecture: "Headed Integrations for PerformanceX. Engineered automated Drive-to-e-signature client onboarding workflows, continuous prompt-tuning feedback loops, and normalized CRM/analytics dashboard ingestion.",
+    outcome: "Eliminated manual onboarding document transcription and delivered structured multi-source telemetry into executive dashboards.",
+    metric: "Automated Drive-to-E-Sign Onboarding",
+    verifiedReference: "Reference: Michael Reddy, Partner & Executive (Digital Authority Partners)"
   },
   {
     id: "levatus",
     client: "Levatus i Norden AB",
-    role: "AI Automation Engineer",
-    tagline: "Automated Invoice Reconciliation & Real Estate Conversational CRM",
+    role: "AI & Computer Vision Engineering Partner",
+    tagline: "AI Sports Sweden Computer Vision Analytics & QuickBooks Automation",
     timeframe: "May 2025 – October 2025",
-    badge: "Nordic Real Estate & FinTech",
-    tags: ["n8n", "Roboflow", "Multi-Channel CRM", "Webhook Queues"],
-    problem: "Inbound real estate buyer inquiries cooled off due to delayed response times, while accounting teams struggled with tedious manual vendor invoice validation.",
-    bottleneck: "Disjointed communication channels (SMS, email, WhatsApp) left high-ticket property buyers waiting up to 6 hours for initial qualification.",
-    architecture: "Engineered automated invoice processing pipelines in n8n with optical data validation. Built an AI-powered CRM automating multi-channel lead qualification conversations with sub-minute latency.",
-    outcome: "Reduced lead qualification response time from hours to under 60 seconds, significantly increasing qualified property sales meetings while automating accounts payable.",
-    metric: "< 60s Lead Response • 100% Automated Invoicing",
-    verifiedReference: "Reference: Walid Valerius Namro (Levatus i Norden AB)"
+    badge: "Nordic CV Analytics & FinTech",
+    tags: ["Python", "Roboflow", "OpenCV", "React.js", "n8n", "QuickBooks API"],
+    problem: "Needed to evolve AI Sports Sweden from a simple chatbot into a computer-vision football match analytics platform while also automating manual email-to-QuickBooks vendor invoicing for a European business client.",
+    bottleneck: "Manual video analysis and spreadsheet-driven invoice entry slowed delivery across multiple teams and accounting workflows.",
+    architecture: "Delivered custom computer-vision object tracking (Roboflow, OpenCV, Kalman filtering) and a React.js multi-team portal piloted with Swedish club Lerkils IF, alongside an automated n8n email-to-QuickBooks invoicing pipeline.",
+    outcome: "Launched the computer-vision match analytics platform with Lerkils IF and delivered end-to-end automated QuickBooks invoice ingestion.",
+    metric: "CV Match Analytics + QuickBooks Automation",
+    verifiedReference: "Signed Reference: Walid Valerius Namro, CEO, Levatus i Norden AB (4 November 2026)"
   },
   {
     id: "dubstrata",
     client: "Dubstrata & Simulacra UAT",
     role: "Founder & Principal ML Engineer",
-    tagline: "Autonomous Agent-Driven UAT & Causal Knowledge Intelligence",
+    tagline: "Institutional Data Platform, Autonomous UAT & Causal AI Research",
     timeframe: "2025 – 2026",
     badge: "Autonomous Systems & Research",
-    tags: ["TypeScript", "Multi-Agent SDKs", "Python", "SSRN Publications"],
-    problem: "Complex multi-step web applications require extensive manual QA before releases; quantitative alt-data pipelines suffer from lookahead bias and fragile scraping.",
-    bottleneck: "Traditional headless testing scripts break whenever UI elements shift; manual testing cycles delay release schedules by weeks.",
-    architecture: "Engineered Simulacra UAT—an autonomous agent framework simulating realistic user personas to conduct qualitative UX and regression evaluations. Authored Dubstrata Causal-FM foundation model architecture published on SSRN.",
-    outcome: "Autonomous persona simulations catching critical user journey UX bottlenecks prior to production deployment; research published under SSRN IDs: 7528238 & 7377639.",
-    metric: "Autonomous End-to-End Persona Testing",
-    verifiedReference: "Published Research: SSRN Abstract 7528238 & 7377639"
+    tags: ["FastAPI", "ArcadeDB", "Supabase", "ARQ", "Next.js", "SSRN Working Papers"],
+    problem: "Financial and macroeconomic risk platforms fail when data pipelines are noisy or lagged; multi-step web applications require resilient pre-release UX regression testing.",
+    bottleneck: "Traditional headless scripts break when UI layouts shift; real-world market and regulatory feeds require point-in-time provenance without lookahead contamination.",
+    architecture: "Delivered 7 interconnected production subsystems for dubstrata.com (multi-schema Supabase, ArcadeDB 3072D vector/graph, ARQ workers, FastAPI, Redis WebSockets, Next.js, GCP SRE) and authored Dubstrata Causal-FM working papers on SSRN.",
+    outcome: "100% practical completion across all 7 subsystems, 5.0/5.0 vendor rating, active 99.5%+ managed SRE uptime SLA; working papers archived on SSRN (Abstract IDs: 7528238 & 7377639).",
+    metric: "7 Subsystems • 5.0/5.0 • 99.5%+ SLA",
+    verifiedReference: "SSRN Working Papers: Abstract 7528238 & 7377639 (Preprints)"
   }
 ];
 
@@ -222,21 +222,22 @@ export const SuccessStories = () => {
           </div>
         </div>
 
-        {/* Semantic SSR Indexable Archive of All Case Studies for Search & Answer Engines */}
-        <div className="sr-only">
-          {caseStudies.map((study) => (
-            <article key={`seo-${study.id}`}>
-              <h3>{study.client} — {study.tagline}</h3>
-              <p>{study.role} ({study.timeframe}) • {study.badge} • {study.metric}</p>
-              <p>Technologies: {study.tags.join(", ")}</p>
-              <p>Operational Problem: {study.problem}</p>
-              <p>Bottleneck: {study.bottleneck}</p>
-              <p>Engineering Architecture: {study.architecture}</p>
-              <p>Production Outcome: {study.outcome}</p>
-              <p>{study.verifiedReference}</p>
-            </article>
-          ))}
-        </div>
+        {/* Visible Collapsible Indexable Summary for All Case Studies */}
+        <details className="mt-8 rounded-2xl border border-zinc-800/80 bg-zinc-950/70 p-5 sm:p-6">
+          <summary className="cursor-pointer text-xs font-mono uppercase tracking-wider text-zinc-300 hover:text-white">
+            View Complete Text Archive of All 4 Verified Case Studies
+          </summary>
+          <div className="mt-4 space-y-4 border-t border-zinc-800 pt-4 text-xs text-zinc-400 leading-relaxed">
+            {caseStudies.map((study) => (
+              <article key={`archive-${study.id}`} className="space-y-1">
+                <h4 className="font-semibold text-white">{study.client} — {study.tagline}</h4>
+                <p className="font-mono text-zinc-300">{study.role} ({study.timeframe}) • {study.metric}</p>
+                <p><strong className="text-zinc-200">Outcome:</strong> {study.outcome}</p>
+                <p className="font-mono text-zinc-500">{study.verifiedReference}</p>
+              </article>
+            ))}
+          </div>
+        </details>
       </div>
     </AnimatedSection>
   );

@@ -82,7 +82,7 @@ const PRESETS: PresetScenario[] = [
 
 const CALCULATOR_EMBED_SNIPPET = `<iframe src="https://techfusion-alchemy.xyz/calculator" width="100%" height="780" style="border:1px solid #27272a;border-radius:16px;background:#000000;" loading="lazy" title="Techfusion Alchemy B2B Automation & Speed-to-Lead ROI Calculator"></iframe>
 <p style="font-size:12px;color:#71717a;margin-top:6px;font-family:system-ui,sans-serif;">
-  Interactive Calculator by <a href="https://techfusion-alchemy.xyz/calculator" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Techfusion Alchemy</a> (Data methodology: <a href="https://techfusion-alchemy.xyz/research" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">2026 B2B Automation Benchmark Study</a>)
+  Interactive Scenario Calculator by <a href="https://techfusion-alchemy.xyz/calculator" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Techfusion Alchemy</a> (<a href="https://techfusion-alchemy.xyz/research" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Architecture &amp; Evidence</a>)
 </p>`;
 
 export default function CalculatorPage() {
@@ -135,10 +135,11 @@ export default function CalculatorPage() {
               B2B Speed-to-Lead, Document AI &amp; DLQ ROI Calculator
             </h1>
             <p className="text-sm sm:text-base text-zinc-400 leading-relaxed font-sans">
-              Quantify how much revenue your pipeline loses to slow lead response, manual PDF data entry, and silent no-code Zapier failures—calibrated against our{" "}
+              Illustrative scenario modelling tool to estimate potential upside from faster lead response, reduced manual PDF data entry, and Dead-Letter Queue (DLQ) webhook protection. Review our{" "}
               <Link href="/research" className="text-white underline hover:text-zinc-300">
-                N = 14,280 Production Benchmark Study
-              </Link>.
+                verified production delivery evidence
+              </Link>{" "}
+              for documented client outcomes.
             </p>
           </div>
 
