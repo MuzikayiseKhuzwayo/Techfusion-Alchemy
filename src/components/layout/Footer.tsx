@@ -110,6 +110,7 @@ export const Footer = () => {
             © {new Date().getFullYear()} Techfusion Automata (Pty) Ltd. Reg: 2026/399837/07. A Techfusion Ventures Company.
           </p>
           <div className="flex flex-wrap justify-center items-center gap-4 sm:gap-6">
+            <Link href="/calculator?embed=1#embed" className="hover:text-white transition-colors">Embed Calculator</Link>
             <Link href="/privacy-policy" className="hover:text-white transition-colors">POPIA & Privacy Policy</Link>
             <Link href="/terms-of-service" className="hover:text-white transition-colors">Terms of Service</Link>
             <button

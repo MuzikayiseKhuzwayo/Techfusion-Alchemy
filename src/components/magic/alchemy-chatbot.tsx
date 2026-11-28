@@ -2,9 +2,10 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
+import { usePathname } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { Sheet, SheetContent, SheetTrigger, SheetClose } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetTrigger, SheetClose, SheetTitle } from '@/components/ui/sheet';
 import { MessageCircle, Send, X, User, Sparkles } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { cn } from '@/lib/utils';
@@ -95,6 +96,8 @@ const ChatMessage = ({ message }: { message: Message }) => {
 // --- Main Chatbot Component ---
 
 export function AlchemyChatbot() {
+  const pathname = usePathname();
+  const isCalculatorRoute = pathname?.startsWith('/calculator') ?? false;
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<Message[]>([
     { 
@@ -118,8 +121,9 @@ export function AlchemyChatbot() {
     sessionIdRef.current = storedSessionId;
   }, []);
 
-  // Pop up and try to start a conversation as soon as someone steps on the page
+  // Pop up and try to start a conversation on non-calculator landing pages
   useEffect(() => {
+    if (isCalculatorRoute) return;
     const hasPopped = sessionStorage.getItem(HAS_POPOED_KEY(HAS_POPPED_KEY));
     if (!hasPopped) {
       const timer = setTimeout(() => {
@@ -129,7 +133,7 @@ export function AlchemyChatbot() {
 
       return () => clearTimeout(timer);
     }
-  }, []);
+  }, [isCalculatorRoute]);
 
   function HAS_POPOED_KEY(key: string) {
     return key;
@@ -195,8 +199,8 @@ export function AlchemyChatbot() {
     <Sheet open={isOpen} onOpenChange={handleOpenChange}>
       <SheetTrigger asChild>
         <div className="fixed bottom-6 right-6 z-50 flex items-center gap-3">
-          {/* Subtle invitation teaser when sheet is closed */}
-          {!isOpen && (
+          {/* Subtle invitation teaser when sheet is closed (hidden on /calculator so it never overlaps results) */}
+          {!isOpen && !isCalculatorRoute && (
             <motion.div
               initial={{ opacity: 0, x: 20, scale: 0.9 }}
               animate={{ opacity: 1, x: 0, scale: 1 }}
@@ -250,9 +254,9 @@ export function AlchemyChatbot() {
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <h2 className="text-sm font-semibold tracking-tight text-white">
+                <SheetTitle className="text-sm font-semibold tracking-tight text-white">
                   Techfusion Automata Assistant
-                </h2>
+                </SheetTitle>
                 <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-950 border border-emerald-800 text-emerald-400">
                   Online
                 </span>

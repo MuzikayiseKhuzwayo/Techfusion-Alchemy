@@ -2,16 +2,16 @@ import type { Metadata } from 'next';
 import { SITE_CONFIG } from '@/lib/site-config';
 
 export const metadata: Metadata = {
-  title: 'Free B2B AI Automation, Speed-to-Lead & DLQ ROI Calculator',
+  title: 'B2B Automation & Operational ROI Calculator',
   description:
-    'Interactive B2B AI Automation & Speed-to-Lead ROI Calculator. Model your revenue recovery from sub-45s AI lead triage, Vision OMS document extraction labor savings, Dead-Letter Queue (DLQ) webhook protection, and 5-Day Pilot Sprint payback.',
+    'Estimate what slow lead follow-ups, manual PDF/CRM data entry, and silent sync failures cost your business in USD, ZAR, GBP, or EUR. Separate hard admin cost savings from conservative revenue upside.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/calculator`,
   },
   openGraph: {
-    title: 'Interactive B2B Automation & Speed-to-Lead ROI Calculator | Techfusion Alchemy',
+    title: 'B2B Automation & Operational ROI Calculator | Techfusion Alchemy',
     description:
-      'Calculate exact annual revenue recovered from <45s lead response, manual document parsing elimination, and zero-data-loss DLQ failover.',
+      'Plug in five operational numbers to estimate direct admin cost reduction, prevented sync errors, and conservative revenue upside before scoping a 5-day pilot sprint.',
     url: `${SITE_CONFIG.url}/calculator`,
     type: 'website',
   },

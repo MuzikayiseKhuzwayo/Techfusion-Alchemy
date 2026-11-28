@@ -41,12 +41,16 @@ export const SITE_CONFIG = {
   googleSiteVerification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || '',
 } as const;
 
-export function getCalendlyUrl(sourceSection: string = 'website'): string {
+export function getCalendlyUrl(
+  sourceSection: string = 'website',
+  extraParams?: Record<string, string>
+): string {
   const params = new URLSearchParams({
     utm_source: 'techfusion-alchemy.xyz',
     utm_medium: 'website',
     utm_campaign: 'architecture_session',
     utm_content: sourceSection,
+    ...extraParams,
   });
   return `${SITE_CONFIG.calendlyBaseUrl}?${params.toString()}`;
 }
