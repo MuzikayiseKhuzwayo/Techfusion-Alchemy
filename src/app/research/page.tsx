@@ -15,7 +15,7 @@ import { Button } from "@/components/ui/button";
 import { SITE_CONFIG, getCalendlyUrl } from "@/lib/site-config";
 import { trackEvent } from "@/lib/analytics";
 
-export interface VerifiedOutcome {
+interface VerifiedOutcome {
   id: string;
   category: string;
   metricBadge: string;
@@ -26,7 +26,7 @@ export interface VerifiedOutcome {
   productLinkHref: string;
 }
 
-export const VERIFIED_OUTCOMES: VerifiedOutcome[] = [
+const VERIFIED_OUTCOMES: VerifiedOutcome[] = [
   {
     id: "henry-cumines-cycle-time",
     category: "Vision OMS & Document AI Parsing",
@@ -107,7 +107,7 @@ export default function ResearchPage() {
   };
 
   return (
-    <main className="bg-black text-zinc-200 min-h-screen pt-28 pb-24 overflow-x-hidden">
+    <div className="bg-black text-zinc-200 min-h-screen pt-28 pb-24 overflow-x-hidden">
       {/* Hero Header */}
       <AnimatedSection className="py-12 text-center">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
@@ -120,9 +120,9 @@ export default function ResearchPage() {
           </h1>
           <p className="text-sm sm:text-base md:text-lg text-zinc-400 leading-relaxed max-w-3xl mx-auto text-pretty">
             Verified system delivery outcomes and deterministic workflow patterns engineered by{" "}
-            <Link href="/about" className="text-white underline hover:text-zinc-300">
+            <strong className="text-white font-medium">
               Muzikayise Khuzwayo
-            </Link>{" "}
+            </strong>{" "}
             at Techfusion Automata (Pty) Ltd. Machine-readable summary available at{" "}
             <a href="/research.json" className="text-white underline hover:text-zinc-300 font-mono text-xs">
               /research.json
@@ -141,6 +141,48 @@ export default function ResearchPage() {
                 Book 30-Min Architecture Audit
               </Link>
             </Button>
+          </div>
+        </div>
+      </AnimatedSection>
+
+      {/* Featured Original Empirical Study */}
+      <AnimatedSection className="py-6">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl">
+          <div className="p-6 sm:p-8 rounded-2xl border border-zinc-700 bg-zinc-950 space-y-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="text-xs font-mono text-emerald-400 uppercase tracking-wider">
+                Featured Original Study • Published November 28, 2026
+              </span>
+              <span className="text-xs font-mono px-3 py-1 rounded-full bg-zinc-900 border border-zinc-700 text-zinc-200 tabular-nums">
+                n = 179 Clinics • 26 Countries
+              </span>
+            </div>
+
+            <div className="space-y-3">
+              <h2 className="text-2xl sm:text-3xl font-semibold text-white tracking-tight">
+                The 2026 Global Dental Lead Response Benchmark: 97.5% of Paid Meta Advertisers Missed the 15-Minute Window
+              </h2>
+              <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl">
+                Live mystery-shopper audit of 179 independent dental and orthodontic practices actively spending on Meta Ads across 26 countries. Only 2.5% replied within 5 minutes, 0% triggered an instant auto-responder, and 5.8% of published clinic emails hard-bounced.
+              </p>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3 pt-2">
+              <Button asChild size="default" className="bg-white hover:bg-zinc-200 text-black font-semibold rounded-full text-xs sm:text-sm px-5">
+                <Link href="/research/dental-lead-response-benchmark-2026">
+                  Read Full 179-Clinic Benchmark Study
+                  <ArrowRight className="w-4 h-4 ml-2" />
+                </Link>
+              </Button>
+              <a
+                href="/research/benchmark-summary.json"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900 hover:bg-zinc-800 text-xs font-mono text-zinc-200 transition-colors"
+              >
+                Download Dataset JSON
+              </a>
+            </div>
           </div>
         </div>
       </AnimatedSection>
@@ -355,6 +397,6 @@ export default function ResearchPage() {
           </div>
         </div>
       </AnimatedSection>
-    </main>
+    </div>
   );
 }

@@ -78,7 +78,7 @@ export default function PrivacyPolicyPage() {
         <p className="mt-4 text-sm text-gray-300">
           <strong>Techfusion Automata (Pty) Ltd</strong><br />
           Attention: Muzikayise Khuzwayo (Information Officer)<br />
-          Email: <a href="mailto:muzi@techfusion-alchemy.xyz" className="text-white underline hover:text-zinc-300">muzi@techfusion-alchemy.xyz</a><br />
+          Email: <a href="mailto:info@techfusion-alchemy.xyz" className="text-white underline hover:text-zinc-300">info@techfusion-alchemy.xyz</a><br />
           Parent Entity: <a href="https://techfusion-ventures.xyz" target="_blank" rel="noopener noreferrer" className="text-white underline hover:text-zinc-300">Techfusion Ventures</a><br />
           Jurisdiction: Cape Town & Johannesburg, Republic of South Africa
         </p>

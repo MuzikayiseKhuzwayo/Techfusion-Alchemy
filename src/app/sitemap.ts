@@ -19,16 +19,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.95,
     },
     {
-      url: `${baseUrl}/calculator`,
-      lastModified,
+      url: `${baseUrl}/research/dental-lead-response-benchmark-2026`,
+      lastModified: new Date('2026-11-28'),
       changeFrequency: 'monthly',
       priority: 0.95,
     },
     {
-      url: `${baseUrl}/about`,
+      url: `${baseUrl}/calculator`,
       lastModified,
       changeFrequency: 'monthly',
-      priority: 0.9,
+      priority: 0.95,
     },
     {
       url: `${baseUrl}/contact`,

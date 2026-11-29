@@ -17,7 +17,6 @@ const navLinks = [
   { href: "/#case-studies", label: "Case Studies" },
   { href: "/research", label: "Research" },
   { href: "/calculator", label: "ROI Calculator" },
-  { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];
 

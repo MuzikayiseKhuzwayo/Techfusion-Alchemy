@@ -49,7 +49,6 @@ export function StructuredData() {
         logo: `${SITE_CONFIG.url}/techfusion_automata_jpg_nobg.png`,
         image: SITE_CONFIG.ogImage,
         email: SITE_CONFIG.email,
-        telephone: SITE_CONFIG.telephone,
         taxID: SITE_CONFIG.cipcReg,
         identifier: [
           {
@@ -72,7 +71,7 @@ export function StructuredData() {
           url: SITE_CONFIG.parentUrl,
         },
         founder: {
-          "@id": `${SITE_CONFIG.url}/about#muzikayise-khuzwayo`,
+          "@id": `${SITE_CONFIG.url}/#muzikayise-khuzwayo`,
         },
         address: [
           {
@@ -119,7 +118,6 @@ export function StructuredData() {
             "@type": "ContactPoint",
             contactType: "sales",
             email: SITE_CONFIG.email,
-            telephone: SITE_CONFIG.telephone,
             url: `${SITE_CONFIG.url}/contact`,
             availableLanguage: ["en"],
           },
@@ -188,15 +186,6 @@ export function StructuredData() {
           SITE_CONFIG.parentUrl,
           "https://dubstrata.com",
         ],
-      },
-      {
-        "@type": "ProfilePage",
-        "@id": `${SITE_CONFIG.url}/about#profilepage`,
-        url: `${SITE_CONFIG.url}/about`,
-        name: "About Muzikayise Khuzwayo | Founder & Principal AI Engineer",
-        mainEntity: {
-          "@id": `${SITE_CONFIG.url}/about#muzikayise-khuzwayo`,
-        },
       },
       {
         "@type": "WebSite",

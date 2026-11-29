@@ -9,9 +9,8 @@ export const SITE_CONFIG = {
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://techfusion-alchemy.xyz',
   ogImage: 'https://storage.googleapis.com/techfusion-alchemy-bucket/alchemy/alchemy/og-banner.jpg',
   locale: 'en_ZA',
-  email: 'muzi@techfusion-alchemy.xyz',
-  telephone: '+27-81-813-1933',
-  calendlyBaseUrl: 'https://calendly.com/khuzwayomuzikayise/automated-growth-systems-consultation-30-minutes',
+  email: 'info@techfusion-alchemy.xyz',
+  calendlyBaseUrl: 'https://calendly.com/muzikhuzwayo-techfusion-ventures/30min',
   ecosystemUrls: [
     'https://techfusion-ventures.xyz',
     'https://muzikhuzwayo.xyz',

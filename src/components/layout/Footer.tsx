@@ -59,7 +59,6 @@ export const Footer = () => {
               <li><Link href="/calculator" className="hover:text-white transition-colors">ROI Calculator</Link></li>
               <li><Link href="/#pricing" className="hover:text-white transition-colors">Pilot Sprints</Link></li>
               <li><Link href="/#faq" className="hover:text-white transition-colors">Engineering FAQ</Link></li>
-              <li><Link href="/about" className="hover:text-white transition-colors">About Muzi</Link></li>
               <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
             </ul>
           </div>
@@ -97,8 +96,8 @@ export const Footer = () => {
             </div>
             <div className="pt-3 text-xs text-zinc-400 flex items-center gap-2 font-mono break-all sm:break-normal">
               <Mail className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
-              <a href="mailto:muzi@techfusion-alchemy.xyz" className="hover:text-white underline">
-                muzi@techfusion-alchemy.xyz
+              <a href="mailto:info@techfusion-alchemy.xyz" className="hover:text-white underline">
+                info@techfusion-alchemy.xyz
               </a>
             </div>
           </div>

@@ -222,8 +222,8 @@ export default function LegalPage() {
                     </div>
                     <div>
                       <div className="text-white font-semibold">Official Contact Email:</div>
-                      <a href="mailto:muzi@techfusion-alchemy.xyz" className="text-white underline hover:text-zinc-300">
-                        muzi@techfusion-alchemy.xyz
+                      <a href="mailto:info@techfusion-alchemy.xyz" className="text-white underline hover:text-zinc-300">
+                        info@techfusion-alchemy.xyz
                       </a>
                     </div>
                     <div>
@@ -314,7 +314,7 @@ export default function LegalPage() {
                 <div className="p-4 rounded-xl bg-zinc-900/60 border border-zinc-800 text-xs text-zinc-400 flex flex-col sm:flex-row items-center justify-between gap-3 font-sans">
                   <span>To submit a Data Subject Access Request (DSAR) or request data destruction:</span>
                   <a 
-                    href="mailto:muzi@techfusion-alchemy.xyz?subject=POPIA%20Data%20Subject%20Request"
+                    href="mailto:info@techfusion-alchemy.xyz?subject=POPIA%20Data%20Subject%20Request"
                     className="text-white underline hover:text-zinc-300 font-semibold font-mono"
                   >
                     Email Information Officer →
@@ -352,7 +352,7 @@ export default function LegalPage() {
                       <strong className="text-zinc-200">Registration No:</strong> 2026/399837/07<br />
                       <strong className="text-zinc-200">Head of Private Body:</strong> Muzikayise Khuzwayo (Director)<br />
                       <strong className="text-zinc-200">Postal & Physical Address:</strong> Cape Town & Johannesburg, Republic of South Africa<br />
-                      <strong className="text-zinc-200">Email:</strong> muzi@techfusion-alchemy.xyz<br />
+                      <strong className="text-zinc-200">Email:</strong> info@techfusion-alchemy.xyz<br />
                       <strong className="text-zinc-200">Website:</strong> https://techfusion-ventures.xyz
                     </p>
                   </div>
@@ -528,7 +528,7 @@ export default function LegalPage() {
               </Link>
             </Button>
             <Button asChild variant="outline" size="sm" className="w-full sm:w-auto h-auto whitespace-normal text-center border-zinc-700 bg-zinc-900 text-zinc-200 hover:bg-zinc-800 hover:border-zinc-500 hover:text-white rounded-full text-xs font-mono py-3 px-5">
-              <a href="mailto:muzi@techfusion-alchemy.xyz?subject=Mutual%20NDA%20Request">
+              <a href="mailto:info@techfusion-alchemy.xyz?subject=Mutual%20NDA%20Request">
                 Request Mutual NDA
               </a>
             </Button>
@@ -539,7 +539,7 @@ export default function LegalPage() {
         <div className="sr-only">
           <section>
             <h2>ECTA Section 43 Statutory Disclosures (Act 25 of 2002)</h2>
-            <p>Full Registered Name: Techfusion Automata (Pty) Ltd. CIPC Registration Number: 2026/399837/07. Trading Division: TechFusion Alchemy. Parent Holding: Techfusion Ventures (https://techfusion-ventures.xyz). Sole Director & Principal: Muzikayise Khuzwayo (muzi@techfusion-alchemy.xyz). Operational Base: Cape Town & Johannesburg, Republic of South Africa.</p>
+            <p>Full Registered Name: Techfusion Automata (Pty) Ltd. CIPC Registration Number: 2026/399837/07. Trading Division: TechFusion Alchemy. Parent Holding: Techfusion Ventures (https://techfusion-ventures.xyz). Sole Director & Principal: Muzikayise Khuzwayo (info@techfusion-alchemy.xyz). Operational Base: Cape Town & Johannesburg, Republic of South Africa.</p>
           </section>
           <section>
             <h2>POPIA Act 4 of 2013 & Strict Zero-AI-Model-Training Guarantee</h2>

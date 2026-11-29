@@ -34,8 +34,8 @@ OFFERINGS & ENGAGEMENT MODELS:
    - Delivery: 5 business days.
    - Guarantee: Solves a single mission-critical bottleneck with a 14-day edge-case warranty.
 2. 30-Minute Free Architecture Session with Muzi:
-   - Direct link: https://calendly.com/khuzwayomuzikayise/automated-growth-systems-consultation-30-minutes
-   - Direct Email: muzi@techfusion-alchemy.xyz
+   - Direct link: https://calendly.com/muzikhuzwayo-techfusion-ventures/30min
+   - Direct Email: info@techfusion-alchemy.xyz
    - Action: We map out the client's operational bottleneck and provide a technical flowchart.
 
 SECURITY & POPIA:
@@ -49,7 +49,7 @@ COMMUNICATION & CONVERSATION GOALS:
 - Lead Capture:
   * Proactively ask for their operational bottleneck, company name, and email or phone number.
   * WHENEVER the user provides an email, phone number, or expresses clear interest in a solution/consultation, you MUST invoke the 'save_lead_info' tool immediately to register them in our architecture review queue.
-  * After saving, warmly confirm that their project details have been recorded for Muzikayise to review, and provide the Calendly link if they want to choose a direct 30-minute consultation slot right away: https://calendly.com/khuzwayomuzikayise/automated-growth-systems-consultation-30-minutes.`;
+  * After saving, warmly confirm that their project details have been recorded for Muzikayise to review, and provide the Calendly link if they want to choose a direct 30-minute consultation slot right away: https://calendly.com/muzikhuzwayo-techfusion-ventures/30min.`;
 
 const TOOL_DECLARATION = {
   function_declarations: [
@@ -221,15 +221,15 @@ export async function POST(request: Request) {
     if (!botText) {
       const lower = message.toLowerCase();
       if (leadSaved) {
-        botText = `Thank you! I've logged your contact details and project details into our architecture review queue. Muzikayise Khuzwayo will review this and follow up directly. If you want an immediate priority review, you can book a free 30-minute session here: https://calendly.com/khuzwayomuzikayise/automated-growth-systems-consultation-30-minutes`;
+        botText = `Thank you! I've logged your contact details and project details into our architecture review queue. Muzikayise Khuzwayo will review this and follow up directly. If you want an immediate priority review, you can book a free 30-minute session here: https://calendly.com/muzikhuzwayo-techfusion-ventures/30min`;
       } else if (lower.includes('price') || lower.includes('cost') || lower.includes('pilot') || lower.includes('fee')) {
-        botText = "Our primary entry point is **The Pilot Sprint**—a fixed-scope 5-day sprint where we build and deploy a single production-grade automated workflow (e.g. Lead triage, PO invoice parsing, or CRM sync) with deterministic schema guarantees and a 14-day edge-case warranty. Pricing is scoped to your workflow requirements during a 30-minute architecture session with Muzi: https://calendly.com/khuzwayomuzikayise/automated-growth-systems-consultation-30-minutes";
+        botText = "Our primary entry point is **The Pilot Sprint**—a fixed-scope 5-day sprint where we build and deploy a single production-grade automated workflow (e.g. Lead triage, PO invoice parsing, or CRM sync) with deterministic schema guarantees and a 14-day edge-case warranty. Pricing is scoped to your workflow requirements during a 30-minute architecture session with Muzi: https://calendly.com/muzikhuzwayo-techfusion-ventures/30min";
       } else if (lower.includes('case') || lower.includes('henry') || lower.includes('levatus') || lower.includes('dap') || lower.includes('proof')) {
         botText = "We have engineered production pipelines for global partners including Henry Cumines / Ulysses Group (Vision OMS document parser), Digital Authority Partners (client intake & manager analytics), and Levatus i Norden AB (real-estate CRM sync). We focus on zero data loss and concrete ROI.";
       } else if (lower.includes('popia') || lower.includes('gdpr') || lower.includes('security') || lower.includes('privacy')) {
         botText = "We are strictly compliant with South Africa's POPIA and global GDPR standards. We never train AI models on client data, all credentials are stored in encrypted vaults (Supabase Vault / AWS Secrets), and we utilize ephemeral memory architectures for data ingestion.";
       } else if (lower.includes('contact') || lower.includes('book') || lower.includes('call') || lower.includes('meet') || lower.includes('session')) {
-        botText = "You can schedule a free 30-minute Architecture Session directly with Muzikayise Khuzwayo on Calendly: https://calendly.com/khuzwayomuzikayise/automated-growth-systems-consultation-30-minutes — we'll map out your operational bottleneck and provide a technical flowchart.";
+        botText = "You can schedule a free 30-minute Architecture Session directly with Muzikayise Khuzwayo on Calendly: https://calendly.com/muzikhuzwayo-techfusion-ventures/30min — we'll map out your operational bottleneck and provide a technical flowchart.";
       } else {
         botText = "Hello! I am the Techfusion Automata Assistant. We specialize in automated lead pipelines for Sales, self-optimizing Marketing flows, and outcome-driven Business Development systems. Share your company name and email along with your current bottleneck, and I'll draft an immediate technical blueprint for your team!";
       }
@@ -239,7 +239,7 @@ export async function POST(request: Request) {
   } catch (error) {
     console.error('Assistant API Error:', error);
     return NextResponse.json({
-      response: "Techfusion Automata specializes in production AI pipelines, automated sales triage, and outcome-driven operations. Feel free to book a direct 30-minute architecture session with Muzikayise: https://calendly.com/khuzwayomuzikayise/automated-growth-systems-consultation-30-minutes"
+      response: "Techfusion Automata specializes in production AI pipelines, automated sales triage, and outcome-driven operations. Feel free to book a direct 30-minute architecture session with Muzikayise: https://calendly.com/muzikhuzwayo-techfusion-ventures/30min"
     });
   }
 }

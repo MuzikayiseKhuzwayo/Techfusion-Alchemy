@@ -103,7 +103,7 @@ export default function TermsOfServicePage() {
           Registration: 2026/399837/07<br />
           Parent: Techfusion Ventures (https://techfusion-ventures.xyz)<br />
           Director: Muzikayise Khuzwayo<br />
-          Email: <a href="mailto:muzi@techfusion-alchemy.xyz" className="text-white underline hover:text-zinc-300">muzi@techfusion-alchemy.xyz</a>
+          Email: <a href="mailto:info@techfusion-alchemy.xyz" className="text-white underline hover:text-zinc-300">info@techfusion-alchemy.xyz</a>
         </p>
       </LegalSection>
 

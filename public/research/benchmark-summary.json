@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-11-28T09:24:41.484Z",
+  "study_name": "Global Dental Ad-Spend & Lead Response Benchmark 2026",
+  "sla_cutoff_minutes": 15,
+  "totals": {
+    "clinics_tracked": 179,
+    "clinics_with_public_email": 86,
+    "clinics_benchmarked": 81,
+    "missed_15min_window_count": 79,
+    "missed_15min_window_pct": 97.5,
+    "replied_under_5min_count": 2,
+    "replied_under_5min_pct": 2.5,
+    "replied_5_to_15min_count": 0,
+    "auto_responder_pct": 0
+  },
+  "by_region": {
+    "Netherlands": {
+      "total": 3,
+      "benchmarked": 1,
+      "lost": 1
+    },
+    "Turkey": {
+      "total": 3,
+      "benchmarked": 2,
+      "lost": 2
+    },
+    "Spain": {
+      "total": 1,
+      "benchmarked": 1,
+      "lost": 1
+    },
+    "India": {
+      "total": 6,
+      "benchmarked": 5,
+      "lost": 4
+    },
+    "South Africa": {
+      "total": 1,
+      "benchmarked": 1,
+      "lost": 1
+    },
+    "UK": {
+      "total": 16,
+      "benchmarked": 9,
+      "lost": 9
+    },
+    "USA": {
+      "total": 85,
+      "benchmarked": 27,
+      "lost": 27
+    },
+    "Canada": {
+      "total": 13,
+      "benchmarked": 10,
+      "lost": 10
+    },
+    "Nigeria": {
+      "total": 1,
+      "benchmarked": 1,
+      "lost": 1
+    },
+    "Hungary": {
+      "total": 1,
+      "benchmarked": 1,
+      "lost": 1
+    },
+    "Australia": {
+      "total": 21,
+      "benchmarked": 10,
+      "lost": 9
+    },
+    "Thailand": {
+      "total": 2,
+      "benchmarked": 1,
+      "lost": 1
+    },
+    "Philippines": {
+      "total": 2,
+      "benchmarked": 2,
+      "lost": 2
+    },
+    "Japan": {
+      "total": 4,
+      "benchmarked": 0,
+      "lost": 0
+    },
+    "Sweden": {
+      "total": 1,
+      "benchmarked": 0,
+      "lost": 0
+    },
+    "Czech Republic": {
+      "total": 1,
+      "benchmarked": 1,
+      "lost": 1
+    },
+    "Chile": {
+      "total": 1,
+      "benchmarked": 0,
+      "lost": 0
+    },
+    "Vietnam": {
+      "total": 3,
+      "benchmarked": 2,
+      "lost": 2
+    },
+    "New Zealand": {
+      "total": 4,
+      "benchmarked": 2,
+      "lost": 2
+    },
+    "Bulgaria": {
+      "total": 1,
+      "benchmarked": 1,
+      "lost": 1
+    },
+    "Taiwan": {
+      "total": 3,
+      "benchmarked": 0,
+      "lost": 0
+    },
+    "Moldova": {
+      "total": 1,
+      "benchmarked": 1,
+      "lost": 1
+    },
+    "Germany": {
+      "total": 1,
+      "benchmarked": 0,
+      "lost": 0
+    },
+    "Poland": {
+      "total": 1,
+      "benchmarked": 0,
+      "lost": 0
+    },
+    "Malaysia": {
+      "total": 2,
+      "benchmarked": 2,
+      "lost": 2
+    },
+    "Croatia": {
+      "total": 1,
+      "benchmarked": 1,
+      "lost": 1
+    }
+  }
+}

@@ -13,7 +13,7 @@
 - **Parent Holding Group:** Techfusion Ventures (`https://techfusion-ventures.xyz`)
 - **Primary Canonical Domain:** `https://techfusion-alchemy.xyz`
 - **Sole Director, Founder & Principal Engineer:** Muzikayise Wiston Khuzwayo
-- **Official Contact Email:** `muzi@techfusion-alchemy.xyz` | **Telephone:** `+27 81 813 1933`
+- **Official Contact Email:** `info@techfusion-alchemy.xyz`
 - **Direct Technical Consultation (30-Min Architecture Session):** `https://calendly.com/khuzwayomuzikayise/automated-growth-systems-consultation-30-minutes`
 - **Operating Base:** Cape Town & Johannesburg, Republic of South Africa (serving clients globally across the UK, US, Europe, Australia, and Africa)
 - **Digital Embassy JSON Endpoints:**
@@ -97,7 +97,7 @@
 ## 6. Statutory Compliance, Security & POPIA Governance
 
 - **Strict Zero-AI-Model-Training Guarantee:** Techfusion Automata warrants that no client data, customer database records, webhook payloads, or business workflows are ever used to train, retrain, or fine-tune public or third-party LLMs.
-- **POPIA (Act 4 of 2013) & GDPR Compliance:** Full adherence to all 8 lawful processing conditions and Section 72 cross-border transfer safeguards. Designated Information Officer: Muzikayise Khuzwayo (`muzi@techfusion-alchemy.xyz`).
+- **POPIA (Act 4 of 2013) & GDPR Compliance:** Full adherence to all 8 lawful processing conditions and Section 72 cross-border transfer safeguards. Designated Information Officer: Muzikayise Khuzwayo (`info@techfusion-alchemy.xyz`).
 - **ECTA (Act 25 of 2002) Section 43 & Section 13:** Full statutory company disclosures and legally binding electronic SOW/NDA execution.
 - **CPA (Act 68 of 2008) Section 54 & Section 49:** 14-day defect remediation warranty and plain-language liability notices.
 - **Cybercrimes Act (Act 19 of 2020) Vault Controls:** Client API keys and secrets are stored inside hardware-encrypted secret vaults (Supabase Vault / AWS KMS) with least-privilege scoping.

@@ -97,7 +97,8 @@ const ChatMessage = ({ message }: { message: Message }) => {
 
 export function AlchemyChatbot() {
   const pathname = usePathname();
-  const isCalculatorRoute = pathname?.startsWith('/calculator') ?? false;
+  const isQuietRoute =
+    (pathname?.startsWith('/calculator') || pathname?.startsWith('/research')) ?? false;
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<Message[]>([
     { 
@@ -121,10 +122,10 @@ export function AlchemyChatbot() {
     sessionIdRef.current = storedSessionId;
   }, []);
 
-  // Pop up and try to start a conversation on non-calculator landing pages
+  // Pop up and try to start a conversation on non-editorial/non-calculator landing pages
   useEffect(() => {
-    if (isCalculatorRoute) return;
-    const hasPopped = sessionStorage.getItem(HAS_POPOED_KEY(HAS_POPPED_KEY));
+    if (isQuietRoute) return;
+    const hasPopped = sessionStorage.getItem(HAS_POPPED_KEY);
     if (!hasPopped) {
       const timer = setTimeout(() => {
         setIsOpen(true);
@@ -133,11 +134,7 @@ export function AlchemyChatbot() {
 
       return () => clearTimeout(timer);
     }
-  }, [isCalculatorRoute]);
-
-  function HAS_POPOED_KEY(key: string) {
-    return key;
-  }
+  }, [isQuietRoute]);
 
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
@@ -198,9 +195,14 @@ export function AlchemyChatbot() {
   return (
     <Sheet open={isOpen} onOpenChange={handleOpenChange}>
       <SheetTrigger asChild>
-        <div className="fixed bottom-6 right-6 z-50 flex items-center gap-3">
-          {/* Subtle invitation teaser when sheet is closed (hidden on /calculator so it never overlaps results) */}
-          {!isOpen && !isCalculatorRoute && (
+        <div
+          className={cn(
+            'fixed z-50 flex items-center gap-3',
+            isQuietRoute ? 'bottom-4 right-4' : 'bottom-6 right-6'
+          )}
+        >
+          {/* Subtle invitation teaser when sheet is closed (hidden on /calculator and /research so it never overlaps content) */}
+          {!isOpen && !isQuietRoute && (
             <motion.div
               initial={{ opacity: 0, x: 20, scale: 0.9 }}
               animate={{ opacity: 1, x: 0, scale: 1 }}
@@ -220,7 +222,10 @@ export function AlchemyChatbot() {
           >
             <Button
               size="icon"
-              className="relative group h-14 w-14 rounded-full bg-white hover:bg-zinc-200 text-black shadow-[0_0_25px_rgba(255,255,255,0.3)] transition-all"
+              className={cn(
+                'relative group rounded-full bg-white hover:bg-zinc-200 text-black shadow-[0_0_25px_rgba(255,255,255,0.3)] transition-all',
+                isQuietRoute ? 'h-11 w-11' : 'h-14 w-14'
+              )}
               aria-label="Open Chat"
             >
               <span className="absolute -top-1 -right-1 flex h-4 w-4">

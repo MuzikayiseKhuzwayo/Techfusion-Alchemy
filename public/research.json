@@ -7,6 +7,15 @@
   "disclosure": "The N=14,280 production execution, 4,120 supplier PDF, and 1,840 lead-event benchmark figures currently displayed on /research, /calculator, and /llms*.txt lack verifiable raw execution logs in the repository and conflict with N=18,400 on techfusion-ventures.xyz. They are flagged unverified pending direct production log exports from n8n/Supabase.",
   "verified_empirical_evidence": [
     {
+      "id": "dental-lead-response-benchmark-2026",
+      "title": "The 2026 Global Dental Lead Response Benchmark (n = 179 Active Meta Advertisers, 26 Countries)",
+      "verified_finding": "97.5% (79 of 81) of delivered mystery-shopper patient enquiries missed the 15-minute response window; 2.5% (2 of 81) replied under 5 minutes; 0% triggered an instant auto-responder; 5.8% (5 of 86) of published clinic emails hard-bounced.",
+      "source": "Techfusion Alchemy Live Mystery-Shopper Study (November 2026)",
+      "url": "https://techfusion-alchemy.xyz/research/dental-lead-response-benchmark-2026",
+      "dataset_url": "https://techfusion-alchemy.xyz/research/benchmark-summary.json",
+      "status": "verified"
+    },
+    {
       "id": "henry-cumines-cycle-time",
       "title": "Henry Cumines Pty Ltd Purchase Order & OMS Automation",
       "verified_finding": "Automated email-to-PO n8n + LLM + relational SKU verification compressed supplier purchase order reconciliation from up to 3 full business days down to minutes.",
