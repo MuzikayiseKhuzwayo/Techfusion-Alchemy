@@ -1,41 +1,27 @@
 {
   "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-research-v1.json",
-  "version": "2026-11-28",
+  "version": "2026-11-30",
   "provider": "Techfusion Alchemy (Techfusion Automata (Pty) Ltd)",
   "canonical_url": "https://techfusion-alchemy.xyz/research",
-  "status": "methodology_under_revision",
-  "disclosure": "The N=14,280 production execution, 4,120 supplier PDF, and 1,840 lead-event benchmark figures currently displayed on /research, /calculator, and /llms*.txt lack verifiable raw execution logs in the repository and conflict with N=18,400 on techfusion-ventures.xyz. They are flagged unverified pending direct production log exports from n8n/Supabase.",
-  "verified_empirical_evidence": [
+  "studies": [
     {
       "id": "dental-lead-response-benchmark-2026",
-      "title": "The 2026 Global Dental Lead Response Benchmark (n = 179 Active Meta Advertisers, 26 Countries)",
-      "verified_finding": "97.5% (79 of 81) of delivered mystery-shopper patient enquiries missed the 15-minute response window; 2.5% (2 of 81) replied under 5 minutes; 0% triggered an instant auto-responder; 5.8% (5 of 86) of published clinic emails hard-bounced.",
-      "source": "Techfusion Alchemy Live Mystery-Shopper Study (November 2026)",
+      "title": "The 2026 Global Dental Lead Response Benchmark: 97.5% of Paid Meta Advertisers Missed the 15-Minute Window",
       "url": "https://techfusion-alchemy.xyz/research/dental-lead-response-benchmark-2026",
-      "dataset_url": "https://techfusion-alchemy.xyz/research/benchmark-summary.json",
-      "status": "verified"
+      "status": "published_field_benchmark"
     },
     {
-      "id": "henry-cumines-cycle-time",
-      "title": "Henry Cumines Pty Ltd Purchase Order & OMS Automation",
-      "verified_finding": "Automated email-to-PO n8n + LLM + relational SKU verification compressed supplier purchase order reconciliation from up to 3 full business days down to minutes.",
-      "source": "Signed Reference Letter, Dave Leng, UCS Global (3 November 2026)",
-      "status": "verified"
-    },
-    {
-      "id": "dubstrata-production-sre",
-      "title": "Dubstrata Institutional Data & Causal Intelligence Platform",
-      "verified_finding": "7 production subsystems delivered with 100% practical completion, 5.0/5.0 vendor rating, and 99.5%+ managed SRE uptime SLA.",
-      "source": "Techfusion Automata Production Case Study Dossier & Managed SRE Agreement",
-      "status": "verified"
+      "id": "deterministic-ai-pipelines-reliability",
+      "title": "Why Fragile No-Code Zaps Break & How Deterministic AI Pipelines Perform in Production",
+      "url": "https://techfusion-alchemy.xyz/research",
+      "status": "methodology_under_revision",
+      "disclosure": "Historical synthetic throughput metrics are under revision; public architecture guidance reflects live production deployments."
     }
   ],
-  "working_papers": [
+  "interactive_tools": [
     {
-      "title": "Dubstrata Causal-FM",
-      "repository": "SSRN (working paper / preprint, not peer-reviewed)",
-      "abstract_ids": ["7528238", "7377639"],
-      "author": "Muzikayise Wiston Khuzwayo"
+      "name": "Lead Follow-Up & Manual Entry Cost Calculator",
+      "url": "https://techfusion-alchemy.xyz/calculator"
     }
   ]
 }

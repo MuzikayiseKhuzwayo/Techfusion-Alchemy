@@ -3,12 +3,13 @@
 
 import React from "react";
 import { AnimatedSection } from "./animated-section";
-import { FAQ_ITEMS } from "@/components/seo/structured-data";
+import { FAQ_ITEMS, HomeFaqStructuredData } from "@/components/seo/structured-data";
 import { HelpCircle, ChevronDown } from "lucide-react";
 
 export const FAQSection = () => {
   return (
     <section id="faq" className="bg-black border-t border-zinc-900">
+      <HomeFaqStructuredData />
       <AnimatedSection className="py-20 sm:py-28">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
         <div className="text-center max-w-3xl mx-auto mb-14">
