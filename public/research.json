@@ -1,6 +1,6 @@
 {
   "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-research-v1.json",
-  "version": "2026-11-30",
+  "version": "2026-12-08",
   "provider": "Techfusion Alchemy (Techfusion Automata (Pty) Ltd)",
   "canonical_url": "https://techfusion-alchemy.xyz/research",
   "studies": [
@@ -8,20 +8,48 @@
       "id": "dental-lead-response-benchmark-2026",
       "title": "The 2026 Global Dental Lead Response Benchmark: 97.5% of Paid Meta Advertisers Missed the 15-Minute Window",
       "url": "https://techfusion-alchemy.xyz/research/dental-lead-response-benchmark-2026",
-      "status": "published_field_benchmark"
+      "dataset_summary_url": "https://techfusion-alchemy.xyz/research/benchmark-summary.json",
+      "published_date": "2026-11-28",
+      "status": "published_field_benchmark",
+      "sample": {
+        "clinics_audited": 179,
+        "countries": 26,
+        "delivered_enquiries": 81,
+        "missed_15min_sla_pct": 97.5,
+        "sub_5min_reply_pct": 2.5,
+        "instant_auto_responder_pct": 0.0
+      }
     },
     {
       "id": "deterministic-ai-pipelines-reliability",
       "title": "Why Fragile No-Code Zaps Break & How Deterministic AI Pipelines Perform in Production",
       "url": "https://techfusion-alchemy.xyz/research",
-      "status": "methodology_under_revision",
-      "disclosure": "Historical synthetic throughput metrics are under revision; public architecture guidance reflects live production deployments."
+      "status": "signed_reference_evidence",
+      "disclosure": "Published outcomes trace strictly to signed client reference letters (UCS Global, Levatus i Norden AB), documented handover records (Dubstrata, PerformanceX), and empirical field audits. Historical aggregate estimates have been retired."
+    }
+  ],
+  "working_papers_preprints": [
+    {
+      "id": "ssrn-7377639",
+      "title": "Dubstrata: A Cryptographically Verified Causal Knowledge Graph and Decentralised Prediction Market Microstructure Architecture",
+      "status": "preprint_not_peer_reviewed",
+      "abstract_id": "7377639",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639"
+    },
+    {
+      "id": "ssrn-7539038",
+      "title": "Dubstrata Causal-FM",
+      "status": "preprint_not_peer_reviewed",
+      "abstract_id": "7539038",
+      "url": "https://papers.ssrn.com/abstract=7539038"
     }
   ],
   "interactive_tools": [
     {
-      "name": "Lead Follow-Up & Manual Entry Cost Calculator",
-      "url": "https://techfusion-alchemy.xyz/calculator"
+      "name": "B2B Speed-to-Lead, Document AI & DLQ ROI Calculator",
+      "url": "https://techfusion-alchemy.xyz/calculator",
+      "type": "deterministic_scenario_model",
+      "currencies": ["USD", "ZAR", "GBP", "EUR"]
     }
   ]
 }

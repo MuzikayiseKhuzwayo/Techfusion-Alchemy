@@ -49,6 +49,7 @@ export function StructuredData() {
         logo: `${SITE_CONFIG.url}/techfusion_automata_jpg_nobg.png`,
         image: SITE_CONFIG.ogImage,
         email: SITE_CONFIG.email,
+        telephone: "+27-81-813-1933",
         taxID: SITE_CONFIG.cipcReg,
         identifier: [
           {
@@ -158,11 +159,11 @@ export function StructuredData() {
       },
       {
         "@type": "Person",
-        "@id": `${SITE_CONFIG.url}/about#muzikayise-khuzwayo`,
+        "@id": `${SITE_CONFIG.url}/#muzikayise-khuzwayo`,
         name: SITE_CONFIG.founder.name,
         alternateName: SITE_CONFIG.founder.shortName,
         jobTitle: SITE_CONFIG.founder.role,
-        url: `${SITE_CONFIG.url}/about`,
+        url: SITE_CONFIG.founder.personalSite,
         mainEntityOfPage: SITE_CONFIG.founder.personalSite,
         worksFor: {
           "@id": `${SITE_CONFIG.url}/#organization`,
@@ -177,14 +178,14 @@ export function StructuredData() {
           "Dell Young Leaders Scholar (Top 50 University-Wide)",
         ],
         sameAs: [
-          SITE_CONFIG.founder.personalSite,
+          ...SITE_CONFIG.ecosystemUrls,
           SITE_CONFIG.founder.linkedinUrl,
           SITE_CONFIG.founder.githubUrl,
           SITE_CONFIG.founder.youtubeUrl,
           SITE_CONFIG.founder.twitterUrl,
           SITE_CONFIG.founder.upworkUrl,
-          SITE_CONFIG.parentUrl,
-          "https://dubstrata.com",
+          "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639",
+          "https://papers.ssrn.com/abstract=7539038",
         ],
       },
       {

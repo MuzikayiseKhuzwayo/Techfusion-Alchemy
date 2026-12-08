@@ -206,14 +206,14 @@ export default function ResearchPage() {
             </div>
 
             <div className="p-4 rounded-xl bg-zinc-900/80 border border-zinc-700 text-xs sm:text-sm text-zinc-200 leading-relaxed">
-              <strong className="text-white font-mono block mb-1">Methodology Status — Under Production Log Revision:</strong>
-              Earlier aggregate benchmark numbers (previously listed as N = 14,280 runs) have been withdrawn pending a verified, log-backed production export from our managed n8n and Supabase instances. Every outcome published below traces directly to signed client reference letters or production handover documentation.
+              <strong className="text-white font-mono block mb-1">Methodology Standard — Signed Reference &amp; Empirical Evidence Only:</strong>
+              Earlier aggregate benchmark estimates have been retired; every outcome and study published below traces directly to empirical field audits (including the 179-clinic 2026 Global Dental Lead Response Benchmark), signed client reference letters, or production handover documentation.
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs sm:text-sm text-zinc-300 leading-relaxed">
               <div className="p-4 rounded-xl bg-zinc-900/60 border border-zinc-800">
                 <strong className="text-white font-mono block mb-1">1. Evidence Rule</strong>
-                We publish only outcomes verified by signed client references (UCS Global, Levatus i Norden AB) or documented system handovers (Dubstrata, PerformanceX), with zero fabricated post-handover ROI percentages.
+                We publish only outcomes verified by signed client references (UCS Global, Levatus i Norden AB), documented system handovers (Dubstrata, PerformanceX), or reproducible empirical datasets.
               </div>
               <div className="p-4 rounded-xl bg-zinc-900/60 border border-zinc-800">
                 <strong className="text-white font-mono block mb-1">2. Architecture Definitions</strong>
@@ -222,7 +222,7 @@ export default function ResearchPage() {
               </div>
               <div className="p-4 rounded-xl bg-zinc-900/60 border border-zinc-800">
                 <strong className="text-white font-mono block mb-1">3. Working Papers</strong>
-                Quantitative causal modelling research (<strong className="text-white">Dubstrata Causal-FM</strong>) is hosted as working papers on SSRN (Abstract IDs: 7528238 &amp; 7377639; preprints, not peer-reviewed).
+                Quantitative causal modelling research (<strong className="text-white">Dubstrata Causal-FM</strong>) is hosted as working papers on SSRN (Abstract IDs: 7377639 &amp; 7539038; preprints, not peer-reviewed).
               </div>
             </div>
           </div>

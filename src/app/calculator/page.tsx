@@ -977,6 +977,45 @@ export default function CalculatorPage() {
               </pre>
             </div>
           )}
+
+          {/* Calculator FAQ (Matches FAQPage JSON-LD in layout.tsx) */}
+          <section
+            aria-labelledby="calculator-faq-heading"
+            className="mt-14 pt-10 border-t border-zinc-800 space-y-5"
+          >
+            <h2
+              id="calculator-faq-heading"
+              className="text-xl sm:text-2xl font-semibold tracking-tight text-white"
+            >
+              Calculator Methodology &amp; Frequently Asked Questions
+            </h2>
+            <dl className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-5 space-y-2">
+                <dt className="text-sm font-semibold text-white">
+                  Are the outputs from the Techfusion Alchemy ROI Calculator guaranteed?
+                </dt>
+                <dd className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                  No. The calculator is an illustrative deterministic scenario-modelling tool based on your own operational inputs and conservative/base/upside assumptions. Actual commercial outcomes depend on your sales process, CRM hygiene, and implementation scope.
+                </dd>
+              </div>
+              <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-5 space-y-2">
+                <dt className="text-sm font-semibold text-white">
+                  Which currencies does the B2B Automation ROI Calculator support?
+                </dt>
+                <dd className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                  The calculator supports live switching across USD, ZAR, GBP, and EUR, automatically converting baseline pilot assumptions and displaying monthly savings, annualised net ROI, and payback period.
+                </dd>
+              </div>
+              <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-5 space-y-2">
+                <dt className="text-sm font-semibold text-white">
+                  What baseline pilot investment does the calculator assume?
+                </dt>
+                <dd className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                  The interactive model defaults to USD 2,500–3,500 (or USD 4,500 for multi-stage Vision OMS presets) as an illustrative pilot baseline. Exact engagement pricing is confirmed via a written Statement of Work after a free 30-minute Architecture Session.
+                </dd>
+              </div>
+            </dl>
+          </section>
         </div>
       </AnimatedSection>
     </div>

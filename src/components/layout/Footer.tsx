@@ -54,7 +54,9 @@ export const Footer = () => {
             <ul className="space-y-2.5 text-xs font-mono text-zinc-400">
               <li><Link href="/#solutions" className="hover:text-white transition-colors">Solutions</Link></li>
               <li><Link href="/#architecture" className="hover:text-white transition-colors">Data Flow & DLQ</Link></li>
-              <li><Link href="/#case-studies" className="hover:text-white transition-colors">Case Studies</Link></li>
+              <li><Link href="/case-studies" className="hover:text-white transition-colors">Case Studies</Link></li>
+              <li><Link href="/services/n8n-dlq-vs-zapier-make" className="hover:text-white transition-colors">n8n DLQ vs. Zapier</Link></li>
+              <li><Link href="/services/vision-oms-document-ai" className="hover:text-white transition-colors">Vision OMS &amp; Document AI</Link></li>
               <li><Link href="/research" className="hover:text-white transition-colors">Benchmark Research</Link></li>
               <li><Link href="/calculator" className="hover:text-white transition-colors">ROI Calculator</Link></li>
               <li><Link href="/#pricing" className="hover:text-white transition-colors">Pilot Sprints</Link></li>

@@ -1,38 +1,35 @@
 {
   "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-pricing-v1.json",
-  "version": "2026-11-28",
+  "version": "2026-12-08",
   "provider": "Techfusion Alchemy (Techfusion Automata (Pty) Ltd)",
   "canonical_url": "https://techfusion-alchemy.xyz/#pricing",
   "currency": "USD",
-  "pricing_transparency_note": "Public rate cards are not fixed on the website (commit 8aa5118 removed concrete prices); exact fees are confirmed via Statement of Work (SOW) after a free 30-minute Architecture Session. Calculator baseline inputs default to USD 2,500–3,500 for pilot workflows.",
-  "engagement_models": [
+  "pricing_model": "Fixed-scope Statement of Work (SOW) after a free 30-minute Architecture Session; illustrative ROI/pilot calculator baseline USD 2,500–3,500 (USD 4,500 for multi-stage Vision OMS presets).",
+  "packages": [
     {
       "id": "pilot-sprint",
-      "name": "The Pilot Sprint",
+      "name": "The 5-Day Pilot Sprint",
       "recommended": true,
       "turnaround": "5 business days from SOW sign-off",
-      "pricing": "unverified — fixed-scope SOW quote; interactive ROI calculator baseline defaults to USD 2,500–3,500",
-      "warranty": "14-day bugfix and edge-case remediation warranty",
-      "includes": [
-        "1 self-contained production workflow (e.g. lead triage, PO parsing, CRM sync)",
+      "warranty": "14-day bugfix & edge-case remediation warranty",
+      "deliverables": [
+        "1 self-contained production workflow (lead triage, PO parsing, or CRM sync)",
         "Deterministic JSON / Pydantic schema validation",
         "Dead-letter queue (DLQ) failover & Slack/Telegram alerting",
         "Mutual NDA & architecture diagram"
       ],
-      "booking_url": "https://calendly.com/khuzwayomuzikayise/automated-growth-systems-consultation-30-minutes"
+      "booking_url": "https://calendly.com/muzikhuzwayo-techfusion-ventures/30min"
     },
     {
       "id": "core-pipeline-build",
       "name": "Core Pipeline Build",
       "recommended": false,
-      "turnaround": "Milestone-based",
-      "pricing": "unverified — scoped to multi-stage architecture via SOW",
+      "turnaround": "Milestone-based custom SOW",
       "warranty": "30-day post-deployment engineering warranty",
-      "includes": [
-        "Multi-stage orchestration across n8n, Supabase, and Python/FastAPI microservices",
-        "Bi-directional CRM/ERP synchronisation",
-        "Multi-document Vision OCR & schema validation",
-        "Staging environment & UAT testing"
+      "deliverables": [
+        "Multi-stage orchestration across n8n, Supabase, FastAPI, and Vision OCR",
+        "Bi-directional CRM & ERP synchronisation",
+        "Staging validation, UAT, and team documentation"
       ],
       "scoping_url": "https://techfusion-alchemy.xyz/contact"
     },
@@ -41,27 +38,27 @@
       "name": "Fractional Automation Lead",
       "recommended": false,
       "turnaround": "Monthly retainer (capped at 3 concurrent clients)",
-      "pricing": "unverified — monthly retainer scoped on enquiry; 30-day cancellation notice",
-      "warranty": "Automated DLQ alerting + priority engineering remediation",
-      "includes": [
-        "Direct Slack/Teams channel with Muzikayise Khuzwayo",
-        "Continuous workflow creation and tuning",
-        "Automated DLQ alerting and proactive stack audits"
+      "warranty": "Written SOW SLA & 30-day cancellation notice",
+      "deliverables": [
+        "Direct Slack/Teams channel with Principal Engineer Muzikayise Khuzwayo",
+        "Continuous workflow engineering & proactive stack audits",
+        "Automated DLQ alerting with business-hours SLA remediation"
       ],
       "scoping_url": "https://techfusion-alchemy.xyz/contact"
     }
   ],
-  "free_tools": [
+  "free_tools_and_consultations": [
     {
       "name": "30-Minute Architecture Session",
       "price": 0,
       "currency": "USD",
-      "url": "https://calendly.com/khuzwayomuzikayise/automated-growth-systems-consultation-30-minutes"
+      "url": "https://calendly.com/muzikhuzwayo-techfusion-ventures/30min"
     },
     {
       "name": "B2B Speed-to-Lead, Document AI & DLQ ROI Calculator",
       "price": 0,
       "currency": "USD",
+      "supported_currencies": ["USD", "ZAR", "GBP", "EUR"],
       "url": "https://techfusion-alchemy.xyz/calculator"
     }
   ]

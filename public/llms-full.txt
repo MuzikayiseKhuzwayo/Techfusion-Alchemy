@@ -14,7 +14,8 @@
 - **Primary Canonical Domain:** `https://techfusion-alchemy.xyz`
 - **Sole Director, Founder & Principal Engineer:** Muzikayise Wiston Khuzwayo
 - **Official Contact Email:** `info@techfusion-alchemy.xyz`
-- **Direct Technical Consultation (30-Min Architecture Session):** `https://calendly.com/khuzwayomuzikayise/automated-growth-systems-consultation-30-minutes`
+- **Telephone:** `+27 81 813 1933`
+- **Direct Technical Consultation (30-Min Architecture Session):** `https://calendly.com/muzikhuzwayo-techfusion-ventures/30min`
 - **Operating Base:** Cape Town & Johannesburg, Republic of South Africa (serving clients globally across the UK, US, Europe, Australia, and Africa)
 - **Digital Embassy JSON Endpoints:**
   - `https://techfusion-alchemy.xyz/company.json`
@@ -28,7 +29,7 @@
 ## 2. Founder Profile: Muzikayise Wiston Khuzwayo
 
 - **Academic Background:** Electrical & Computer Engineering at the University of Cape Town (UCT) — recognised on the **Dean's Merit List** and selected as a **Dell Young Leaders Scholar** (top 50 university-wide leadership cohort). Secondary education scholarship alumnus of the *Deutsche Internationale Schule Johannesburg* (DSJ).
-- **Working Papers:** Author of quantitative causal AI working papers on SSRN: **Dubstrata Causal-FM** (SSRN Abstract IDs: `7528238` and `7377639`; preprints, not peer-reviewed).
+- **Working Papers:** Author of quantitative causal AI working papers on SSRN: **Dubstrata Causal Knowledge Graph** (SSRN Abstract ID `7377639`) and **Dubstrata Causal-FM** (SSRN Abstract ID `7539038`) — preprints, not peer-reviewed.
 - **Verified Track Record:** Upwork Verified Machine Learning & AI Automation Specialist (`https://www.upwork.com/freelancers/~01690494e012631bd1`).
 - **External & Ecosystem Profiles:**
   - Personal Site: `https://muzikhuzwayo.xyz`
@@ -57,6 +58,9 @@
 ### 3.4 Mission-Critical Integration Infrastructure & Vision OMS
 - **Scope:** Multi-page PDF purchase order/invoice table extraction, SHA-256 idempotency keys, deterministic JSON/Pydantic schema validation, exponential backoff retries, and PostgreSQL Dead-Letter Queue (DLQ) alerts to Slack/Telegram.
 - **Stack:** `n8n Self-Hosted • Python / FastAPI • Redis • PostgreSQL / Supabase • PDF.co`
+- **Service Pillars:**
+  - `https://techfusion-alchemy.xyz/services/n8n-dlq-vs-zapier-make`
+  - `https://techfusion-alchemy.xyz/services/vision-oms-document-ai`
 
 ---
 
@@ -64,7 +68,7 @@
 
 ### 4.1 Henry Cumines Pty Ltd (via UCS Global / Ulysses Group Ltd) — Autonomous PO & OMS Automation
 - **Role:** AI Automation Specialist (March 2025 – September 2025)
-- **Architecture:** Managed n8n intake catching forwarded buyer PO PDFs, cost-optimized LLM extraction, relational SKU verification in Supabase/Airtable, automatic stock reservation, and upstream supplier PO drafting with account manager CC visibility.
+- **Architecture:** Managed n8n intake catching forwarded buyer PO PDFs, cost-optimised LLM extraction, relational SKU verification in Supabase/Airtable, automatic stock reservation, and upstream supplier PO drafting with account manager CC visibility.
 - **Verified Outcome:** Compressed manual purchase order reconciliation from **up to 3 full business days down to minutes**. *(Post-handover downstream financial metrics remain internal to the client.)*
 - **Verified Reference:** Dave Leng, UCS Global *(Signed Reference Letter, 3 November 2026)*
 
@@ -74,13 +78,13 @@
 - **Verified Reference:** Walid Valerius Namro, CEO, Levatus i Norden AB *(Signed Reference Letter, 4 November 2026)*
 
 ### 4.3 Digital Authority Partners (`PerformanceX`) — Client Onboarding & Integrations
-- **Role:** Head of Integrations (September 2025 – May 2026; Founder prior independent leadership track record)
+- **Role:** Head of Integrations (September 2025 – May 2026)
 - **Architecture:** Engineered automated Drive-to-e-signature client onboarding workflows and multi-platform CRM/analytics dashboard integrations.
 - **Verified Reference:** Michael Reddy, Partner & Executive, Digital Authority Partners
 
 ### 4.4 Dubstrata (`dubstrata.com`) & Simulacra UAT
 - **Role:** Founder & Principal ML Engineer (July 2026 – October 2026; Active Managed SRE)
-- **Verified Outcome:** Delivered 7 production subsystems (multi-schema Supabase, ArcadeDB 3072D vector/graph, ARQ workers, FastAPI, Redis WebSockets, Next.js, GCP SRE) with 100% practical completion, 5.0/5.0 vendor rating, and 99.5%+ managed uptime SLA. Authored *Dubstrata Causal-FM* working papers on SSRN (`7528238` & `7377639`, preprints).
+- **Verified Outcome:** Delivered 7 production subsystems (multi-schema Supabase, ArcadeDB 3072D vector/graph, ARQ workers, FastAPI, Redis WebSockets, Next.js, GCP SRE) with 100% practical completion, 5.0/5.0 vendor rating, and 99.5%+ managed uptime SLA. Authored SSRN working papers (`7377639` & `7539038`, preprints).
 
 ---
 
@@ -104,7 +108,8 @@
 
 ---
 
-## 7. Research Methodology & Evidence Policy (`https://techfusion-alchemy.xyz/research`)
+## 7. Empirical Research & Interactive Tools
 
-- **Methodology Status:** Earlier aggregate benchmark counts (`N = 14,280` runs) have been withdrawn pending direct, log-backed production exports from managed n8n and Supabase instances. See `https://techfusion-alchemy.xyz/research.json` for machine-readable status.
-- **ROI Calculator (`https://techfusion-alchemy.xyz/calculator`):** Illustrative deterministic scenario modelling tool (aliases: `/calc`, `/roi`, `/roi-calculator`).
+- **2026 Global Dental Lead Response Benchmark (`https://techfusion-alchemy.xyz/research/dental-lead-response-benchmark-2026`):** Mystery-shopper audit of **179 independent dental practices** running active Meta Ads across **26 countries** (published 28 November 2026). Among **81 delivered enquiries**, **97.5% (79/81)** missed the 15-minute response window, **2.5% (2/81)** replied within 5 minutes, and **0.0%** triggered an instant auto-responder. Open JSON summary: `https://techfusion-alchemy.xyz/research/benchmark-summary.json`.
+- **Evidence Standard (`https://techfusion-alchemy.xyz/research` & `/research.json`):** Every published outcome traces strictly to empirical field audits, signed client reference letters, or documented handover records.
+- **ROI Calculator (`https://techfusion-alchemy.xyz/calculator`):** Illustrative deterministic scenario modelling tool (aliases: `/calc`, `/roi`, `/roi-calculator`; supports USD, ZAR, GBP, EUR).

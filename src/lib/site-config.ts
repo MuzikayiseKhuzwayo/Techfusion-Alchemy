@@ -31,8 +31,8 @@ export const SITE_CONFIG = {
     twitterUrl: 'https://x.com/3mk4y_',
     university: 'University of Cape Town (UCT)',
     publications: [
-      'SSRN Working Paper Abstract ID 7528238 (Dubstrata Causal-FM)',
-      'SSRN Working Paper Abstract ID 7377639 (Dubstrata Causal-FM)',
+      'SSRN Working Paper Abstract ID 7377639 (Dubstrata Causal Knowledge Graph)',
+      'SSRN Working Paper Abstract ID 7539038 (Dubstrata Causal-FM)',
     ],
   },
   locations: ['Cape Town, South Africa', 'Johannesburg, South Africa'],

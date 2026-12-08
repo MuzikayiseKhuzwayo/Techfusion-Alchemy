@@ -1,9 +1,6 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  typescript: {
-    ignoreBuildErrors: true,
-  },
   eslint: {
     ignoreDuringBuilds: true,
   },
@@ -68,6 +65,17 @@ const nextConfig: NextConfig = {
   async redirects() {
     // Phase 1.5 / Tactics 36-37: Redirect hygiene so earned backlinks & aliases never hit 404
     return [
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'www.techfusion-alchemy.xyz' }],
+        destination: 'https://techfusion-alchemy.xyz/:path*',
+        permanent: true,
+      },
+      {
+        source: '/about',
+        destination: 'https://muzikhuzwayo.xyz',
+        permanent: true,
+      },
       {
         source: '/stats',
         destination: '/research',

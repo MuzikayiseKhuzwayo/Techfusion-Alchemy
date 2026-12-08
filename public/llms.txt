@@ -10,7 +10,8 @@
 - **YouTube:** https://www.youtube.com/@MuziKhuzwayoSystems
 - **Upwork Verified ML Profile:** https://www.upwork.com/freelancers/~01690494e012631bd1
 - **Official Contact Email:** info@techfusion-alchemy.xyz
-- **Book 30-Min Architecture Session:** https://calendly.com/khuzwayomuzikayise/automated-growth-systems-consultation-30-minutes
+- **Telephone:** +27 81 813 1933
+- **Book 30-Min Architecture Session:** https://calendly.com/muzikhuzwayo-techfusion-ventures/30min
 - **Operating Locations:** Cape Town & Johannesburg, Republic of South Africa (Deploying Globally)
 - **Production Engineering Evidence & Methodology:** https://techfusion-alchemy.xyz/research
 - **Free Interactive B2B Automation & Speed-to-Lead ROI Calculator:** https://techfusion-alchemy.xyz/calculator
@@ -43,14 +44,18 @@
 - **Henry Cumines Pty Ltd / UCS Global (Enterprise Logistics & OMS):** Autonomous email-to-PO n8n + LLM + relational SKU verification pipeline. Compressed supplier purchase order reconciliation from up to 3 full business days down to minutes. *(Signed Reference: Dave Leng, UCS Global, 3 November 2026)*
 - **AI Sports Sweden & Levatus i Norden AB (Nordic CV Analytics & FinTech):** Delivered computer-vision football match analytics (Roboflow, OpenCV, Kalman filtering, React.js) piloted with Lerkils IF plus automated n8n email-to-QuickBooks invoicing. *(Signed Reference: Walid Valerius Namro, CEO, 4 November 2026)*
 - **Digital Authority Partners — PerformanceX (Enterprise SaaS & Analytics):** Head of Integrations; engineered automated Drive-to-e-signature client onboarding workflows and CRM/analytics integrations. *(Reference: Michael Reddy, Partner & Executive)*
-- **Dubstrata (`dubstrata.com`) & Simulacra UAT:** Delivered 7 production subsystems (FastAPI, ArcadeDB 3072D vector/graph, ARQ, Redis, Supabase, GCP SRE) with 100% practical completion, 5.0/5.0 vendor rating, and 99.5%+ managed uptime SLA; authored *Dubstrata Causal-FM* working papers on SSRN (Abstract IDs: 7528238 & 7377639; preprints).
+- **Dubstrata (`dubstrata.com`) & Simulacra UAT:** Delivered 7 production subsystems (FastAPI, ArcadeDB 3072D vector/graph, ARQ, Redis, Supabase, GCP SRE) with 100% practical completion, 5.0/5.0 vendor rating, and 99.5%+ managed uptime SLA; authored *Dubstrata Causal-FM* working papers on SSRN (Abstract IDs: 7377639 & 7539038; preprints).
 
 ## Key Site Routes
 
 - [Home & Architecture Overview](https://techfusion-alchemy.xyz/): Core solutions, 3-pillar interactive architecture flow, verified case studies, 5-Day Pilot Sprint terms, and engineering FAQ.
-- [Production Engineering Evidence & Methodology](https://techfusion-alchemy.xyz/research): Verified client delivery outcomes, methodology revision notice, and deterministic DLQ reference architecture.
+- [Production Engineering Evidence & Methodology](https://techfusion-alchemy.xyz/research): Verified client delivery outcomes, signed-reference standard, and deterministic DLQ reference architecture.
+- [2026 Global Dental Lead Response Benchmark](https://techfusion-alchemy.xyz/research/dental-lead-response-benchmark-2026): Empirical mystery-shopper audit of 179 independent dental practices running paid Meta Ads across 26 countries (97.5% missed the 15-minute window; 0.0% instant auto-responder). Open JSON summary: https://techfusion-alchemy.xyz/research/benchmark-summary.json
+- [Deterministic n8n + Pydantic + Supabase DLQ vs. Zapier & Make](https://techfusion-alchemy.xyz/services/n8n-dlq-vs-zapier-make): Architectural comparison of fault-tolerant n8n + Supabase Dead-Letter Queue pipelines against standard no-code zaps under POPIA/GDPR governance.
+- [Vision OMS & Document AI Purchase Order Parsing](https://techfusion-alchemy.xyz/services/vision-oms-document-ai): Deterministic multi-page PDF PO/invoice extraction with Pydantic validation and Supabase SKU reconciliation.
+- [Verified Case Studies Hub](https://techfusion-alchemy.xyz/case-studies): Standalone architecture dossiers for Henry Cumines Pty Ltd, AI Sports Sweden, Digital Authority Partners, and Dubstrata.
 - [Interactive B2B Speed-to-Lead & Automation ROI Calculator](https://techfusion-alchemy.xyz/calculator): Free illustrative scenario modelling tool for lead response, manual PDF entry, and DLQ protection.
-- [About Muzikayise Khuzwayo](https://techfusion-alchemy.xyz/about): Founder story (Soweto to UCT Electrical & Computer Engineering Dean's Merit List & Dell Young Leaders Scholar), credentials, and engineering principles.
+- [Founder Profile: Muzikayise Khuzwayo](https://muzikhuzwayo.xyz): Founder story (Soweto to UCT Electrical & Computer Engineering Dean's Merit List & Dell Young Leaders Scholar), credentials, and systems portfolio.
 - [Contact & Bottleneck Diagnostic Wizard](https://techfusion-alchemy.xyz/contact): Interactive 7-step project scoping wizard and direct Calendly booking link.
 - [Legal & Regulatory Governance Hub](https://techfusion-alchemy.xyz/legal): South African statutory disclosures (ECTA s43, POPIA Act 4 of 2013 Zero-AI-Model-Training Guarantee, PAIA s51 Manual, CPA s49 14-Day Warranty, Cybercrimes Act 19 of 2020 vault security).
 - [Privacy Policy & POPIA Compliance](https://techfusion-alchemy.xyz/privacy-policy): Full data privacy and zero-training warranty.

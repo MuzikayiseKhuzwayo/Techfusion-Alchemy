@@ -89,9 +89,9 @@ const caseStudies: CaseStudy[] = [
     problem: "Financial and macroeconomic risk platforms fail when data pipelines are noisy or lagged; multi-step web applications require resilient pre-release UX regression testing.",
     bottleneck: "Traditional headless scripts break when UI layouts shift; real-world market and regulatory feeds require point-in-time provenance without lookahead contamination.",
     architecture: "Delivered 7 interconnected production subsystems for dubstrata.com (multi-schema Supabase, ArcadeDB 3072D vector/graph, ARQ workers, FastAPI, Redis WebSockets, Next.js, GCP SRE) and authored Dubstrata Causal-FM working papers on SSRN.",
-    outcome: "100% practical completion across all 7 subsystems, 5.0/5.0 vendor rating, active 99.5%+ managed SRE uptime SLA; working papers archived on SSRN (Abstract IDs: 7528238 & 7377639).",
+    outcome: "100% practical completion across all 7 subsystems, 5.0/5.0 vendor rating, active 99.5%+ managed SRE uptime SLA; working papers archived on SSRN (Abstract IDs: 7377639 & 7539038; preprints).",
     metric: "7 Subsystems • 5.0/5.0 • 99.5%+ SLA",
-    verifiedReference: "SSRN Working Papers: Abstract 7528238 & 7377639 (Preprints)"
+    verifiedReference: "SSRN Working Papers: Abstract 7377639 & 7539038 (Preprints)"
   }
 ];
 
@@ -210,14 +210,22 @@ export const SuccessStories = () => {
             {/* Reference Verification Footer */}
             <div className="mt-8 pt-4 border-t border-zinc-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-zinc-400 font-mono">
               <span className="text-zinc-400">{selectedStudy.verifiedReference}</span>
-              <Link
-                href={getCalendlyUrl(`case_study_${selectedStudy.id}`)}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-white hover:text-zinc-300 inline-flex items-center gap-1 font-semibold"
-              >
-                Discuss a Similar Pipeline <ArrowRight className="w-3.5 h-3.5" />
-              </Link>
+              <div className="flex flex-wrap items-center gap-4">
+                <Link
+                  href="/case-studies"
+                  className="text-zinc-300 hover:text-white underline underline-offset-4"
+                >
+                  All Dossiers
+                </Link>
+                <Link
+                  href={getCalendlyUrl(`case_study_${selectedStudy.id}`)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-white hover:text-zinc-300 inline-flex items-center gap-1 font-semibold"
+                >
+                  Discuss a Similar Pipeline <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
             </div>
           </div>
         </div>

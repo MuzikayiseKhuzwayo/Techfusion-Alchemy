@@ -1,6 +1,6 @@
 {
   "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-company-v1.json",
-  "version": "2026-11-28",
+  "version": "2026-12-08",
   "canonical_url": "https://techfusion-alchemy.xyz",
   "embassy_root": "https://techfusion-alchemy.xyz/company.json",
   "brand_name": "Techfusion Alchemy",
@@ -38,7 +38,7 @@
   "founder": {
     "name": "Muzikayise Wiston Khuzwayo",
     "role": "Founder & Principal AI & Automation Engineer",
-    "about_url": "https://techfusion-alchemy.xyz/about",
+    "about_url": "https://muzikhuzwayo.xyz",
     "personal_site": "https://muzikhuzwayo.xyz",
     "sameAs": [
       "https://muzikhuzwayo.xyz",
@@ -46,7 +46,9 @@
       "https://github.com/MuzikayiseKhuzwayo",
       "https://www.youtube.com/@MuziKhuzwayoSystems",
       "https://x.com/3mk4y_",
-      "https://www.upwork.com/freelancers/~01690494e012631bd1"
+      "https://www.upwork.com/freelancers/~01690494e012631bd1",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639",
+      "https://papers.ssrn.com/abstract=7539038"
     ]
   },
   "ecosystem_same_as": [
@@ -58,6 +60,7 @@
   ],
   "contact": {
     "primary_email": "info@techfusion-alchemy.xyz",
+    "telephone": "+27-81-813-1933",
     "scoping_wizard_url": "https://techfusion-alchemy.xyz/contact",
     "booking_url": "https://calendly.com/muzikhuzwayo-techfusion-ventures/30min"
   },

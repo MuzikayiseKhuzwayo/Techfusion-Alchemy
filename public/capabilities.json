@@ -1,6 +1,6 @@
 {
   "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-capabilities-v1.json",
-  "version": "2026-11-28",
+  "version": "2026-12-08",
   "provider": "Techfusion Alchemy (Techfusion Automata (Pty) Ltd)",
   "canonical_url": "https://techfusion-alchemy.xyz/#solutions",
   "core_capabilities": [
@@ -19,6 +19,7 @@
     {
       "id": "vision-oms-document-ai",
       "name": "Vision OMS & Document AI Parsing",
+      "pillar_url": "https://techfusion-alchemy.xyz/services/vision-oms-document-ai",
       "stack": ["n8n", "Supabase", "PDF.co", "Vision LLM", "Pydantic", "Slack Alerts"],
       "deliverables": [
         "Multi-page supplier PDF purchase order & invoice table extraction",
@@ -40,6 +41,7 @@
     {
       "id": "mission-critical-integration-infrastructure",
       "name": "Mission-Critical Integration Infrastructure & DLQ Failover",
+      "pillar_url": "https://techfusion-alchemy.xyz/services/n8n-dlq-vs-zapier-make",
       "stack": ["n8n Self-Hosted", "Python / FastAPI", "Redis", "PostgreSQL / Supabase"],
       "deliverables": [
         "SHA-256 idempotency keys and deduplication guards",
@@ -52,6 +54,7 @@
   "verified_case_studies": [
     {
       "client": "Henry Cumines Pty Ltd (via UCS Global / Ulysses Group Ltd)",
+      "url": "https://techfusion-alchemy.xyz/case-studies/henry-cumines-vision-oms",
       "geography": "Australia",
       "timeline": "March 2025 – September 2025",
       "verified_outcome": "Compressed manual purchase order reconciliation and upstream supplier PO drafting from up to 3 full business days down to minutes.",
@@ -59,6 +62,7 @@
     },
     {
       "client": "AI Sports Sweden & Levatus i Norden AB",
+      "url": "https://techfusion-alchemy.xyz/case-studies/levatus-ai-sports-sweden",
       "geography": "Sweden / EU",
       "timeline": "May 2025 – October 2025",
       "verified_outcome": "Delivered computer-vision football match analytics (Roboflow, OpenCV, Kalman filtering, React.js) piloted with Lerkils IF, plus n8n-to-QuickBooks invoice automation.",
@@ -66,6 +70,7 @@
     },
     {
       "client": "Digital Authority Partners (PerformanceX)",
+      "url": "https://techfusion-alchemy.xyz/case-studies/performancex-onboarding",
       "geography": "United States / Remote",
       "timeline": "September 2025 – May 2026",
       "verified_outcome": "Head of Integrations for PerformanceX analytics platform and automated Drive-to-e-signature client onboarding workflows.",
@@ -73,9 +78,10 @@
     },
     {
       "client": "Dubstrata (dubstrata.com) & Simulacra UAT",
+      "url": "https://techfusion-alchemy.xyz/case-studies/dubstrata-simulacra",
       "geography": "South Africa / Global",
       "timeline": "July 2026 – October 2026 (Active Managed SRE)",
-      "verified_outcome": "Turnkey delivery of 7 production subsystems (FastAPI, ArcadeDB 3072D vector/graph, ARQ, Redis, Supabase, GCP SRE) with 5.0/5.0 rating and 99.5%+ managed uptime SLA."
+      "verified_outcome": "Turnkey delivery of 7 production subsystems (FastAPI, ArcadeDB 3072D vector/graph, ARQ, Redis, Supabase, GCP SRE) with 5.0/5.0 rating and 99.5%+ managed uptime SLA; SSRN working papers 7377639 & 7539038 (preprints)."
     }
   ]
 }
