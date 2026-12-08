@@ -27,7 +27,7 @@ export default function PrivacyPolicyPage() {
 
       <LegalSection title="1. Introduction & Corporate Identity">
         <p>
-          Techfusion Automata (Pty) Ltd (Registration No: 2026/399837/07), operating its specialized artificial intelligence and workflow engineering division <strong>TechFusion Alchemy</strong>, and a subsidiary of Techfusion Ventures (https://techfusion-ventures.xyz) ("we", "us", "our"), is committed to safeguarding the privacy and security of your personal and business data. This policy outlines our standards under the <strong>Protection of Personal Information Act (POPIA, Act 4 of 2013 of South Africa)</strong> and international data privacy regulations including the General Data Protection Regulation (GDPR).
+          Techfusion Automata (Pty) Ltd (Registration No: 2026/399837/07), operating its specialized artificial intelligence and workflow engineering division <strong>TechFusion Alchemy</strong>, and a subsidiary of Techfusion Ventures (https://techfusion-ventures.xyz) (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;), is committed to safeguarding the privacy and security of your personal and business data. This policy outlines our standards under the <strong>Protection of Personal Information Act (POPIA, Act 4 of 2013 of South Africa)</strong> and international data privacy regulations including the General Data Protection Regulation (GDPR).
         </p>
         <PlainEnglishSummary>
           We are Techfusion Automata (Pty) Ltd, trading through our Alchemy division. We treat your personal and company information with the highest degree of confidentiality and strictly comply with South African POPIA and international data protection laws.

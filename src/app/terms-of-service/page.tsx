@@ -27,7 +27,7 @@ export default function TermsOfServicePage() {
 
       <LegalSection title="1. Agreement to Terms">
         <p>
-          These Terms of Service ("Terms") constitute a legally binding agreement between you ("Client") and <strong>Techfusion Automata (Pty) Ltd</strong> (Registration Number: 2026/399837/07), operating through its specialized artificial intelligence and workflow engineering division <strong>TechFusion Alchemy</strong>, and a subsidiary of Techfusion Ventures (https://techfusion-ventures.xyz) ("we", "us", "our"). By engaging our services, executing a Statement of Work (SOW), or submitting project specifications, you agree to be bound by these Terms.
+          These Terms of Service (&quot;Terms&quot;) constitute a legally binding agreement between you (&quot;Client&quot;) and <strong>Techfusion Automata (Pty) Ltd</strong> (Registration Number: 2026/399837/07), operating through its specialized artificial intelligence and workflow engineering division <strong>TechFusion Alchemy</strong>, and a subsidiary of Techfusion Ventures (https://techfusion-ventures.xyz) (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;). By engaging our services, executing a Statement of Work (SOW), or submitting project specifications, you agree to be bound by these Terms.
         </p>
         <PlainEnglishSummary>
           When you engage Techfusion Automata (operating through its Alchemy division), these terms govern our engineering engagement. Clear rules, zero ambiguity.

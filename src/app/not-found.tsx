@@ -20,7 +20,7 @@ export default function NotFound() {
           System Not Found
         </h2>
         <p className="text-gray-400 mb-8 text-sm sm:text-base">
-          The page you are looking for has either been moved, deleted, or doesn't exist. Let's get you back to building automated workflows.
+          The page you are looking for has either been moved, deleted, or doesn&apos;t exist. Let&apos;s get you back to building automated workflows.
         </p>
         <Button
           asChild
