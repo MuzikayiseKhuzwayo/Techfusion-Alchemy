@@ -1,9 +1,27 @@
 {
   "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-research-v1.json",
-  "version": "2026-12-08",
+  "version": "2026-12-12",
   "provider": "Techfusion Alchemy (Techfusion Automata (Pty) Ltd)",
   "canonical_url": "https://techfusion-alchemy.xyz/research",
   "studies": [
+    {
+      "id": "property-lead-response-benchmark-2026",
+      "title": "The 2026 Cross-Border Real Estate Lead Response Benchmark: 97.6% of Paid Meta Advertisers Missed the 15-Minute Window",
+      "url": "https://techfusion-alchemy.xyz/research/property-lead-response-benchmark-2026",
+      "dataset_summary_url": "https://techfusion-alchemy.xyz/research/property-benchmark-summary.json",
+      "published_date": "2026-12-12",
+      "status": "published_field_benchmark",
+      "sample": {
+        "agencies_tracked": 377,
+        "property_hubs": 7,
+        "agencies_mystery_shopped": 42,
+        "delivered_enquiries": 41,
+        "missed_15min_substantive_sla_pct": 97.6,
+        "sub_5min_reply_pct": 0.0,
+        "instant_auto_responder_pct": 2.4,
+        "complete_silence_pct": 90.2
+      }
+    },
     {
       "id": "dental-lead-response-benchmark-2026",
       "title": "The 2026 Global Dental Lead Response Benchmark: 97.5% of Paid Meta Advertisers Missed the 15-Minute Window",

@@ -49,6 +49,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.95,
     },
     {
+      url: `${baseUrl}/research/property-lead-response-benchmark-2026`,
+      lastModified: new Date('2026-12-12'),
+      changeFrequency: 'monthly',
+      priority: 0.95,
+    },
+    {
       url: `${baseUrl}/calculator`,
       lastModified: new Date('2026-12-02'),
       changeFrequency: 'monthly',

@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-12-12T05:30:00.000Z",
+  "study_name": "Global Cross-Border Real Estate Ad-Spend & Lead Response Benchmark 2026",
+  "sla_cutoff_minutes": 15,
+  "waves": [
+    {
+      "batch": "Batch 1",
+      "date": "2026-12-03",
+      "window_utc": "12:28–12:31 UTC",
+      "agencies_tested": 40,
+      "deliverable": 39,
+      "bounced": 1
+    },
+    {
+      "batch": "Batch 2 (Rolling)",
+      "date": "2026-12-09",
+      "window_utc": "13:35 UTC",
+      "agencies_tested": 2,
+      "deliverable": 2,
+      "bounced": 0
+    }
+  ],
+  "totals": {
+    "agencies_tracked_raw": 399,
+    "agencies_tracked_dedup": 377,
+    "agencies_staged_subsequent": 140,
+    "top_icp_pool": 200,
+    "top_icp_with_public_email": 107,
+    "agencies_attempted": 42,
+    "hard_bounced_count": 1,
+    "hard_bounced_pct": 2.4,
+    "agencies_benchmarked_deliverable": 41,
+    "replied_under_5min_count": 0,
+    "replied_under_5min_pct": 0.0,
+    "substantive_human_reply_within_15min_count": 1,
+    "substantive_human_reply_within_15min_pct": 2.4,
+    "holding_ack_only_within_15min_count": 1,
+    "holding_ack_only_within_15min_pct": 2.4,
+    "missed_15min_window_strict_count": 40,
+    "missed_15min_window_strict_pct": 97.6,
+    "missed_15min_window_lenient_count": 39,
+    "missed_15min_window_lenient_pct": 95.1,
+    "auto_responder_count": 1,
+    "auto_responder_pct": 2.4,
+    "late_human_reply_logged_count": 1,
+    "late_human_reply_logged_pct": 2.4,
+    "complete_silence_count": 37,
+    "complete_silence_pct": 90.2
+  },
+  "digital_readiness_tested_sample": {
+    "sample_size": 42,
+    "active_ads_observed_total": 196,
+    "active_ads_avg_per_agency": 4.7,
+    "days_active_median": 23,
+    "days_active_avg": 139.7,
+    "has_chat_or_whatsapp_widget_count": 33,
+    "has_chat_or_whatsapp_widget_pct": 78.6,
+    "has_web_form_count": 32,
+    "has_web_form_pct": 76.2,
+    "multi_language_site_count": 21,
+    "multi_language_site_pct": 50.0,
+    "has_whatsapp_ad_cta_count": 6,
+    "has_whatsapp_ad_cta_pct": 14.3
+  },
+  "by_hub": {
+    "Spain": {
+      "tracked": 56,
+      "attempted": 10,
+      "deliverable": 10,
+      "bounced": 0,
+      "substantive_within_15m": 0,
+      "holding_ack_within_15m": 1,
+      "auto_responder_only": 1,
+      "late_human_reply": 0,
+      "missed_15m_strict": 10,
+      "missed_15m_strict_pct": 100.0
+    },
+    "Turkey": {
+      "tracked": 87,
+      "attempted": 8,
+      "deliverable": 8,
+      "bounced": 0,
+      "substantive_within_15m": 0,
+      "holding_ack_within_15m": 0,
+      "auto_responder_only": 0,
+      "late_human_reply": 0,
+      "missed_15m_strict": 8,
+      "missed_15m_strict_pct": 100.0
+    },
+    "Cyprus": {
+      "tracked": 48,
+      "attempted": 8,
+      "deliverable": 8,
+      "bounced": 0,
+      "substantive_within_15m": 1,
+      "holding_ack_within_15m": 0,
+      "auto_responder_only": 0,
+      "late_human_reply": 1,
+      "missed_15m_strict": 7,
+      "missed_15m_strict_pct": 87.5
+    },
+    "Greece": {
+      "tracked": 38,
+      "attempted": 6,
+      "deliverable": 6,
+      "bounced": 0,
+      "substantive_within_15m": 0,
+      "holding_ack_within_15m": 0,
+      "auto_responder_only": 0,
+      "late_human_reply": 0,
+      "missed_15m_strict": 6,
+      "missed_15m_strict_pct": 100.0
+    },
+    "UAE": {
+      "tracked": 108,
+      "attempted": 6,
+      "deliverable": 5,
+      "bounced": 1,
+      "substantive_within_15m": 0,
+      "holding_ack_within_15m": 0,
+      "auto_responder_only": 0,
+      "late_human_reply": 0,
+      "missed_15m_strict": 5,
+      "missed_15m_strict_pct": 100.0
+    },
+    "Portugal": {
+      "tracked": 32,
+      "attempted": 3,
+      "deliverable": 3,
+      "bounced": 0,
+      "substantive_within_15m": 0,
+      "holding_ack_within_15m": 0,
+      "auto_responder_only": 0,
+      "late_human_reply": 0,
+      "missed_15m_strict": 3,
+      "missed_15m_strict_pct": 100.0
+    },
+    "Montenegro": {
+      "tracked": 8,
+      "attempted": 1,
+      "deliverable": 1,
+      "bounced": 0,
+      "substantive_within_15m": 0,
+      "holding_ack_within_15m": 0,
+      "auto_responder_only": 0,
+      "late_human_reply": 0,
+      "missed_15m_strict": 1,
+      "missed_15m_strict_pct": 100.0
+    }
+  }
+}

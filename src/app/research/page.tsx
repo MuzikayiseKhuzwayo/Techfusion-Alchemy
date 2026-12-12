@@ -145,13 +145,50 @@ export default function ResearchPage() {
         </div>
       </AnimatedSection>
 
-      {/* Featured Original Empirical Study */}
+      {/* Featured Original Empirical Studies */}
       <AnimatedSection className="py-6">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl space-y-6">
           <div className="p-6 sm:p-8 rounded-2xl border border-zinc-700 bg-zinc-950 space-y-5">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="text-xs font-mono text-emerald-400 uppercase tracking-wider">
-                Featured Original Study • Published November 28, 2026
+                Featured Original Study • Published December 12, 2026
+              </span>
+              <span className="text-xs font-mono px-3 py-1 rounded-full bg-zinc-900 border border-zinc-700 text-zinc-200 tabular-nums">
+                377 Tracked • 42 Audited • 7 Hubs
+              </span>
+            </div>
+
+            <div className="space-y-3">
+              <h2 className="text-2xl sm:text-3xl font-semibold text-white tracking-tight">
+                The 2026 Cross-Border Real Estate Lead Response Benchmark: 97.6% of Paid Meta Advertisers Missed the 15-Minute Window
+              </h2>
+              <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl">
+                Live mystery-shopper audit of 42 top cross-border property agencies running 196 active Meta ads across Spain, Turkey, Cyprus, Greece, UAE, Portugal, and Montenegro (377 active advertisers tracked). 0.0% replied within 5 minutes, 90.2% produced complete silence, and 97.6% failed to deliver a substantive human advisor reply within 15 minutes.
+              </p>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3 pt-2">
+              <Button asChild size="default" className="bg-white hover:bg-zinc-200 text-black font-semibold rounded-full text-xs sm:text-sm px-5">
+                <Link href="/research/property-lead-response-benchmark-2026">
+                  Read Full 377-Agency Real Estate Study
+                  <ArrowRight className="w-4 h-4 ml-2" />
+                </Link>
+              </Button>
+              <a
+                href="/research/property-benchmark-summary.json"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900 hover:bg-zinc-800 text-xs font-mono text-zinc-200 transition-colors"
+              >
+                Download Dataset JSON
+              </a>
+            </div>
+          </div>
+
+          <div className="p-6 sm:p-8 rounded-2xl border border-zinc-800 bg-zinc-950 space-y-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="text-xs font-mono text-zinc-400 uppercase tracking-wider">
+                Original Study • Published November 28, 2026
               </span>
               <span className="text-xs font-mono px-3 py-1 rounded-full bg-zinc-900 border border-zinc-700 text-zinc-200 tabular-nums">
                 n = 179 Clinics • 26 Countries
