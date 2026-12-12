@@ -113,6 +113,7 @@ export function StructuredData() {
           SITE_CONFIG.founder.youtubeUrl,
           SITE_CONFIG.founder.twitterUrl,
           SITE_CONFIG.founder.upworkUrl,
+          "https://www.trustpilot.com/review/techfusion-alchemy.xyz",
         ],
         contactPoint: [
           {

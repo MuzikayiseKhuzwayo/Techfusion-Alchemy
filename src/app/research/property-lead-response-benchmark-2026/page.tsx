@@ -346,6 +346,24 @@ const FAQ_ITEMS = [
     answer:
       "High-performing brokerages respond in under 60 seconds via multilingual AI over email and WhatsApp, qualifying budget, timeline, and residency or yield goals while offering a direct advisor call booking link before the buyer contacts competing agencies.",
   },
+  {
+    question:
+      "How were the 377 cross-border real estate agencies selected?",
+    answer:
+      "All 377 agencies were verified in the Meta Ad Library across cross-border buyer keywords in 7 international hubs (Spain, Turkey, Cyprus, Greece, UAE, Portugal, and Montenegro). We scored the top 200 ICP brokerages (107 with public email) and mystery-shopped 42 Tier-1 active advertisers collectively running 196 live Meta ads across two waves (Dec 3 and Dec 9, 2026).",
+  },
+  {
+    question:
+      "Why did 90.2% of delivered enquiries receive complete silence?",
+    answer:
+      "Even though 78.6% (33 of 42) of tested brokerages operated WhatsApp or chat widgets and 50.0% (21 of 42) ran multi-language sites, most lacked deterministic CRM webhook routing, dead-letter queues, and 24/7 after-hours SLA triggers—leaving 37 of 41 delivered enquiries with neither a human advisor reply nor an automated acknowledgement.",
+  },
+  {
+    question:
+      "How does sub-60-second multilingual AI intake comply with GDPR and POPIA?",
+    answer:
+      "Techfusion Alchemy's intake pipelines enforce explicit lead-form consent capture, zero AI model training on client PII, regional data isolation, encrypted secret vaults, and audited human advisor hand-off directly inside existing HubSpot, Pipedrive, GoHighLevel, Bitrix24, or Salesforce CRMs.",
+  },
 ];
 
 const TOC_ITEMS = [

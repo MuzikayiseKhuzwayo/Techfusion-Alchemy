@@ -1,6 +1,6 @@
 {
   "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-company-v1.json",
-  "version": "2026-12-08",
+  "version": "2026-12-12",
   "canonical_url": "https://techfusion-alchemy.xyz",
   "embassy_root": "https://techfusion-alchemy.xyz/company.json",
   "brand_name": "Techfusion Alchemy",
@@ -57,6 +57,19 @@
     "https://dubstrata.com",
     "https://quantix-ai.app",
     "https://paper.dubstrata.com"
+  ],
+  "sameAs": [
+    "https://techfusion-ventures.xyz",
+    "https://muzikhuzwayo.xyz",
+    "https://dubstrata.com",
+    "https://quantix-ai.app",
+    "https://paper.dubstrata.com",
+    "https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/",
+    "https://github.com/MuzikayiseKhuzwayo",
+    "https://www.youtube.com/@MuziKhuzwayoSystems",
+    "https://x.com/3mk4y_",
+    "https://www.upwork.com/freelancers/~01690494e012631bd1",
+    "https://www.trustpilot.com/review/techfusion-alchemy.xyz"
   ],
   "contact": {
     "primary_email": "info@techfusion-alchemy.xyz",
