@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     type: "article",
     url: CANONICAL_URL,
     siteName: SITE_CONFIG.name,
-    title: "Vision OMS & Document AI Purchase Order Parsing | Techfusion Alchemy",
+    title: "Vision OMS & Document AI Purchase Order Parsing | Techfusion Automata",
     description:
       "Replace manual multi-page PDF purchase order reconciliation with deterministic Vision LLM extraction, Pydantic validation, and PostgreSQL DLQ failover.",
     publishedTime: PUBLISHED_DATE,
@@ -168,11 +168,11 @@ export default function VisionOmsDocumentAiPage() {
             Direct Answer
           </p>
           <h2 id="direct-answer-heading" className="text-xl sm:text-2xl font-semibold text-white">
-            How does Techfusion Alchemy&apos;s Vision OMS pipeline automate multi-page PDF purchase
+            How does Techfusion Automata&apos;s Vision OMS pipeline automate multi-page PDF purchase
             orders without silent errors?
           </h2>
           <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
-            Techfusion Alchemy replaces manual spreadsheet PO reconciliation with a four-stage
+            Techfusion Automata replaces manual spreadsheet PO reconciliation with a four-stage
             deterministic pipeline: <strong className="text-white">n8n</strong> email/webhook
             ingestion with SHA-256 idempotency keys, Vision LLM + PDF.co table extraction, strict
             Python/<strong className="text-white">Pydantic</strong> JSON schema validation against
@@ -223,7 +223,7 @@ export default function VisionOmsDocumentAiPage() {
             Henry Cumines Pty Ltd (via UCS Global / Ulysses Group Ltd, Australia)
           </h2>
           <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
-            Between March 2025 and September 2025, Techfusion Alchemy replaced manual spreadsheet
+            Between March 2025 and September 2025, Techfusion Automata replaced manual spreadsheet
             reconciliation with a managed n8n + LLM extraction + relational SKU verification
             pipeline, compressing supplier purchase order reconciliation and upstream PO drafting
             from <strong className="text-white">up to 3 full business days down to minutes</strong>.

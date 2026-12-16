@@ -1,7 +1,11 @@
 import type { NextConfig } from 'next';
+import { initOpenNextCloudflareForDev } from '@opennextjs/cloudflare';
+
+initOpenNextCloudflareForDev();
 
 const nextConfig: NextConfig = {
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
@@ -64,8 +68,8 @@ const nextConfig: NextConfig = {
     return [
       {
         source: '/:path*',
-        has: [{ type: 'host', value: 'www.techfusion-alchemy.xyz' }],
-        destination: 'https://techfusion-alchemy.xyz/:path*',
+        has: [{ type: 'host', value: 'www.techfusion-automata.xyz' }],
+        destination: 'https://techfusion-automata.xyz/:path*',
         permanent: true,
       },
       {

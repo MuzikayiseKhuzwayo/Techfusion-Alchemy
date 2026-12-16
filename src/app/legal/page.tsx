@@ -106,8 +106,7 @@ export default function LegalPage() {
           </h1>
           <p className="text-sm sm:text-base text-zinc-400 leading-relaxed font-normal font-sans">
             Statutory disclosures, data privacy protocols, PAIA manual, and contractual standards governing{" "}
-            <strong className="text-white">Techfusion Automata (Pty) Ltd</strong> and its operating divisions, including{" "}
-            <span className="text-white font-medium">TechFusion Alchemy</span>.
+            <strong className="text-white">Techfusion Automata (Pty) Ltd</strong>.
           </p>
         </div>
 
@@ -117,7 +116,7 @@ export default function LegalPage() {
             <TechfusionLogo variant="iconOnly" className="w-8 h-8" />
             <div>
               <span className="text-white font-semibold block">Techfusion Automata (Pty) Ltd (Reg: 2026/399837/07)</span>
-              <span className="text-zinc-400 font-sans">Operating Entity • Alchemy is the dedicated AI & Automation Engineering division</span>
+              <span className="text-zinc-400 font-sans">Operating Entity • AI &amp; Automation Engineering</span>
             </div>
           </div>
           <div className="text-zinc-400">
@@ -205,8 +204,8 @@ export default function LegalPage() {
                       <div className="text-zinc-300 font-mono">2026/399837/07 (CIPC, South Africa)</div>
                     </div>
                     <div>
-                      <div className="text-white font-semibold">Trading Division:</div>
-                      <div className="text-zinc-300">TechFusion Alchemy (AI & Workflow Automation Systems)</div>
+                      <div className="text-white font-semibold">Trading Name:</div>
+                      <div className="text-zinc-300">Techfusion Automata (AI &amp; Workflow Automation Systems)</div>
                     </div>
                     <div>
                       <div className="text-white font-semibold">Parent Holding:</div>
@@ -539,7 +538,7 @@ export default function LegalPage() {
         <div className="sr-only">
           <section>
             <h2>ECTA Section 43 Statutory Disclosures (Act 25 of 2002)</h2>
-            <p>Full Registered Name: Techfusion Automata (Pty) Ltd. CIPC Registration Number: 2026/399837/07. Trading Division: TechFusion Alchemy. Parent Holding: Techfusion Ventures (https://techfusion-ventures.xyz). Sole Director & Principal: Muzikayise Khuzwayo (info@techfusion-alchemy.xyz). Operational Base: Cape Town & Johannesburg, Republic of South Africa.</p>
+            <p>Full Registered Name: Techfusion Automata (Pty) Ltd. CIPC Registration Number: 2026/399837/07. Parent Holding: Techfusion Ventures (https://techfusion-ventures.xyz). Sole Director & Principal: Muzikayise Khuzwayo (info@techfusion-alchemy.xyz). Operational Base: Cape Town & Johannesburg, Republic of South Africa.</p>
           </section>
           <section>
             <h2>POPIA Act 4 of 2013 & Strict Zero-AI-Model-Training Guarantee</h2>

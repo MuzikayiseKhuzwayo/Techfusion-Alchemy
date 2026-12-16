@@ -1,8 +1,8 @@
 {
-  "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-pricing-v1.json",
+  "$schema": "https://techfusion-automata.xyz/schemas/digital-embassy-pricing-v1.json",
   "version": "2026-12-08",
-  "provider": "Techfusion Alchemy (Techfusion Automata (Pty) Ltd)",
-  "canonical_url": "https://techfusion-alchemy.xyz/#pricing",
+  "provider": "Techfusion Automata (Pty) Ltd",
+  "canonical_url": "https://techfusion-automata.xyz/#pricing",
   "currency": "USD",
   "pricing_model": "Fixed-scope Statement of Work (SOW) after a free 30-minute Architecture Session; illustrative ROI/pilot calculator baseline USD 2,500–3,500 (USD 4,500 for multi-stage Vision OMS presets).",
   "packages": [
@@ -31,7 +31,7 @@
         "Bi-directional CRM & ERP synchronisation",
         "Staging validation, UAT, and team documentation"
       ],
-      "scoping_url": "https://techfusion-alchemy.xyz/contact"
+      "scoping_url": "https://techfusion-automata.xyz/contact"
     },
     {
       "id": "fractional-automation-lead",
@@ -44,7 +44,7 @@
         "Continuous workflow engineering & proactive stack audits",
         "Automated DLQ alerting with business-hours SLA remediation"
       ],
-      "scoping_url": "https://techfusion-alchemy.xyz/contact"
+      "scoping_url": "https://techfusion-automata.xyz/contact"
     }
   ],
   "free_tools_and_consultations": [
@@ -59,7 +59,7 @@
       "price": 0,
       "currency": "USD",
       "supported_currencies": ["USD", "ZAR", "GBP", "EUR"],
-      "url": "https://techfusion-alchemy.xyz/calculator"
+      "url": "https://techfusion-automata.xyz/calculator"
     }
   ]
 }

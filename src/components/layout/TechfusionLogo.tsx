@@ -56,7 +56,7 @@ export const TechfusionLogo = ({
         {showDivisionBadge && (
           <div className="mt-2 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-zinc-900 border border-zinc-700/70 text-[10px] font-mono uppercase tracking-widest text-zinc-300">
             <span className="w-1.5 h-1.5 rounded-full bg-zinc-300 inline-block animate-pulse"></span>
-            Alchemy Division
+            AI &amp; Automation Engineering
           </div>
         )}
       </Link>
@@ -81,10 +81,7 @@ export const TechfusionLogo = ({
         {showDivisionBadge && (
           <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 mt-1">
             <span className="text-[9px] font-mono tracking-widest text-zinc-400 uppercase whitespace-nowrap">
-              Alchemy Division
-            </span>
-            <span className="hidden xs:inline-block sm:inline-block text-[8px] font-mono text-zinc-300 px-1.5 py-0.5 rounded bg-zinc-900 border border-zinc-800 whitespace-nowrap">
-              AI & Automation
+              AI &amp; Automation Engineering
             </span>
           </div>
         )}

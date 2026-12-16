@@ -140,9 +140,9 @@ const SCENARIO_OPTIONS: Array<{ id: ScenarioMode; label: string; hint: string }>
 
 const CURRENCY_ORDER: CurrencyCode[] = ["USD", "ZAR", "GBP", "EUR"];
 
-const CALCULATOR_EMBED_SNIPPET = `<iframe src="https://techfusion-alchemy.xyz/calculator" width="100%" height="820" style="border:1px solid #27272a;border-radius:16px;background:#000000;" loading="lazy" title="Techfusion Alchemy B2B Automation ROI Calculator"></iframe>
+const CALCULATOR_EMBED_SNIPPET = `<iframe src="https://techfusion-automata.xyz/calculator" width="100%" height="820" style="border:1px solid #27272a;border-radius:16px;background:#000000;" loading="lazy" title="Techfusion Automata B2B Automation ROI Calculator"></iframe>
 <p style="font-size:12px;color:#71717a;margin-top:6px;font-family:system-ui,sans-serif;">
-  Interactive ROI Calculator by <a href="https://techfusion-alchemy.xyz/calculator" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Techfusion Alchemy</a> (<a href="https://techfusion-alchemy.xyz/research" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Verified Delivery Evidence</a>)
+  Interactive ROI Calculator by <a href="https://techfusion-automata.xyz/calculator" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Techfusion Automata</a> (<a href="https://techfusion-automata.xyz/research" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Verified Delivery Evidence</a>)
 </p>`;
 
 function formatDurationHint(minutes: number): string {
@@ -223,7 +223,7 @@ export default function CalculatorPage() {
 
   const summaryPlainText = useMemo(() => {
     return [
-      `Techfusion Alchemy — 12-Month Automation Impact Estimate (${activePreset.label} | ${scenario.toUpperCase()} | ${currency})`,
+      `Techfusion Automata — 12-Month Automation Impact Estimate (${activePreset.label} | ${scenario.toUpperCase()} | ${currency})`,
       `Inputs: ${result.sanitizedInput.monthlyLeads} leads/mo, ${fmt(result.sanitizedInput.avgDealValue)} avg deal, ${formatDurationHint(result.sanitizedInput.currentResponseMinutes)} reply time, ${result.sanitizedInput.weeklyManualHours} hrs/wk manual admin @ ${fmt(result.sanitizedInput.hourlyLoadedCost)}/hr, ${fmt(result.sanitizedInput.pilotInvestment)} 5-day pilot.`,
       `Hard Cost Reduction: ${fmt(result.hardAnnualSavings)}/yr (${result.annualHoursSaved.toLocaleString()} admin hrs reclaimed + ${result.annualRecoverableIncidents.toLocaleString()} prevented sync/order errors).`,
       `Estimated Revenue Upside: +${fmt(result.annualRevenueUpside)}/yr (+${result.qualifiedLiftPct}% conversion lift from faster follow-up).`,
@@ -992,7 +992,7 @@ export default function CalculatorPage() {
             <dl className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-5 space-y-2">
                 <dt className="text-sm font-semibold text-white">
-                  Are the outputs from the Techfusion Alchemy ROI Calculator guaranteed?
+                  Are the outputs from the Techfusion Automata ROI Calculator guaranteed?
                 </dt>
                 <dd className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
                   No. The calculator is an illustrative deterministic scenario-modelling tool based on your own operational inputs and conservative/base/upside assumptions. Actual commercial outcomes depend on your sales process, CRM hygiene, and implementation scope.

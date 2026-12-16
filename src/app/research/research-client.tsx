@@ -83,7 +83,7 @@ const EMBED_SNIPPET = `<figure style="max-width:760px;margin:24px auto;padding:2
     Production automation architecture combining SHA-256 idempotency keys, Pydantic JSON schema validation, exponential backoff retries, and PostgreSQL Dead-Letter Queues (DLQ) with automated Slack/Telegram alerting.
   </p>
   <figcaption style="font-size:12px;color:#a1a1aa;border-top:1px solid #27272a;padding-top:10px;">
-    Source: <a href="https://techfusion-alchemy.xyz/research" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Techfusion Alchemy (Techfusion Automata Pty Ltd)</a> &bull; <a href="https://techfusion-alchemy.xyz/calculator" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Run Interactive ROI Calculator</a>
+    Source: <a href="https://techfusion-automata.xyz/research" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Techfusion Automata (Pty) Ltd</a> &bull; <a href="https://techfusion-automata.xyz/calculator" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;">Run Interactive ROI Calculator</a>
   </figcaption>
 </figure>`;
 
@@ -92,7 +92,7 @@ export function ResearchClient() {
   const [embedCopied, setEmbedCopied] = useState(false);
 
   const handleCopyCitation = (finding: VerifiedOutcome) => {
-    const fullCitation = `"${finding.quotableSentence}" — Source: Techfusion Alchemy (${SITE_CONFIG.url}/research)`;
+    const fullCitation = `"${finding.quotableSentence}" — Source: Techfusion Automata (${SITE_CONFIG.url}/research)`;
     navigator.clipboard.writeText(fullCitation);
     setCopiedId(finding.id);
     trackEvent("research_citation_copied", { finding_id: finding.id });

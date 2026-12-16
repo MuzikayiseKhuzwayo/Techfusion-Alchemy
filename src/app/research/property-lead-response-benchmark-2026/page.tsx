@@ -338,7 +338,7 @@ const FAQ_ITEMS = [
     question:
       "What percentage of cross-border real estate agencies running Meta Ads respond within 15 minutes?",
     answer:
-      "In Techfusion Alchemy's 2026 Cross-Border Real Estate Lead Response Benchmark (377 active Meta advertisers tracked across 7 hubs, 41 delivered mystery-shopper enquiries), only 2.4% (1 of 41) delivered a substantive human advisor reply within 15 minutes; 97.6% missed the 15-minute substantive SLA and 0.0% replied within 5 minutes.",
+      "In Techfusion Automata's 2026 Cross-Border Real Estate Lead Response Benchmark (377 active Meta advertisers tracked across 7 hubs, 41 delivered mystery-shopper enquiries), only 2.4% (1 of 41) delivered a substantive human advisor reply within 15 minutes; 97.6% missed the 15-minute substantive SLA and 0.0% replied within 5 minutes.",
   },
   {
     question:
@@ -362,7 +362,7 @@ const FAQ_ITEMS = [
     question:
       "How does sub-60-second multilingual AI intake comply with GDPR and POPIA?",
     answer:
-      "Techfusion Alchemy's intake pipelines enforce explicit lead-form consent capture, zero AI model training on client PII, regional data isolation, encrypted secret vaults, and audited human advisor hand-off directly inside existing HubSpot, Pipedrive, GoHighLevel, Bitrix24, or Salesforce CRMs.",
+      "Techfusion Automata's intake pipelines enforce explicit lead-form consent capture, zero AI model training on client PII, regional data isolation, encrypted secret vaults, and audited human advisor hand-off directly inside existing HubSpot, Pipedrive, GoHighLevel, Bitrix24, or Salesforce CRMs.",
   },
 ];
 
@@ -416,7 +416,7 @@ const JSON_LD = {
         "Empirical speed-to-lead benchmark tracking 377 active Meta-ad cross-border real estate agencies across 7 international property hubs with live mystery-shopper audits of 42 top advertisers.",
       creator: {
         "@type": "Organization",
-        name: "Techfusion Alchemy",
+        name: "Techfusion Automata",
         url: SITE_CONFIG.url,
       },
       datePublished: PUBLISHED_DATE,
@@ -488,7 +488,7 @@ export default function PropertyBenchmark2026Page() {
               By Muzikayise Khuzwayo
             </strong>{" "}
             <span aria-hidden="true">·</span>{" "}
-            <span>Techfusion Alchemy Research</span>{" "}
+            <span>Techfusion Automata Research</span>{" "}
             <span aria-hidden="true">·</span>{" "}
             <time dateTime={PUBLISHED_DATE}>December 12, 2026</time>
           </p>

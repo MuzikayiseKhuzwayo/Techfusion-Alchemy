@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   ],
   authors: [
     {
-      name: "Muzikayise Khuzwayo, Founder & Principal AI Engineer — Techfusion Alchemy",
+      name: "Muzikayise Khuzwayo, Founder & Principal AI Engineer — Techfusion Automata",
       url: SITE_CONFIG.founder.personalSite,
     },
   ],
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     type: "article",
     url: CANONICAL_URL,
     siteName: SITE_CONFIG.name,
-    title: "n8n + Pydantic + Supabase DLQ vs. Zapier & Make | Techfusion Alchemy",
+    title: "n8n + Pydantic + Supabase DLQ vs. Zapier & Make | Techfusion Automata",
     description:
       "Why B2B revenue and operations teams migrate from brittle no-code zaps to deterministic n8n, Python/Pydantic, and PostgreSQL Dead-Letter Queue pipelines.",
     publishedTime: PUBLISHED_DATE,
@@ -135,7 +135,7 @@ const FAQ_ITEMS = [
       "Teams should migrate when webhook volume, multi-page PDF purchase orders, or multi-step CRM synchronisations trigger silent drops, rate-limit errors, or rising per-task SaaS bills. Replacing fragile templates with self-hosted or enterprise n8n backed by Pydantic validation and a PostgreSQL Dead-Letter Queue ensures failed payloads are safely queued and replayed.",
   },
   {
-    question: "How fast can Techfusion Alchemy deploy a production pilot pipeline?",
+    question: "How fast can Techfusion Automata deploy a production pilot pipeline?",
     answer:
       "Our 5-Day Pilot Sprint delivers one self-contained production workflow—such as sub-60-second Meta or web lead triage, Vision OMS purchase order parsing, or bi-directional CRM sync—within 5 business days of Statement of Work sign-off, backed by a 14-day bugfix warranty.",
   },
@@ -277,7 +277,7 @@ export default function N8nDlqVsZapierMakePage() {
                 </div>
                 <div className="pt-2.5 border-t border-zinc-800/80 space-y-1">
                   <p className="font-mono text-[11px] uppercase tracking-wider text-emerald-400">
-                    Techfusion Alchemy (n8n + Pydantic + Supabase DLQ)
+                    Techfusion Automata (n8n + Pydantic + Supabase DLQ)
                   </p>
                   <p className="text-sm text-zinc-200 leading-relaxed flex items-start gap-2">
                     <CheckCircle2
@@ -303,7 +303,7 @@ export default function N8nDlqVsZapierMakePage() {
                     Zapier / Make (Template Zaps)
                   </th>
                   <th className="w-[42%] py-3.5 px-4 font-mono text-xs uppercase tracking-wider text-white">
-                    Techfusion Alchemy (n8n + Pydantic + Supabase DLQ)
+                    Techfusion Automata (n8n + Pydantic + Supabase DLQ)
                   </th>
                 </tr>
               </thead>

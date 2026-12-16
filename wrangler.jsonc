@@ -1,0 +1,35 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "techfusion-automata",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "techfusion-automata"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "routes": [
+    {
+      "pattern": "techfusion-automata.xyz/*",
+      "zone_name": "techfusion-automata.xyz"
+    },
+    {
+      "pattern": "www.techfusion-automata.xyz/*",
+      "zone_name": "techfusion-automata.xyz"
+    }
+  ],
+  "vars": {
+    "NEXT_PUBLIC_SITE_URL": "https://techfusion-automata.xyz",
+    "GEMINI_MODEL": "gemini-2.5-flash",
+    "GOOGLE_SHEET_TAB": "Techfusion-Alchemy-Leads"
+  }
+}

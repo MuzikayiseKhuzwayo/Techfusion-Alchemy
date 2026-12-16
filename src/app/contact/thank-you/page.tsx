@@ -36,7 +36,7 @@ export default function ThankYouPage() {
         <Link href="/" passHref className="relative z-10">
           <Button size="lg" className="bg-white hover:bg-zinc-200 text-black rounded-full font-medium px-6 py-5 text-sm transition-all shadow-md">
             <Home className="mr-2 h-4 w-4" />
-            Return to Alchemy Home
+            Return to Techfusion Automata Home
           </Button>
         </Link>
       </motion.div>

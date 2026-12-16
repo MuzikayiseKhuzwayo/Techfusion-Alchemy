@@ -9,7 +9,7 @@ const CANONICAL_URL = `${SITE_CONFIG.url}/case-studies`;
 export const metadata: Metadata = {
   title: "Verified Engineering Case Studies",
   description:
-    "Standalone technical dossiers of verified AI automation, Vision OMS purchase order parsing, computer-vision analytics, and production backend deployments delivered by Techfusion Alchemy.",
+    "Standalone technical dossiers of verified AI automation, Vision OMS purchase order parsing, computer-vision analytics, and production backend deployments delivered by Techfusion Automata.",
   alternates: {
     canonical: CANONICAL_URL,
   },
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: "website",
     url: CANONICAL_URL,
     siteName: SITE_CONFIG.name,
-    title: "Verified Engineering Case Studies | Techfusion Alchemy",
+    title: "Verified Engineering Case Studies | Techfusion Automata",
     description:
       "Production delivery evidence sourced directly from signed client references and handover documentation across Australia, Sweden, the US, and South Africa.",
     images: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
         url: SITE_CONFIG.ogImage,
         width: 1200,
         height: 630,
-        alt: "Techfusion Alchemy Verified Engineering Case Studies",
+        alt: "Techfusion Automata Verified Engineering Case Studies",
       },
     ],
   },
@@ -38,9 +38,9 @@ const PAGE_JSON_LD = {
       "@type": "CollectionPage",
       "@id": `${CANONICAL_URL}#collection`,
       url: CANONICAL_URL,
-      name: "Verified Engineering Case Studies | Techfusion Alchemy",
+      name: "Verified Engineering Case Studies | Techfusion Automata",
       description:
-        "Verified production AI and workflow automation case studies delivered by Techfusion Alchemy (Techfusion Automata (Pty) Ltd).",
+        "Verified production AI and workflow automation case studies delivered by Techfusion Automata (Pty) Ltd.",
       publisher: { "@id": `${SITE_CONFIG.url}/#organization` },
       mainEntity: {
         "@type": "ItemList",
@@ -91,7 +91,7 @@ export default function CaseStudiesHubPage() {
             </h1>
 
             <p className="text-base sm:text-lg text-zinc-300 leading-relaxed max-w-3xl">
-              Production systems delivered by Techfusion Alchemy across enterprise logistics, Nordic
+              Production systems delivered by Techfusion Automata across enterprise logistics, Nordic
               computer-vision analytics, US SaaS integrations, and institutional causal AI platforms.
             </p>
           </div>
@@ -105,10 +105,10 @@ export default function CaseStudiesHubPage() {
             Direct Answer
           </p>
           <h2 id="direct-answer-heading" className="text-lg sm:text-xl font-semibold text-white">
-            What verified production systems has Techfusion Alchemy delivered?
+            What verified production systems has Techfusion Automata delivered?
           </h2>
           <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
-            Techfusion Alchemy has delivered four documented production engagements: Vision OMS
+            Techfusion Automata has delivered four documented production engagements: Vision OMS
             purchase order reconciliation for Henry Cumines Pty Ltd / UCS Global (compressing 3
             business days to minutes), computer-vision match analytics and QuickBooks automation for
             Levatus i Norden AB / AI Sports Sweden, Drive-to-e-signature onboarding for Digital

@@ -44,7 +44,7 @@ export function StructuredData() {
         "@id": `${SITE_CONFIG.url}/#organization`,
         name: SITE_CONFIG.name,
         legalName: SITE_CONFIG.legalName,
-        alternateName: ["Techfusion Automata", "TechFusion Alchemy", "Techfusion Automata (Pty) Ltd"],
+        alternateName: ["Techfusion Automata (Pty) Ltd", "Techfusion Automata AI & Automation"],
         url: SITE_CONFIG.url,
         logo: `${SITE_CONFIG.url}/techfusion_automata_jpg_nobg.png`,
         image: SITE_CONFIG.ogImage,
@@ -64,7 +64,7 @@ export function StructuredData() {
           },
         ],
         description:
-          "Commercial AI and backend automation engineering division of Techfusion Automata (Pty) Ltd. Specialising in autonomous sales lead pipelines, Vision OMS document parsing, marketing automation, and fault-tolerant n8n + Supabase infrastructure.",
+          "Techfusion Automata (Pty) Ltd is a boutique AI and backend automation engineering company. Specialising in autonomous sales lead pipelines, Vision OMS document parsing, marketing automation, and fault-tolerant n8n + Supabase infrastructure.",
         parentOrganization: {
           "@type": "Organization",
           "@id": `${SITE_CONFIG.parentUrl}/#organization`,
@@ -202,7 +202,7 @@ export function StructuredData() {
       {
         "@type": "SoftwareApplication",
         "@id": `${SITE_CONFIG.url}/calculator#software`,
-        name: "Techfusion Alchemy B2B Automation & Speed-to-Lead ROI Calculator",
+        name: "Techfusion Automata B2B Automation & Speed-to-Lead ROI Calculator",
         url: `${SITE_CONFIG.url}/calculator`,
         applicationCategory: "BusinessApplication",
         operatingSystem: "All",

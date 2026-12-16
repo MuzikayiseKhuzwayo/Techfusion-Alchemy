@@ -23,7 +23,7 @@ export const Footer = () => {
               Operating Company: Techfusion Automata (Pty) Ltd
             </p>
             <p className="text-sm text-zinc-400 max-w-md leading-relaxed">
-              <strong className="text-white">Alchemy</strong> is the specialized AI and automated workflow engineering division of Techfusion Automata (Pty) Ltd. Directed by Muzikayise Khuzwayo.
+              <strong className="text-white">Techfusion Automata</strong> engineers bespoke AI systems, autonomous lead pipelines, and fault-tolerant backend infrastructure for high-growth businesses. Directed by Muzikayise Khuzwayo.
             </p>
 
             <div className="pt-2 space-y-1.5 text-xs text-zinc-400 font-mono">

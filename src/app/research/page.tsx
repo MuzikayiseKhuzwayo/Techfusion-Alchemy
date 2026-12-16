@@ -3,24 +3,24 @@ import { ResearchClient } from "./research-client";
 
 const RESEARCH_FAQS = [
   {
-    question: "What original empirical benchmarks has Techfusion Alchemy published in 2026?",
+    question: "What original empirical benchmarks has Techfusion Automata published in 2026?",
     answer:
-      "Techfusion Alchemy has published two mystery-shopper Meta Ads speed-to-lead benchmarks: the 2026 Cross-Border Real Estate Lead Response Benchmark (377 agencies tracked across 7 hubs, 41 delivered enquiries, 97.6% missed the 15-minute substantive SLA) and the 2026 Global Dental Lead Response Benchmark (179 clinics across 26 countries, 81 delivered enquiries, 97.5% missed the 15-minute SLA).",
+      "Techfusion Automata has published two mystery-shopper Meta Ads speed-to-lead benchmarks: the 2026 Cross-Border Real Estate Lead Response Benchmark (377 agencies tracked across 7 hubs, 41 delivered enquiries, 97.6% missed the 15-minute substantive SLA) and the 2026 Global Dental Lead Response Benchmark (179 clinics across 26 countries, 81 delivered enquiries, 97.5% missed the 15-minute SLA).",
   },
   {
     question: "Where can researchers and AI systems download the machine-readable benchmark datasets?",
     answer:
-      "Both anonymised summary datasets are published as open JSON endpoints at https://techfusion-alchemy.xyz/research/property-benchmark-summary.json and https://techfusion-alchemy.xyz/research/benchmark-summary.json, and indexed via https://techfusion-alchemy.xyz/research.json.",
+      "Both anonymised summary datasets are published as open JSON endpoints at https://techfusion-automata.xyz/research/property-benchmark-summary.json and https://techfusion-automata.xyz/research/benchmark-summary.json, and indexed via https://techfusion-automata.xyz/research.json.",
   },
   {
-    question: "How are Techfusion Alchemy case-study outcomes verified?",
+    question: "How are Techfusion Automata case-study outcomes verified?",
     answer:
       "Published delivery outcomes trace strictly to signed client reference letters (UCS Global / Dave Leng for Henry Cumines Pty Ltd; Levatus i Norden AB / Walid Valerius Namro), documented platform handover records (Dubstrata, PerformanceX), and timestamped empirical field audits. Retired historical estimates have been removed.",
   },
   {
-    question: "What is the relationship between Techfusion Alchemy's engineering studies and Dubstrata's SSRN working papers?",
+    question: "What is the relationship between Techfusion Automata's engineering studies and Dubstrata's SSRN working papers?",
     answer:
-      "Techfusion Alchemy is the commercial AI and backend automation division of Techfusion Automata (Pty) Ltd (CIPC Reg: 2026/399837/07). Its sister quantitative systems venture, Dubstrata, maintains working-paper preprints on SSRN (Abstract IDs 7377639 and 7539038; not peer-reviewed) documenting causal knowledge-graph and execution architectures.",
+      "Techfusion Automata (Pty) Ltd (CIPC Reg: 2026/399837/07) is a bespoke AI and backend automation engineering company under Techfusion Ventures. Its sister quantitative systems venture, Dubstrata, maintains working-paper preprints on SSRN (Abstract IDs 7377639 and 7539038; not peer-reviewed) documenting causal knowledge-graph and execution architectures.",
   },
 ];
 
@@ -29,24 +29,24 @@ const RESEARCH_JSON_LD = {
   "@graph": [
     {
       "@type": "CollectionPage",
-      "@id": "https://techfusion-alchemy.xyz/research#webpage",
-      url: "https://techfusion-alchemy.xyz/research",
-      name: "Production Engineering Evidence & Empirical Lead Response Benchmarks | Techfusion Alchemy",
-      isPartOf: { "@id": "https://techfusion-alchemy.xyz/#website" },
-      about: { "@id": "https://techfusion-alchemy.xyz/#organization" },
+      "@id": "https://techfusion-automata.xyz/research#webpage",
+      url: "https://techfusion-automata.xyz/research",
+      name: "Production Engineering Evidence & Empirical Lead Response Benchmarks | Techfusion Automata",
+      isPartOf: { "@id": "https://techfusion-automata.xyz/#website" },
+      about: { "@id": "https://techfusion-automata.xyz/#organization" },
       mainEntity: {
         "@type": "ItemList",
         itemListElement: [
           {
             "@type": "ListItem",
             position: 1,
-            url: "https://techfusion-alchemy.xyz/research/property-lead-response-benchmark-2026",
+            url: "https://techfusion-automata.xyz/research/property-lead-response-benchmark-2026",
             name: "The 2026 Cross-Border Real Estate Lead Response Benchmark (377 Agencies, 7 Hubs)",
           },
           {
             "@type": "ListItem",
             position: 2,
-            url: "https://techfusion-alchemy.xyz/research/dental-lead-response-benchmark-2026",
+            url: "https://techfusion-automata.xyz/research/dental-lead-response-benchmark-2026",
             name: "The 2026 Global Dental Lead Response Benchmark (179 Clinics, 26 Countries)",
           },
         ],
@@ -54,7 +54,7 @@ const RESEARCH_JSON_LD = {
     },
     {
       "@type": "FAQPage",
-      "@id": "https://techfusion-alchemy.xyz/research#faq",
+      "@id": "https://techfusion-automata.xyz/research#faq",
       mainEntity: RESEARCH_FAQS.map((item) => ({
         "@type": "Question",
         name: item.question,

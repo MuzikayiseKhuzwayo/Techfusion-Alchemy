@@ -24,14 +24,14 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
-    default: 'Techfusion Alchemy | Custom AI & Backend Automation by Muzikayise Khuzwayo',
-    template: '%s | Techfusion Alchemy',
+    default: 'Techfusion Automata | Custom AI & Backend Automation by Muzikayise Khuzwayo',
+    template: '%s | Techfusion Automata',
   },
   description:
     'Custom, reliable AI & backend automation pipelines for high-growth businesses. Sub-45s inbound lead triage, Vision OMS PO/invoice parsing, and resilient n8n + Supabase backends by Muzikayise Khuzwayo. Techfusion Automata (Pty) Ltd • CIPC Reg: 2026/399837/07.',
   keywords: [
-    'Techfusion Alchemy',
     'Techfusion Automata',
+    'Techfusion Automata (Pty) Ltd',
     'Muzikayise Khuzwayo',
     'Techfusion Ventures',
     'AI automation engineer',
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     canonical: './',
   },
   openGraph: {
-    title: 'Techfusion Alchemy | Custom AI & Backend Automation by Muzikayise Khuzwayo',
+    title: 'Techfusion Automata | Custom AI & Backend Automation by Muzikayise Khuzwayo',
     description:
       'Production-grade n8n pipelines, structured LLM extraction engines, and resilient CRM backends. No agency bloat, no junior handoffs. CIPC Reg: 2026/399837/07.',
     url: SITE_CONFIG.url,
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
         url: SITE_CONFIG.ogImage,
         width: 1200,
         height: 630,
-        alt: 'Techfusion Alchemy — AI & Backend Automation by Techfusion Automata (Pty) Ltd',
+        alt: 'Techfusion Automata — AI & Backend Automation Engineering (Pty) Ltd',
       },
     ],
     locale: SITE_CONFIG.locale,
@@ -72,8 +72,8 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: SITE_CONFIG.founder.twitterHandle,
     creator: SITE_CONFIG.founder.twitterHandle,
-    title: 'Techfusion Alchemy | Custom AI & Backend Automation',
-    description: 'Boutique AI & backend automation engineering by Muzikayise Khuzwayo (Techfusion Automata Pty Ltd).',
+    title: 'Techfusion Automata | Custom AI & Backend Automation',
+    description: 'Boutique AI & backend automation engineering by Muzikayise Khuzwayo — Techfusion Automata (Pty) Ltd.',
     images: [SITE_CONFIG.ogImage],
   },
   verification: SITE_CONFIG.googleSiteVerification

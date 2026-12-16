@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_CONFIG.url}/contact`,
   },
   openGraph: {
-    title: 'Contact Techfusion Alchemy | Book a 30-Min Architecture Session',
+    title: 'Contact Techfusion Automata | Book a 30-Min Architecture Session',
     description:
       'Submit your workflow specifications or schedule a direct 30-minute technical audit with Principal Engineer Muzikayise Khuzwayo.',
     url: `${SITE_CONFIG.url}/contact`,

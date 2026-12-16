@@ -165,7 +165,7 @@ export function Chatbot() {
       </SheetTrigger>
       <SheetContent side="right" className="flex flex-col p-0">
         <SheetHeader className="p-4 border-b relative"> {/* Reduced padding */}
-          <SheetTitle>Alchemy Assistant</SheetTitle>
+          <SheetTitle>Automata Assistant</SheetTitle>
           <SheetDescription>
             Ask me anything about our services or automation!
           </SheetDescription>

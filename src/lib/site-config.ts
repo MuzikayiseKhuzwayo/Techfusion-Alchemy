@@ -1,18 +1,19 @@
 // src/lib/site-config.ts
 
 export const SITE_CONFIG = {
-  name: 'Techfusion Alchemy',
+  name: 'Techfusion Automata',
   legalName: 'Techfusion Automata (Pty) Ltd',
   cipcReg: '2026/399837/07',
   parentCompany: 'Techfusion Ventures',
   parentUrl: 'https://techfusion-ventures.xyz',
-  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://techfusion-alchemy.xyz',
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://techfusion-automata.xyz',
   ogImage: 'https://storage.googleapis.com/techfusion-alchemy-bucket/alchemy/alchemy/og-banner.jpg',
   locale: 'en_ZA',
   email: 'info@techfusion-alchemy.xyz',
   calendlyBaseUrl: 'https://calendly.com/muzikhuzwayo-techfusion-ventures/30min',
   ecosystemUrls: [
     'https://techfusion-ventures.xyz',
+    'https://techfusion-alchemy.xyz',
     'https://muzikhuzwayo.xyz',
     'https://dubstrata.com',
     'https://quantix-ai.app',
@@ -45,7 +46,7 @@ export function getCalendlyUrl(
   extraParams?: Record<string, string>
 ): string {
   const params = new URLSearchParams({
-    utm_source: 'techfusion-alchemy.xyz',
+    utm_source: 'techfusion-automata.xyz',
     utm_medium: 'website',
     utm_campaign: 'architecture_session',
     utm_content: sourceSection,

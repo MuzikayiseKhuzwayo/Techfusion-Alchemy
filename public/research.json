@@ -1,14 +1,14 @@
 {
-  "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-research-v1.json",
+  "$schema": "https://techfusion-automata.xyz/schemas/digital-embassy-research-v1.json",
   "version": "2026-12-12",
-  "provider": "Techfusion Alchemy (Techfusion Automata (Pty) Ltd)",
-  "canonical_url": "https://techfusion-alchemy.xyz/research",
+  "provider": "Techfusion Automata (Pty) Ltd",
+  "canonical_url": "https://techfusion-automata.xyz/research",
   "studies": [
     {
       "id": "property-lead-response-benchmark-2026",
       "title": "The 2026 Cross-Border Real Estate Lead Response Benchmark: 97.6% of Paid Meta Advertisers Missed the 15-Minute Window",
-      "url": "https://techfusion-alchemy.xyz/research/property-lead-response-benchmark-2026",
-      "dataset_summary_url": "https://techfusion-alchemy.xyz/research/property-benchmark-summary.json",
+      "url": "https://techfusion-automata.xyz/research/property-lead-response-benchmark-2026",
+      "dataset_summary_url": "https://techfusion-automata.xyz/research/property-benchmark-summary.json",
       "published_date": "2026-12-12",
       "status": "published_field_benchmark",
       "sample": {
@@ -25,8 +25,8 @@
     {
       "id": "dental-lead-response-benchmark-2026",
       "title": "The 2026 Global Dental Lead Response Benchmark: 97.5% of Paid Meta Advertisers Missed the 15-Minute Window",
-      "url": "https://techfusion-alchemy.xyz/research/dental-lead-response-benchmark-2026",
-      "dataset_summary_url": "https://techfusion-alchemy.xyz/research/benchmark-summary.json",
+      "url": "https://techfusion-automata.xyz/research/dental-lead-response-benchmark-2026",
+      "dataset_summary_url": "https://techfusion-automata.xyz/research/benchmark-summary.json",
       "published_date": "2026-11-28",
       "status": "published_field_benchmark",
       "sample": {
@@ -41,7 +41,7 @@
     {
       "id": "deterministic-ai-pipelines-reliability",
       "title": "Why Fragile No-Code Zaps Break & How Deterministic AI Pipelines Perform in Production",
-      "url": "https://techfusion-alchemy.xyz/research",
+      "url": "https://techfusion-automata.xyz/research",
       "status": "signed_reference_evidence",
       "disclosure": "Published outcomes trace strictly to signed client reference letters (UCS Global, Levatus i Norden AB), documented handover records (Dubstrata, PerformanceX), and empirical field audits. Historical aggregate estimates have been retired."
     }
@@ -65,7 +65,7 @@
   "interactive_tools": [
     {
       "name": "B2B Speed-to-Lead, Document AI & DLQ ROI Calculator",
-      "url": "https://techfusion-alchemy.xyz/calculator",
+      "url": "https://techfusion-automata.xyz/calculator",
       "type": "deterministic_scenario_model",
       "currencies": ["USD", "ZAR", "GBP", "EUR"]
     }

@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       type: "article",
       url: canonical,
       siteName: SITE_CONFIG.name,
-      title: `${study.client} | Techfusion Alchemy Case Study`,
+      title: `${study.client} | Techfusion Automata Case Study`,
       description: study.outcome,
       publishedTime: study.publishedDate,
       modifiedTime: "2026-12-08",

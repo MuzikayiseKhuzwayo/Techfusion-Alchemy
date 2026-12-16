@@ -104,13 +104,13 @@ export const SecuritySection = () => {
         <div className="mt-10 p-6 sm:p-8 rounded-2xl border border-zinc-800 bg-zinc-950 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
           <div>
             <div className="text-xs font-mono text-zinc-400 uppercase tracking-widest mb-1">
-              Registered Operating Business &amp; Division
+              Registered Operating Business
             </div>
             <div className="text-white font-semibold text-base sm:text-lg">
               Techfusion Automata (Pty) Ltd <span className="text-zinc-500 text-sm font-normal">• Reg: 2026/399837/07</span>
             </div>
             <div className="text-xs text-zinc-400 mt-1 max-w-xl font-sans leading-relaxed">
-              <strong className="text-zinc-200">Alchemy</strong> is the specialized AI and Workflow Automation engineering division under Techfusion Automata. Parent company: <a href="https://techfusion-ventures.xyz" target="_blank" rel="noopener noreferrer" className="text-white underline">Techfusion Ventures</a>.
+              <strong className="text-zinc-200">Techfusion Automata</strong> is a South African AI and workflow automation engineering company under <a href="https://techfusion-ventures.xyz" target="_blank" rel="noopener noreferrer" className="text-white underline">Techfusion Ventures</a>, deploying production-grade infrastructure globally.
             </div>
           </div>
 

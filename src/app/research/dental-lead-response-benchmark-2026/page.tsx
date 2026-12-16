@@ -313,7 +313,7 @@ const FAQ_ITEMS = [
     question:
       "What percentage of dental clinics running Meta Ads respond within 15 minutes?",
     answer:
-      "In Techfusion Alchemy's 2026 Global Dental Lead Response Benchmark (n=179 active Meta advertisers, 81 delivered enquiries), only 2.5% (2 of 81) responded within 15 minutes; 97.5% missed the 15-minute window.",
+      "In Techfusion Automata's 2026 Global Dental Lead Response Benchmark (n=179 active Meta advertisers, 81 delivered enquiries), only 2.5% (2 of 81) responded within 15 minutes; 97.5% missed the 15-minute window.",
   },
   {
     question:
@@ -372,7 +372,7 @@ const JSON_LD = {
         "Empirical speed-to-lead benchmark of 179 independent dental and orthodontic clinics actively running Meta Ads across 26 countries.",
       creator: {
         "@type": "Organization",
-        name: "Techfusion Alchemy",
+        name: "Techfusion Automata",
         url: SITE_CONFIG.url,
       },
       datePublished: PUBLISHED_DATE,
@@ -446,7 +446,7 @@ export default function DentalBenchmark2026Page() {
               By Muzikayise Khuzwayo
             </strong>{" "}
             <span aria-hidden="true">·</span>{" "}
-            <span>Techfusion Alchemy Research</span>{" "}
+            <span>Techfusion Automata Research</span>{" "}
             <span aria-hidden="true">·</span>{" "}
             <time dateTime={PUBLISHED_DATE}>November 28, 2026</time>
           </p>

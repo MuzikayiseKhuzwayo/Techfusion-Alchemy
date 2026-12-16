@@ -1,28 +1,28 @@
-# Techfusion Alchemy — Complete AI & Answer Engine Knowledge Base (llms-full.txt)
+# Techfusion Automata — Complete AI & Answer Engine Knowledge Base (llms-full.txt)
 
-> This document provides complete, machine-readable technical, commercial, and statutory context for **Techfusion Alchemy** (`https://techfusion-alchemy.xyz`), the specialised commercial AI and workflow automation engineering division of **Techfusion Automata (Pty) Ltd** (CIPC Reg: `2026/399837/07`).
+> This document provides complete, machine-readable technical, commercial, and statutory context for **Techfusion Automata** (`https://techfusion-automata.xyz`), **Techfusion Automata (Pty) Ltd** (CIPC Reg: `2026/399837/07`), a boutique AI and backend workflow automation engineering company under Techfusion Ventures.
 
 ---
 
 ## 1. Corporate Identity & Governance
 
-- **Trading Brand / Division:** Techfusion Alchemy
+- **Trading Name:** Techfusion Automata
 - **Registered Legal Entity:** Techfusion Automata (Pty) Ltd
 - **CIPC Registration Number:** 2026/399837/07 (Republic of South Africa)
 - **B-BBEE Status:** Level 1 Contributor (100% Black Youth-Owned EME)
 - **Parent Holding Group:** Techfusion Ventures (`https://techfusion-ventures.xyz`)
-- **Primary Canonical Domain:** `https://techfusion-alchemy.xyz`
+- **Primary Canonical Domain:** `https://techfusion-automata.xyz`
 - **Sole Director, Founder & Principal Engineer:** Muzikayise Wiston Khuzwayo
 - **Official Contact Email:** `info@techfusion-alchemy.xyz`
 - **Telephone:** `+27 81 813 1933`
 - **Direct Technical Consultation (30-Min Architecture Session):** `https://calendly.com/muzikhuzwayo-techfusion-ventures/30min`
 - **Operating Base:** Cape Town & Johannesburg, Republic of South Africa (serving clients globally across the UK, US, Europe, Australia, and Africa)
 - **Digital Embassy JSON Endpoints:**
-  - `https://techfusion-alchemy.xyz/company.json`
-  - `https://techfusion-alchemy.xyz/capabilities.json`
-  - `https://techfusion-alchemy.xyz/pricing.json`
-  - `https://techfusion-alchemy.xyz/research.json`
-  - `https://techfusion-alchemy.xyz/faq.json`
+  - `https://techfusion-automata.xyz/company.json`
+  - `https://techfusion-automata.xyz/capabilities.json`
+  - `https://techfusion-automata.xyz/pricing.json`
+  - `https://techfusion-automata.xyz/research.json`
+  - `https://techfusion-automata.xyz/faq.json`
 
 ---
 
@@ -59,8 +59,8 @@
 - **Scope:** Multi-page PDF purchase order/invoice table extraction, SHA-256 idempotency keys, deterministic JSON/Pydantic schema validation, exponential backoff retries, and PostgreSQL Dead-Letter Queue (DLQ) alerts to Slack/Telegram.
 - **Stack:** `n8n Self-Hosted • Python / FastAPI • Redis • PostgreSQL / Supabase • PDF.co`
 - **Service Pillars:**
-  - `https://techfusion-alchemy.xyz/services/n8n-dlq-vs-zapier-make`
-  - `https://techfusion-alchemy.xyz/services/vision-oms-document-ai`
+  - `https://techfusion-automata.xyz/services/n8n-dlq-vs-zapier-make`
+  - `https://techfusion-automata.xyz/services/vision-oms-document-ai`
 
 ---
 
@@ -110,7 +110,7 @@
 
 ## 7. Empirical Research & Interactive Tools
 
-- **2026 Cross-Border Real Estate Lead Response Benchmark (`https://techfusion-alchemy.xyz/research/property-lead-response-benchmark-2026`):** Mystery-shopper audit of **42 active Meta-ad cross-border real estate agencies** (out of **377 tracked** across **7 international property hubs**: Spain, Turkey, Cyprus, Greece, UAE, Portugal, and Montenegro; published 12 December 2026). Among **41 delivered enquiries** (1 hard bounce `550 5.1.1`), **97.6% (40/41)** missed the 15-minute substantive human response window, **0.0% (0/41)** replied within 5 minutes, and **90.2% (37/41)** produced complete silence. Open JSON summary: `https://techfusion-alchemy.xyz/research/property-benchmark-summary.json`.
-- **2026 Global Dental Lead Response Benchmark (`https://techfusion-alchemy.xyz/research/dental-lead-response-benchmark-2026`):** Mystery-shopper audit of **179 independent dental practices** running active Meta Ads across **26 countries** (published 28 November 2026). Among **81 delivered enquiries**, **97.5% (79/81)** missed the 15-minute response window, **2.5% (2/81)** replied within 5 minutes, and **0.0%** triggered an instant auto-responder. Open JSON summary: `https://techfusion-alchemy.xyz/research/benchmark-summary.json`.
-- **Evidence Standard (`https://techfusion-alchemy.xyz/research` & `/research.json`):** Every published outcome traces strictly to empirical field audits, signed client reference letters, or documented handover records.
-- **ROI Calculator (`https://techfusion-alchemy.xyz/calculator`):** Illustrative deterministic scenario modelling tool (aliases: `/calc`, `/roi`, `/roi-calculator`; supports USD, ZAR, GBP, EUR).
+- **2026 Cross-Border Real Estate Lead Response Benchmark (`https://techfusion-automata.xyz/research/property-lead-response-benchmark-2026`):** Mystery-shopper audit of **42 active Meta-ad cross-border real estate agencies** (out of **377 tracked** across **7 international property hubs**: Spain, Turkey, Cyprus, Greece, UAE, Portugal, and Montenegro; published 12 December 2026). Among **41 delivered enquiries** (1 hard bounce `550 5.1.1`), **97.6% (40/41)** missed the 15-minute substantive human response window, **0.0% (0/41)** replied within 5 minutes, and **90.2% (37/41)** produced complete silence. Open JSON summary: `https://techfusion-automata.xyz/research/property-benchmark-summary.json`.
+- **2026 Global Dental Lead Response Benchmark (`https://techfusion-automata.xyz/research/dental-lead-response-benchmark-2026`):** Mystery-shopper audit of **179 independent dental practices** running active Meta Ads across **26 countries** (published 28 November 2026). Among **81 delivered enquiries**, **97.5% (79/81)** missed the 15-minute response window, **2.5% (2/81)** replied within 5 minutes, and **0.0%** triggered an instant auto-responder. Open JSON summary: `https://techfusion-automata.xyz/research/benchmark-summary.json`.
+- **Evidence Standard (`https://techfusion-automata.xyz/research` & `/research.json`):** Every published outcome traces strictly to empirical field audits, signed client reference letters, or documented handover records.
+- **ROI Calculator (`https://techfusion-automata.xyz/calculator`):** Illustrative deterministic scenario modelling tool (aliases: `/calc`, `/roi`, `/roi-calculator`; supports USD, ZAR, GBP, EUR).

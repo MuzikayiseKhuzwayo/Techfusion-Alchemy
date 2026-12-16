@@ -1,8 +1,8 @@
 {
-  "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-faq-v1.json",
+  "$schema": "https://techfusion-automata.xyz/schemas/digital-embassy-faq-v1.json",
   "version": "2026-12-08",
-  "provider": "Techfusion Alchemy (Techfusion Automata (Pty) Ltd)",
-  "canonical_url": "https://techfusion-alchemy.xyz/#faq",
+  "provider": "Techfusion Automata (Pty) Ltd",
+  "canonical_url": "https://techfusion-automata.xyz/#faq",
   "questions": [
     {
       "question": "How does the 5-Day Pilot Sprint work?",

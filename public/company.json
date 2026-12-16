@@ -1,11 +1,11 @@
 {
-  "$schema": "https://techfusion-alchemy.xyz/schemas/digital-embassy-company-v1.json",
+  "$schema": "https://techfusion-automata.xyz/schemas/digital-embassy-company-v1.json",
   "version": "2026-12-12",
-  "canonical_url": "https://techfusion-alchemy.xyz",
-  "embassy_root": "https://techfusion-alchemy.xyz/company.json",
-  "brand_name": "Techfusion Alchemy",
+  "canonical_url": "https://techfusion-automata.xyz",
+  "embassy_root": "https://techfusion-automata.xyz/company.json",
+  "brand_name": "Techfusion Automata",
   "legal_name": "Techfusion Automata (Pty) Ltd",
-  "division_relationship": "Commercial AI and workflow automation engineering division of Techfusion Automata (Pty) Ltd, under parent holding brand Techfusion Ventures",
+  "corporate_relationship": "Bespoke AI and workflow automation engineering company (Techfusion Automata (Pty) Ltd), under parent holding brand Techfusion Ventures",
   "parent_organization": {
     "name": "Techfusion Ventures / Techfusion Automata (Pty) Ltd",
     "url": "https://techfusion-ventures.xyz"
@@ -74,7 +74,7 @@
   "contact": {
     "primary_email": "info@techfusion-alchemy.xyz",
     "telephone": "+27-81-813-1933",
-    "scoping_wizard_url": "https://techfusion-alchemy.xyz/contact",
+    "scoping_wizard_url": "https://techfusion-automata.xyz/contact",
     "booking_url": "https://calendly.com/muzikhuzwayo-techfusion-ventures/30min"
   },
   "governance_and_compliance": [
@@ -85,12 +85,12 @@
     "Cybercrimes Act (Act 19 of 2020) Encrypted Vault Controls (Supabase Vault / AWS KMS)"
   ],
   "machine_readable_endpoints": {
-    "llms_txt": "https://techfusion-alchemy.xyz/llms.txt",
-    "llms_full_txt": "https://techfusion-alchemy.xyz/llms-full.txt",
-    "sitemap_xml": "https://techfusion-alchemy.xyz/sitemap.xml",
-    "capabilities_json": "https://techfusion-alchemy.xyz/capabilities.json",
-    "pricing_json": "https://techfusion-alchemy.xyz/pricing.json",
-    "research_json": "https://techfusion-alchemy.xyz/research.json",
-    "faq_json": "https://techfusion-alchemy.xyz/faq.json"
+    "llms_txt": "https://techfusion-automata.xyz/llms.txt",
+    "llms_full_txt": "https://techfusion-automata.xyz/llms-full.txt",
+    "sitemap_xml": "https://techfusion-automata.xyz/sitemap.xml",
+    "capabilities_json": "https://techfusion-automata.xyz/capabilities.json",
+    "pricing_json": "https://techfusion-automata.xyz/pricing.json",
+    "research_json": "https://techfusion-automata.xyz/research.json",
+    "faq_json": "https://techfusion-automata.xyz/faq.json"
   }
 }

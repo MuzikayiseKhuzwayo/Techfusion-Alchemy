@@ -30,7 +30,7 @@ export const HeroSection = ({ scrollToOfferings }: { scrollToOfferings: () => vo
           variants={fadeIn('down', 0.2)}
           className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-white leading-[1.18] sm:leading-[1.15] text-balance"
         >
-          We are <span className="text-silver-gradient">Techfusion Alchemy</span>.{" "}
+          We are <span className="text-silver-gradient">Techfusion Automata</span>.{" "}
           <span className="block sm:inline">
             We design custom, reliable AI &amp; backend automation pipelines.
           </span>

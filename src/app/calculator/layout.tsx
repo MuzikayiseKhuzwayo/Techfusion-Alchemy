@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_CONFIG.url}/calculator`,
   },
   openGraph: {
-    title: 'B2B Automation & Operational ROI Calculator | Techfusion Alchemy',
+    title: 'B2B Automation & Operational ROI Calculator | Techfusion Automata',
     description:
       'Plug in five operational numbers to estimate direct admin cost reduction, prevented sync errors, and conservative revenue upside before scoping a 5-day pilot sprint.',
     url: `${SITE_CONFIG.url}/calculator`,
@@ -53,7 +53,7 @@ const CALCULATOR_JSON_LD = {
       mainEntity: [
         {
           '@type': 'Question',
-          name: 'Are the outputs from the Techfusion Alchemy ROI Calculator guaranteed?',
+          name: 'Are the outputs from the Techfusion Automata ROI Calculator guaranteed?',
           acceptedAnswer: {
             '@type': 'Answer',
             text: 'No. The calculator is an illustrative deterministic scenario-modelling tool based on your own operational inputs and conservative/base/upside assumptions. Actual commercial outcomes depend on your sales process, CRM hygiene, and implementation scope.',
