@@ -27,7 +27,6 @@ export const SITE_CONFIG = {
     linkedinUrl: 'https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/',
     githubUrl: 'https://github.com/MuzikayiseKhuzwayo',
     youtubeUrl: 'https://www.youtube.com/@MuziKhuzwayoSystems',
-    upworkUrl: 'https://www.upwork.com/freelancers/~01690494e012631bd1',
     twitterHandle: '@3mk4y_',
     twitterUrl: 'https://x.com/3mk4y_',
     university: 'University of Cape Town (UCT)',

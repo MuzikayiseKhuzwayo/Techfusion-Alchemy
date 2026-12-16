@@ -92,11 +92,11 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: '/techfusion_automata_ico.ico' },
-      { url: '/techfusion_automata_jpg_nobg.png', type: 'image/png' },
+      { url: '/techfusion_automata_jpg_nobg.png?v=2', type: 'image/png' },
+      { url: '/techfusion_automata_ico.ico?v=2', type: 'image/x-icon' },
     ],
-    shortcut: '/techfusion_automata_ico.ico',
-    apple: '/techfusion_automata_jpg_nobg.png',
+    shortcut: '/techfusion_automata_ico.ico?v=2',
+    apple: '/techfusion_automata_jpg_nobg.png?v=2',
   },
 };
 

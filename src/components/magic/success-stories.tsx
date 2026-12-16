@@ -4,7 +4,6 @@ import { AnimatedSection } from "./animated-section";
 import {
   Building2,
   CheckCircle2,
-  ExternalLink,
   FileText,
   GitBranch,
   ShieldCheck,
@@ -12,7 +11,6 @@ import {
   Sparkles,
   ArrowRight
 } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { getCalendlyUrl } from "@/lib/site-config";
 
@@ -110,17 +108,6 @@ export const SuccessStories = () => {
               Concrete implementations sourced directly from verified client engagements. Real bottlenecks, resilient architectures, and measurable operational outcomes.
             </p>
           </div>
-
-          <Button asChild variant="outline" className="border-zinc-700 bg-zinc-900/80 text-zinc-300 hover:bg-zinc-800 hover:border-zinc-500 hover:text-white rounded-full text-xs font-mono self-start md:self-auto shrink-0">
-            <a
-              href="https://www.upwork.com/freelancers/~01690494e012631bd1"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5"
-            >
-              Verify On Upwork Profile <ExternalLink className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
-            </a>
-          </Button>
         </div>
 
         {/* Case Studies Tabs / Grid */}

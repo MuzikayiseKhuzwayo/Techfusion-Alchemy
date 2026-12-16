@@ -112,7 +112,6 @@ export function StructuredData() {
           SITE_CONFIG.founder.githubUrl,
           SITE_CONFIG.founder.youtubeUrl,
           SITE_CONFIG.founder.twitterUrl,
-          SITE_CONFIG.founder.upworkUrl,
           "https://www.trustpilot.com/review/techfusion-alchemy.xyz",
         ],
         contactPoint: [
@@ -184,7 +183,6 @@ export function StructuredData() {
           SITE_CONFIG.founder.githubUrl,
           SITE_CONFIG.founder.youtubeUrl,
           SITE_CONFIG.founder.twitterUrl,
-          SITE_CONFIG.founder.upworkUrl,
           "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639",
           "https://papers.ssrn.com/abstract=7539038",
         ],

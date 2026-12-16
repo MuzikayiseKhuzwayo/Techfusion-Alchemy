@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { fadeIn, staggerContainer } from "@/lib/motion";
-import { ArrowRight, ShieldCheck, CheckCircle2, Terminal, ExternalLink } from "lucide-react";
+import { ArrowRight, ShieldCheck, Terminal, ExternalLink } from "lucide-react";
 import { getCalendlyUrl } from "@/lib/site-config";
 
 export const HeroSection = ({ scrollToOfferings }: { scrollToOfferings: () => void }) => {
@@ -64,17 +64,6 @@ export const HeroSection = ({ scrollToOfferings }: { scrollToOfferings: () => vo
               className="hover:text-white underline decoration-zinc-700 underline-offset-4 transition-colors inline-flex items-center gap-1"
             >
               techfusion-ventures.xyz <ExternalLink className="w-3 h-3 text-zinc-500 shrink-0" />
-            </a>
-          </div>
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-zinc-950 border border-zinc-800">
-            <CheckCircle2 className="w-3.5 h-3.5 text-zinc-200 shrink-0" />
-            <a
-              href="https://www.upwork.com/freelancers/~01690494e012631bd1"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-white underline decoration-zinc-700 underline-offset-4 transition-colors inline-flex items-center gap-1"
-            >
-              Upwork Verified ML Specialist <ExternalLink className="w-3 h-3 text-zinc-500 shrink-0" />
             </a>
           </div>
         </motion.div>

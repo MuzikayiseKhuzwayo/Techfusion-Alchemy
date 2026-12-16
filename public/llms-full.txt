@@ -30,7 +30,6 @@
 
 - **Academic Background:** Electrical & Computer Engineering at the University of Cape Town (UCT) — recognised on the **Dean's Merit List** and selected as a **Dell Young Leaders Scholar** (top 50 university-wide leadership cohort). Secondary education scholarship alumnus of the *Deutsche Internationale Schule Johannesburg* (DSJ).
 - **Working Papers:** Author of quantitative causal AI working papers on SSRN: **Dubstrata Causal Knowledge Graph** (SSRN Abstract ID `7377639`) and **Dubstrata Causal-FM** (SSRN Abstract ID `7539038`) — preprints, not peer-reviewed.
-- **Verified Track Record:** Upwork Verified Machine Learning & AI Automation Specialist (`https://www.upwork.com/freelancers/~01690494e012631bd1`).
 - **External & Ecosystem Profiles:**
   - Personal Site: `https://muzikhuzwayo.xyz`
   - LinkedIn: `https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/`
