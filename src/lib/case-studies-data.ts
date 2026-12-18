@@ -15,6 +15,10 @@ export interface CaseStudyRecord {
   metric: string;
   verifiedReference: string;
   publishedDate: string;
+  alchemyCallout?: {
+    heading: string;
+    body: string;
+  };
 }
 
 export const CASE_STUDIES: CaseStudyRecord[] = [
@@ -83,6 +87,10 @@ export const CASE_STUDIES: CaseStudyRecord[] = [
     metric: "Head of Integrations • Automated Onboarding",
     verifiedReference: "Reference: Michael Reddy, Partner & Executive, Digital Authority Partners",
     publishedDate: "2026-11-28",
+    alchemyCallout: {
+      heading: "Pair Automated CRM Onboarding with Consistent Outbound Pipeline",
+      body: "Once your CRM handoffs and client onboarding run automatically, Alchemy by Techfusion Automata fills the top of that funnel — a self-serve multichannel outreach engine with built-in email and social sender health protection.",
+    },
   },
   {
     slug: "dubstrata-simulacra",

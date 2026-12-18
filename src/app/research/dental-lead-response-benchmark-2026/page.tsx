@@ -11,6 +11,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import { SITE_CONFIG, getCalendlyUrl } from "@/lib/site-config";
+import { AlchemyCallout } from "@/components/research/AlchemyCallout";
 
 const CANONICAL_URL = `${SITE_CONFIG.url}/research/dental-lead-response-benchmark-2026`;
 const OG_IMAGE_PATH = "/research/visuals/05-og-hero-1200x630.png";
@@ -1010,6 +1011,14 @@ export default function DentalBenchmark2026Page() {
                   </a>
                 </p>
               </div>
+
+              <AlchemyCallout
+                campaign="dental_benchmark_2026"
+                medium="research"
+                heading="Prefer a Self-Serve Outbound & Follow-Up Engine?"
+                body="Automata handles done-for-you inbound speed-to-lead into your PMS/CRM. If you also want to run self-serve multichannel outbound campaigns (referring practices, corporate dental partners, or B2B outreach) with built-in email and social sender protection, try Alchemy by Techfusion Automata."
+                ctaLabel="Explore Alchemy"
+              />
             </section>
 
             {/* 09. Frequently Asked Questions (Matches FAQPage JSON-LD) */}

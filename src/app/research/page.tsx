@@ -1,5 +1,6 @@
 import React from "react";
 import { ResearchClient } from "./research-client";
+import { AlchemyCallout } from "@/components/research/AlchemyCallout";
 
 const RESEARCH_FAQS = [
   {
@@ -76,6 +77,16 @@ export default function ResearchPage() {
       />
 
       <ResearchClient />
+
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl pt-4 pb-8">
+        <AlchemyCallout
+          campaign="research_hub"
+          medium="research"
+          heading="Need Outbound Pipeline & Automated Follow-Up Without an Agency Retainer?"
+          body="Our speed-to-lead benchmarks show how quickly paid enquiries leak when follow-up is manual. If you want to generate outbound leads and automate multichannel follow-up yourself, Alchemy by Techfusion Automata protects your email and social sender health automatically."
+          ctaLabel="Explore Alchemy Engine"
+        />
+      </div>
 
       <section id="faq" className="py-12 scroll-mt-28">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl space-y-6">

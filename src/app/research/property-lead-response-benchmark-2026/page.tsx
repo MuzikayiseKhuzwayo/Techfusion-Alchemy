@@ -11,6 +11,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import { SITE_CONFIG, getCalendlyUrl } from "@/lib/site-config";
+import { AlchemyCallout } from "@/components/research/AlchemyCallout";
 
 const CANONICAL_URL = `${SITE_CONFIG.url}/research/property-lead-response-benchmark-2026`;
 const OG_IMAGE_PATH = "/research/visuals-property/05-og-hero-1200x630.png";
@@ -1064,6 +1065,14 @@ export default function PropertyBenchmark2026Page() {
                   </a>
                 </p>
               </div>
+
+              <AlchemyCallout
+                campaign="property_benchmark_2026"
+                medium="research"
+                heading="Need Self-Serve Outbound for Cross-Border Buyers & Investor Networks?"
+                body="Automata engineers done-for-you sub-60s inbound speed-to-lead for your paid ad and portal enquiries. If your brokerage also wants a self-serve multichannel outreach engine to reach international investors and partner agents while protecting sender health, explore Alchemy by Techfusion Automata."
+                ctaLabel="Explore Alchemy"
+              />
             </section>
 
             <section

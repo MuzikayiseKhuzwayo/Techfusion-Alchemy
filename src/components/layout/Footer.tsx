@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { ArrowUp, ExternalLink, ShieldCheck, Mail, MapPin, Scale } from "lucide-react";
 import { AnimatedSection } from '../magic/animated-section';
 import { TechfusionLogo } from './TechfusionLogo';
-import { getCalendlyUrl } from '@/lib/site-config';
+import { getCalendlyUrl, getAlchemyUrl } from '@/lib/site-config';
 
 export const Footer = () => {
   const scrollToTop = () => {
@@ -59,6 +59,17 @@ export const Footer = () => {
               <li><Link href="/services/vision-oms-document-ai" className="hover:text-white transition-colors">Vision OMS &amp; Document AI</Link></li>
               <li><Link href="/research" className="hover:text-white transition-colors">Benchmark Research</Link></li>
               <li><Link href="/calculator" className="hover:text-white transition-colors">ROI Calculator</Link></li>
+              <li>
+                <a
+                  href={getAlchemyUrl('site_navigation', 'footer')}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors inline-flex items-center gap-1"
+                >
+                  <span>Alchemy Outbound</span>
+                  <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                </a>
+              </li>
               <li><Link href="/#pricing" className="hover:text-white transition-colors">Pilot Sprints</Link></li>
               <li><Link href="/#faq" className="hover:text-white transition-colors">Engineering FAQ</Link></li>
               <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>

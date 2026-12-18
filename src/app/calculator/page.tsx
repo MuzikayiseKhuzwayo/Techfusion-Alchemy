@@ -33,6 +33,7 @@ import {
   type ScenarioMode,
 } from "@/lib/roi-calculator";
 import { getCalendlyUrl } from "@/lib/site-config";
+import { AlchemyCallout } from "@/components/research/AlchemyCallout";
 import { trackEvent } from "@/lib/analytics";
 
 interface PresetScenario {
@@ -977,6 +978,16 @@ export default function CalculatorPage() {
               </pre>
             </div>
           )}
+
+          <div className="mt-12">
+            <AlchemyCallout
+              campaign="roi_calculator"
+              medium="calculator"
+              heading="Want Both Faster Inbound Conversion and Self-Serve Outbound Lead Flow?"
+              body="Use the Architecture Session above for custom done-for-you speed-to-lead and CRM automation. If you want a self-serve multichannel outbound engine that protects your email and social sender health automatically, explore Alchemy by Techfusion Automata."
+              ctaLabel="Explore Alchemy"
+            />
+          </div>
 
           {/* Calculator FAQ (Matches FAQPage JSON-LD in layout.tsx) */}
           <section

@@ -10,6 +10,7 @@ export const SITE_CONFIG = {
   ogImage: 'https://storage.googleapis.com/techfusion-alchemy-bucket/alchemy/alchemy/og-banner.jpg',
   locale: 'en_ZA',
   email: 'info@techfusion-alchemy.xyz',
+  alchemyUrl: 'https://techfusion-alchemy.xyz',
   calendlyBaseUrl: 'https://calendly.com/muzikhuzwayo-techfusion-ventures/30min',
   ecosystemUrls: [
     'https://techfusion-ventures.xyz',
@@ -52,4 +53,16 @@ export function getCalendlyUrl(
     ...extraParams,
   });
   return `${SITE_CONFIG.calendlyBaseUrl}?${params.toString()}`;
+}
+
+export function getAlchemyUrl(
+  campaign: string,
+  medium: string = 'research'
+): string {
+  const params = new URLSearchParams({
+    utm_source: 'techfusion-automata.xyz',
+    utm_medium: medium,
+    utm_campaign: campaign,
+  });
+  return `${SITE_CONFIG.alchemyUrl}/?${params.toString()}`;
 }

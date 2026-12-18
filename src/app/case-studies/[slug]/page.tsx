@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, Calculator, Calendar, ShieldCheck } from "lucide-react";
 import { CASE_STUDIES, getCaseStudyBySlug } from "@/lib/case-studies-data";
 import { SITE_CONFIG, getCalendlyUrl } from "@/lib/site-config";
+import { AlchemyCallout } from "@/components/research/AlchemyCallout";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -204,6 +205,16 @@ export default async function CaseStudyDetailPage({ params }: PageProps) {
             </Link>
           </div>
         </section>
+
+        {study.alchemyCallout && (
+          <AlchemyCallout
+            campaign={`case_study_${study.slug}`}
+            medium="case_study"
+            heading={study.alchemyCallout.heading}
+            body={study.alchemyCallout.body}
+            ctaLabel="Explore Alchemy"
+          />
+        )}
       </article>
     </div>
   );
