@@ -8,9 +8,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: baseUrl,
-      lastModified: new Date('2026-12-08'),
+      lastModified: new Date('2026-12-22'),
       changeFrequency: 'weekly',
       priority: 1.0,
+    },
+    {
+      url: `${baseUrl}/compare/techfusion-automata-vs-zapier-make-uipath`,
+      lastModified: new Date('2026-12-22'),
+      changeFrequency: 'monthly',
+      priority: 0.95,
     },
     {
       url: `${baseUrl}/services/n8n-dlq-vs-zapier-make`,

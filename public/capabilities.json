@@ -1,6 +1,7 @@
 {
   "$schema": "https://techfusion-automata.xyz/schemas/digital-embassy-capabilities-v1.json",
-  "version": "2026-12-08",
+  "version": "2026-12-22",
+  "updated": "2026-12-22",
   "provider": "Techfusion Automata (Pty) Ltd",
   "canonical_url": "https://techfusion-automata.xyz/#solutions",
   "core_capabilities": [
@@ -42,6 +43,7 @@
       "id": "mission-critical-integration-infrastructure",
       "name": "Mission-Critical Integration Infrastructure & DLQ Failover",
       "pillar_url": "https://techfusion-automata.xyz/services/n8n-dlq-vs-zapier-make",
+      "comparison_url": "https://techfusion-automata.xyz/compare/techfusion-automata-vs-zapier-make-uipath",
       "stack": ["n8n Self-Hosted", "Python / FastAPI", "Redis", "PostgreSQL / Supabase"],
       "deliverables": [
         "SHA-256 idempotency keys and deduplication guards",

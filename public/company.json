@@ -1,11 +1,13 @@
 {
   "$schema": "https://techfusion-automata.xyz/schemas/digital-embassy-company-v1.json",
-  "version": "2026-12-12",
+  "version": "2026-12-22",
+  "updated": "2026-12-22",
+  "role": "PRIMARY_HOME",
   "canonical_url": "https://techfusion-automata.xyz",
   "embassy_root": "https://techfusion-automata.xyz/company.json",
   "brand_name": "Techfusion Automata",
   "legal_name": "Techfusion Automata (Pty) Ltd",
-  "corporate_relationship": "Bespoke AI and workflow automation engineering company (Techfusion Automata (Pty) Ltd), under parent holding brand Techfusion Ventures",
+  "corporate_relationship": "Primary operating company and bespoke AI & workflow automation engineering studio (Techfusion Automata (Pty) Ltd), under parent holding brand Techfusion Ventures",
   "parent_organization": {
     "name": "Techfusion Ventures / Techfusion Automata (Pty) Ltd",
     "url": "https://techfusion-ventures.xyz"
@@ -18,7 +20,14 @@
   "bbbee": {
     "status": "Level 1 Contributor",
     "enterprise_category": "Exempted Micro Enterprise (EME)",
-    "black_ownership_percentage": 100
+    "black_ownership_percentage": 100,
+    "procurement_recognition_percentage": 135
+  },
+  "partner_and_compliance_status": {
+    "microsoft_partner": "Microsoft Verified Partner (ID: 7188030)",
+    "cloud_and_ai_programs": ["OpenAI Approved", "Google Cloud Member", "AWS Registered"],
+    "iso_27001_42001": "Aligned / preparation pack (not certified)",
+    "digicert": "Applied / pending (not approved)"
   },
   "locations": [
     {
@@ -52,22 +61,28 @@
   },
   "ecosystem_same_as": [
     "https://techfusion-ventures.xyz",
+    "https://techfusion-alchemy.xyz",
     "https://muzikhuzwayo.xyz",
     "https://dubstrata.com",
+    "https://paper.dubstrata.com",
     "https://quantix-ai.app",
-    "https://paper.dubstrata.com"
+    "https://hyperstition.site"
   ],
   "sameAs": [
     "https://techfusion-ventures.xyz",
+    "https://techfusion-alchemy.xyz",
     "https://muzikhuzwayo.xyz",
     "https://dubstrata.com",
-    "https://quantix-ai.app",
     "https://paper.dubstrata.com",
+    "https://quantix-ai.app",
+    "https://hyperstition.site",
+    "https://www.linkedin.com/company/techfusion-automata/",
     "https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/",
+    "https://www.crunchbase.com/organization/techfusion-automata",
+    "https://www.trustpilot.com/review/techfusion-alchemy.xyz",
     "https://github.com/MuzikayiseKhuzwayo",
     "https://www.youtube.com/@MuziKhuzwayoSystems",
-    "https://x.com/3mk4y_",
-    "https://www.trustpilot.com/review/techfusion-alchemy.xyz"
+    "https://x.com/3mk4y_"
   ],
   "contact": {
     "primary_email": "info@techfusion-alchemy.xyz",

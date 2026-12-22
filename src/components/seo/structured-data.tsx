@@ -60,7 +60,12 @@ export function StructuredData() {
           {
             "@type": "PropertyValue",
             name: "B-BBEE Status",
-            value: "Level 1 Contributor (100% Black Youth-Owned EME)",
+            value: "Level 1 Contributor (100% Black Youth-Owned EME, 135% Procurement Recognition)",
+          },
+          {
+            "@type": "PropertyValue",
+            name: "Microsoft Partner ID",
+            value: "7188030",
           },
         ],
         description:
@@ -108,11 +113,13 @@ export function StructuredData() {
         ],
         sameAs: [
           ...SITE_CONFIG.ecosystemUrls,
+          SITE_CONFIG.linkedinCompanyUrl,
           SITE_CONFIG.founder.linkedinUrl,
+          SITE_CONFIG.crunchbaseUrl,
+          SITE_CONFIG.trustpilotUrl,
           SITE_CONFIG.founder.githubUrl,
           SITE_CONFIG.founder.youtubeUrl,
           SITE_CONFIG.founder.twitterUrl,
-          "https://www.trustpilot.com/review/techfusion-alchemy.xyz",
         ],
         contactPoint: [
           {
