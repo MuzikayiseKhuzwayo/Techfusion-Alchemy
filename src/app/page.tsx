@@ -179,6 +179,30 @@ export default function Home() {
               </Card>
             ))}
           </div>
+          <div className="mt-8 rounded-2xl border border-zinc-800/80 bg-zinc-950/80 p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div className="space-y-1.5 max-w-3xl">
+              <p className="font-mono text-[11px] uppercase tracking-wider text-emerald-400">
+                Vision OMS · Template-Free Multi-Page PDF Reconciliation
+              </p>
+              <h3 className="text-base sm:text-lg font-semibold text-white">
+                5-Phase Vision OMS vs. Fragile Zonal OCR Templates
+              </h3>
+              <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                Replace X/Y coordinate templates that break on supplier layout shifts with multimodal
+                page splitting, Pydantic-validated line-item extraction, deterministic 3-way
+                arithmetic (<code className="font-mono text-zinc-300">sum + tax == gross</code>),
+                HITL exception routing, and SHA-256 idempotent ERP writes via self-hosted n8n +
+                PostgreSQL DLQ.
+              </p>
+            </div>
+            <Link
+              href="/case-studies#vision-oms-architecture"
+              className="inline-flex items-center gap-1.5 text-xs font-mono text-white hover:text-zinc-300 underline underline-offset-4 shrink-0"
+            >
+              <span>View 5-Phase Comparison</span>
+              <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </Link>
+          </div>
         </AnimatedSection>
       </div>
 

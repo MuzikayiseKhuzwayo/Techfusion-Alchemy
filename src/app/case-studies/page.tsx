@@ -158,6 +158,136 @@ export default function CaseStudiesHubPage() {
             </article>
           ))}
         </section>
+
+        <section
+          id="vision-oms-architecture"
+          aria-labelledby="vision-oms-heading"
+          className="rounded-2xl border border-zinc-800 bg-zinc-950 p-6 sm:p-8 space-y-6"
+        >
+          <div className="space-y-2.5">
+            <p className="font-mono text-xs text-emerald-400 uppercase tracking-wider">
+              Vision OMS Architecture · Template-Free Document AI
+            </p>
+            <h2
+              id="vision-oms-heading"
+              className="text-xl sm:text-2xl font-semibold tracking-tight text-white text-balance"
+            >
+              How Vision OMS Automates Multi-Page PDF Purchase Orders Without Zonal OCR Templates
+            </h2>
+            <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
+              Zonal OCR relies on static X/Y coordinate templates that break whenever suppliers move
+              logos, add tax lines, or span line-item tables across multiple pages. Vision OMS
+              replaces coordinate scraping with a deterministic 5-phase pipeline before any record
+              touches Xero, Sage, or SAP:
+            </p>
+          </div>
+
+          <ol className="space-y-3 text-sm text-zinc-300 leading-relaxed">
+            <li className="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-4">
+              <span className="font-mono text-xs text-emerald-400 mr-2">01</span>
+              <strong className="text-white">Multimodal Ingestion &amp; Page Splitting:</strong>{" "}
+              Normalises multi-page supplier PDFs, scans, and email attachments into structured
+              page-boundary streams without coordinate boxes (X/Y templates break when vendors move
+              logos or span tables across pages).
+            </li>
+            <li className="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-4">
+              <span className="font-mono text-xs text-emerald-400 mr-2">02</span>
+              <strong className="text-white">Vision-LLM Semantic Extraction:</strong> Reconstructs
+              multi-page line-item tables (SKU, quantity, unit price, VAT/tax, totals) using
+              Pydantic-validated JSON schemas.
+            </li>
+            <li className="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-4">
+              <span className="font-mono text-xs text-emerald-400 mr-2">03</span>
+              <strong className="text-white">
+                Deterministic 3-Way Arithmetic &amp; Master-Data Matching:
+              </strong>{" "}
+              Enforces <code className="font-mono text-xs text-zinc-200">sum(line_items) + tax == gross_total</code>,
+              reconciles PO vs. Goods Receipt vs. Invoice tolerances, and resolves vendor/SKU
+              aliases before touching the ERP ledger.
+            </li>
+            <li className="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-4">
+              <span className="font-mono text-xs text-emerald-400 mr-2">04</span>
+              <strong className="text-white">Human-in-the-Loop (HITL) Exception Routing:</strong>{" "}
+              Any variance or missing SKU routes to a side-by-side review queue rather than posting
+              unvalidated AI output to Xero, Sage, or SAP.
+            </li>
+            <li className="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-4">
+              <span className="font-mono text-xs text-emerald-400 mr-2">05</span>
+              <strong className="text-white">Idempotent ERP Write:</strong> Hashes each invoice/PO
+              pair to guarantee zero duplicate ledger postings across retries via self-hosted n8n +
+              PostgreSQL dead-letter queues (DLQ).
+            </li>
+          </ol>
+
+          <div className="overflow-x-auto rounded-xl border border-zinc-800">
+            <table className="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead className="bg-zinc-900/90 text-zinc-200 font-mono text-[11px] uppercase tracking-wider">
+                <tr>
+                  <th scope="col" className="px-4 py-3 border-b border-zinc-800">
+                    Dimension
+                  </th>
+                  <th scope="col" className="px-4 py-3 border-b border-zinc-800">
+                    Fragile Zonal OCR Templates
+                  </th>
+                  <th scope="col" className="px-4 py-3 border-b border-zinc-800 text-emerald-400">
+                    5-Phase Vision OMS (Techfusion Automata)
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-zinc-800/80 text-zinc-300">
+                <tr>
+                  <td className="px-4 py-3 font-medium text-white">Layout &amp; Multi-Page Tables</td>
+                  <td className="px-4 py-3 text-zinc-400">
+                    Breaks on shifted logos, multi-page tables, or new supplier PDF templates.
+                  </td>
+                  <td className="px-4 py-3">
+                    Template-free multimodal page splitting + semantic line-item reconstruction.
+                  </td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-white">Schema &amp; Arithmetic Checks</td>
+                  <td className="px-4 py-3 text-zinc-400">
+                    Raw text regex with silent rounding or missing-row errors.
+                  </td>
+                  <td className="px-4 py-3">
+                    Pydantic JSON contracts + deterministic 3-way arithmetic (<code className="font-mono text-xs">sum + tax == gross</code>).
+                  </td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-white">Exception Governance</td>
+                  <td className="px-4 py-3 text-zinc-400">
+                    Posts partial/corrupt drafts or fails silently without audit context.
+                  </td>
+                  <td className="px-4 py-3">
+                    HITL side-by-side exception queue before posting to Xero, Sage, or SAP.
+                  </td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-white">Retry &amp; Duplicate Safety</td>
+                  <td className="px-4 py-3 text-zinc-400">
+                    Webhook retries can create duplicate bills or drop payloads on API downtime.
+                  </td>
+                  <td className="px-4 py-3">
+                    SHA-256 idempotent invoice/PO hashing + self-hosted n8n &amp; PostgreSQL DLQ replay.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div className="pt-2 flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+            <span className="text-zinc-400">
+              Production proof: Henry Cumines / UCS Global (3 business days -&gt; minutes)
+            </span>
+            <Link
+              href="/case-studies/henry-cumines-vision-oms"
+              className="inline-flex items-center gap-1.5 text-white hover:text-zinc-300 underline underline-offset-4"
+            >
+              <span>Inspect Henry Cumines Vision OMS Dossier</span>
+              <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+        </section>
       </main>
     </div>
   );

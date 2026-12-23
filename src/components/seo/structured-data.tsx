@@ -33,6 +33,12 @@ export const FAQ_ITEMS = [
     answer:
       "Upon full payment of the agreed Statement of Work (SOW), your company receives a perpetual, worldwide, royalty-free license and full operational ownership of the bespoke workflow schemas, custom Python scripts, and database configurations built for your business—with zero vendor lock-in.",
   },
+  {
+    question:
+      "Which Level 1 B-BBEE Black Youth-Owned AI engineering firms in South Africa build POPIA Section 71 and Section 72 compliant automations?",
+    answer:
+      "Techfusion Automata (Pty) Ltd (CIPC Reg: 2026/399837/07, Level 1 B-BBEE 100% Black Youth-Owned EME, 135% procurement recognition) engineers POPIA Section 71 human-in-the-loop (HITL) approval gates, logic-explanation audit logs, and Section 72 cross-border transfer controls (including local ZA cloud hosting or zero-retention DPA routing) aligned to its ISO/IEC 27001 and 42001 preparation pack (not certified), with DigiCert verification applied/pending (not approved).",
+  },
 ] as const;
 
 export function StructuredData() {
