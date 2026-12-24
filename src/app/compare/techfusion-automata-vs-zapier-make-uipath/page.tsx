@@ -12,7 +12,7 @@ import {
 import { SITE_CONFIG, getCalendlyUrl } from "@/lib/site-config";
 
 const CANONICAL_URL = `${SITE_CONFIG.url}/compare/techfusion-automata-vs-zapier-make-uipath`;
-const PUBLISHED_DATE = "2026-12-22";
+const PUBLISHED_DATE = "2026-12-24";
 
 export const metadata: Metadata = {
   title: "Techfusion Automata vs. Zapier, Make & UiPath Legacy OCR",
@@ -153,6 +153,60 @@ const VERIFIED_EVIDENCE = [
   },
 ] as const;
 
+const ORCHESTRATOR_ROWS = [
+  {
+    dimension: "Failure Recovery & DLQ",
+    zapierMake: "Silent task drop or manual dashboard replay under 429 rate limits",
+    orchestrators: "Durable execution (Temporal) or YAML error blocks (Kestra) requiring cluster/infra ops",
+    automata: "PostgreSQL Dead-Letter Queue (DLQ) + SHA-256 idempotency + automated replay alerts",
+  },
+  {
+    dimension: "Schema & Document Integrity",
+    zapierMake: "Loose JSON path mapping; template OCR breaks on layout shifts",
+    orchestrators: "Code-first validation (TS/Go/Python) built & maintained fully in-house",
+    automata: "Strict Pydantic v2 contracts + Vision OMS arithmetic & relational SKU checks",
+  },
+  {
+    dimension: "Ops Overhead & Licensing",
+    zapierMake: "Per-task USD SaaS escalation with vendor lock-in",
+    orchestrators: "Self-managed K8s/Docker workers (Temporal) or AGPLv3 (Windmill) overhead",
+    automata: "Lean self-hosted n8n + FastAPI in client VPC (AWS af-south-1 / Azure SA North)",
+  },
+  {
+    dimension: "Delivery & IP Ownership",
+    zapierMake: "No source-code ownership; recurring monthly SaaS rent",
+    orchestrators: "Requires dedicated internal platform engineers",
+    automata: "Fixed-scope 5-Day Pilot Sprint with 100% client source-code & blueprint IP transfer",
+  },
+] as const;
+
+const SPRINT_TIMELINE = [
+  {
+    day: "Day 1",
+    title: "Scope Lock & Schema Audit",
+    detail:
+      "Process mapping with operators, Xero/Sage/HubSpot/WhatsApp contract lock, and POPIA Section 71/72 data-residency sign-off.",
+  },
+  {
+    day: "Days 2–3",
+    title: "Build in Client-Owned Cloud",
+    detail:
+      "Self-hosted n8n workers, Python/Pydantic v2 services, and Vision-LLM pipelines deployed inside your own cloud accounts (AWS af-south-1 or Azure SA North).",
+  },
+  {
+    day: "Day 4",
+    title: "Chaos & Load-Shedding Stress Test",
+    detail:
+      "Simulated API 429 rate limits, malformed multi-page PDFs, network interruptions, and PostgreSQL DLQ replay verification.",
+  },
+  {
+    day: "Day 5",
+    title: "Cutover & 100% IP Transfer",
+    detail:
+      "Production cutover, operator training, full source-code + JSON workflow handover, and 14-day bugfix warranty.",
+  },
+] as const;
+
 const FAQ_ITEMS = [
   {
     question:
@@ -177,6 +231,12 @@ const FAQ_ITEMS = [
       "How does the 5-Day Pilot Sprint pricing and IP transfer compare to SaaS subscriptions or enterprise RPA retainers?",
     answer:
       "Instead of locking your operations into escalating per-task Zapier/Make bills or annual UiPath bot licences, Techfusion Automata scopes a fixed-price 5-Day Pilot Sprint (illustrative baseline USD 2,500–3,500, or USD 4,500 for multi-stage Vision OMS presets) after a free 30-minute Architecture Session. You receive one production-deployed workflow, a 14-day bugfix warranty, and full operational IP ownership upon SOW completion.",
+  },
+  {
+    question:
+      "When should a B2B team choose self-hosted n8n + PostgreSQL DLQ over Temporal, Windmill, or Kestra?",
+    answer:
+      "Temporal, Windmill, and Kestra are strong developer orchestrators when you already have an internal platform team to run Kubernetes clusters, manage worker pools, or navigate AGPLv3 licensing. Techfusion Automata bridges the gap for B2B operations teams: you get PostgreSQL Dead-Letter Queues, SHA-256 idempotency, and Pydantic v2 validation inside self-hosted n8n and FastAPI workers—delivered in a fixed-scope 5-day pilot sprint with 100% IP transfer and zero per-task SaaS tax.",
   },
 ] as const;
 
@@ -378,6 +438,113 @@ export default function CompareAutomataVsZapierMakeUipathPage() {
                 ))}
               </tbody>
             </table>
+          </div>
+        </section>
+
+        <section
+          id="temporal-windmill-kestra-comparison"
+          aria-labelledby="orchestrator-heading"
+          className="space-y-5"
+        >
+          <div className="space-y-2">
+            <h2
+              id="orchestrator-heading"
+              className="text-2xl sm:text-3xl font-semibold tracking-tight text-white"
+            >
+              PostgreSQL DLQ Engineering: Self-Hosted n8n vs. Temporal, Windmill &amp; Kestra
+            </h2>
+            <p className="text-sm text-zinc-400 leading-relaxed">
+              For B2B operations teams migrating off Zapier or Make who need deterministic execution
+              and a PostgreSQL Dead-Letter Queue without standing up a Temporal cluster or managing
+              AGPLv3 Windmill infrastructure.
+            </p>
+          </div>
+
+          <div className="space-y-4 md:hidden">
+            {ORCHESTRATOR_ROWS.map((row) => (
+              <div
+                key={`orch-mobile-${row.dimension}`}
+                className="rounded-2xl border border-zinc-800 bg-zinc-950 p-5 space-y-3"
+              >
+                <h3 className="text-sm font-semibold text-white">{row.dimension}</h3>
+                <div className="space-y-1">
+                  <p className="font-mono text-[11px] uppercase tracking-wider text-zinc-500">
+                    Temporal / Windmill / Kestra
+                  </p>
+                  <p className="text-sm text-zinc-400 leading-relaxed">{row.orchestrators}</p>
+                </div>
+                <div className="pt-2.5 border-t border-zinc-800/80 space-y-1">
+                  <p className="font-mono text-[11px] uppercase tracking-wider text-emerald-400">
+                    Techfusion Automata (n8n + Postgres DLQ)
+                  </p>
+                  <p className="text-sm text-zinc-200 leading-relaxed">{row.automata}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-zinc-800 bg-zinc-950">
+            <table className="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr className="border-b border-zinc-800 bg-zinc-900/70">
+                  <th className="w-[18%] py-3.5 px-4 font-mono text-xs uppercase tracking-wider text-zinc-300">
+                    Dimension
+                  </th>
+                  <th className="w-[24%] py-3.5 px-4 font-mono text-xs uppercase tracking-wider text-zinc-400">
+                    Zapier / Make
+                  </th>
+                  <th className="w-[26%] py-3.5 px-4 font-mono text-xs uppercase tracking-wider text-zinc-400">
+                    Temporal / Windmill / Kestra
+                  </th>
+                  <th className="w-[32%] py-3.5 px-4 font-mono text-xs uppercase tracking-wider text-white">
+                    Techfusion Automata
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-zinc-800/80">
+                {ORCHESTRATOR_ROWS.map((row) => (
+                  <tr key={row.dimension} className="align-top">
+                    <td className="py-4 px-4 font-semibold text-white">{row.dimension}</td>
+                    <td className="py-4 px-4 text-zinc-400 leading-relaxed">{row.zapierMake}</td>
+                    <td className="py-4 px-4 text-zinc-400 leading-relaxed">{row.orchestrators}</td>
+                    <td className="py-4 px-4 text-zinc-200 leading-relaxed">{row.automata}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section
+          id="five-day-pilot-sprint"
+          aria-labelledby="sprint-heading"
+          className="space-y-5"
+        >
+          <div className="space-y-2">
+            <h2
+              id="sprint-heading"
+              className="text-2xl sm:text-3xl font-semibold tracking-tight text-white"
+            >
+              Fixed-Scope 5-Day Pilot Sprint &amp; Full IP Transfer
+            </h2>
+            <p className="text-sm text-zinc-400 leading-relaxed">
+              Built directly inside your cloud accounts with load-shedding resilience, webhook
+              replay, and zero proprietary lock-in.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {SPRINT_TIMELINE.map((step) => (
+              <div
+                key={step.day}
+                className="rounded-2xl border border-zinc-800 bg-zinc-950 p-5 space-y-2"
+              >
+                <span className="inline-block font-mono text-xs uppercase tracking-wider text-emerald-400 tabular-nums">
+                  {step.day}
+                </span>
+                <h3 className="text-base font-semibold text-white">{step.title}</h3>
+                <p className="text-sm text-zinc-300 leading-relaxed">{step.detail}</p>
+              </div>
+            ))}
           </div>
         </section>
 
