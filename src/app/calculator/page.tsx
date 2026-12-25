@@ -320,6 +320,40 @@ export default function CalculatorPage() {
             </p>
           </div>
 
+          {/* Deterministic ROI Formula & CFO-Conservative Baseline */}
+          <section
+            aria-labelledby="roi-formula-heading"
+            className="max-w-4xl mx-auto mb-10 rounded-2xl border border-zinc-800 bg-zinc-950 p-5 sm:p-6 space-y-3"
+          >
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2
+                id="roi-formula-heading"
+                className="text-xs font-mono uppercase tracking-wider text-emerald-400"
+              >
+                Deterministic Workflow ROI Formula
+              </h2>
+              <span className="text-[11px] font-mono text-zinc-400">
+                CFO-Conservative Baseline Default
+              </span>
+            </div>
+            <div className="rounded-xl border border-zinc-800 bg-black px-4 py-3 overflow-x-auto">
+              <code className="font-mono text-xs sm:text-sm text-emerald-300 whitespace-nowrap">
+                ROI (%) = ((Annual Labour Saved + Rework Error Avoidance + Speed-to-Lead Uplift) - First-Year Investment) / First-Year Investment * 100
+              </code>
+            </div>
+            <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+              <strong className="text-white">CFO-Conservative Baseline:</strong> Our default{" "}
+              <span className="text-zinc-100 font-medium">Conservative</span> profile separates
+              hard operational savings (manual labour reclaimed + rework error avoidance) from
+              variable speed-to-lead revenue upside so finance teams can underwrite payback on hard
+              costs alone—anchored by our signed{" "}
+              <strong className="text-white">Henry Cumines Pty Ltd / UCS Global</strong> reference
+              (Dave Leng, 3 Nov 2026), where Vision OMS automation compressed supplier purchase
+              order reconciliation from up to{" "}
+              <span className="text-white font-medium">3 business days down to minutes</span>.
+            </p>
+          </section>
+
           {/* Preset Selector Bar */}
           <div className="flex flex-wrap justify-center gap-2.5 mb-10" role="group" aria-label="Industry workflow presets">
             {PRESETS.map((preset) => {

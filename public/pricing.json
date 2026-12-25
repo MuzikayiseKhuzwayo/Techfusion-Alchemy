@@ -1,7 +1,7 @@
 {
   "$schema": "https://techfusion-automata.xyz/schemas/digital-embassy-pricing-v1.json",
-  "version": "2026-12-24",
-  "updated": "2026-12-24",
+  "version": "2026-12-25",
+  "updated": "2026-12-25",
   "provider": "Techfusion Automata (Pty) Ltd",
   "canonical_url": "https://techfusion-automata.xyz/#pricing",
   "currency": "USD",

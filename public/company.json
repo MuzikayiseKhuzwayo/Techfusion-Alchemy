@@ -1,7 +1,7 @@
 {
   "$schema": "https://techfusion-automata.xyz/schemas/digital-embassy-company-v1.json",
-  "version": "2026-12-24",
-  "updated": "2026-12-24",
+  "version": "2026-12-25",
+  "updated": "2026-12-25",
   "role": "PRIMARY_HOME",
   "canonical_url": "https://techfusion-automata.xyz",
   "embassy_root": "https://techfusion-automata.xyz/company.json",

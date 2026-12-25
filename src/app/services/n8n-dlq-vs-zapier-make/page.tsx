@@ -13,6 +13,7 @@ import { SITE_CONFIG, getCalendlyUrl } from "@/lib/site-config";
 
 const CANONICAL_URL = `${SITE_CONFIG.url}/services/n8n-dlq-vs-zapier-make`;
 const PUBLISHED_DATE = "2026-12-02";
+const MODIFIED_DATE = "2026-12-25";
 
 export const metadata: Metadata = {
   title: "n8n + Pydantic + Supabase DLQ vs. Zapier & Make",
@@ -43,7 +44,7 @@ export const metadata: Metadata = {
     description:
       "Why B2B revenue and operations teams migrate from brittle no-code zaps to deterministic n8n, Python/Pydantic, and PostgreSQL Dead-Letter Queue pipelines.",
     publishedTime: PUBLISHED_DATE,
-    modifiedTime: PUBLISHED_DATE,
+    modifiedTime: MODIFIED_DATE,
     authors: ["Muzikayise Khuzwayo"],
     images: [
       {
@@ -156,7 +157,7 @@ const PAGE_JSON_LD = {
       description:
         "Architectural comparison of deterministic n8n, Python/Pydantic, and Supabase Dead-Letter Queue (DLQ) pipelines versus Zapier and Make for B2B lead triage and document parsing.",
       datePublished: PUBLISHED_DATE,
-      dateModified: PUBLISHED_DATE,
+      dateModified: MODIFIED_DATE,
       author: { "@id": `${SITE_CONFIG.url}/#muzikayise-khuzwayo` },
       publisher: { "@id": `${SITE_CONFIG.url}/#organization` },
       mainEntityOfPage: CANONICAL_URL,
@@ -199,7 +200,7 @@ export default function N8nDlqVsZapierMakePage() {
           <div className="space-y-4">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-zinc-800 bg-zinc-950 text-xs font-mono text-zinc-300">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" aria-hidden="true" />
-              <span>Architecture Comparison · Updated 2 December 2026</span>
+              <span>Architecture Comparison · Updated 25 December 2026</span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl font-semibold tracking-tight leading-[1.12] text-white text-balance">
@@ -329,6 +330,117 @@ export default function N8nDlqVsZapierMakePage() {
                 ))}
               </tbody>
             </table>
+          </div>
+        </section>
+
+        <section
+          id="postgresql-dlq-architecture"
+          aria-labelledby="dlq-architecture-heading"
+          className="space-y-5"
+        >
+          <div className="space-y-2">
+            <p className="font-mono text-xs text-emerald-400 uppercase tracking-wider">
+              Reference Failover Pattern · PostgreSQL + Pydantic v2
+            </p>
+            <h2
+              id="dlq-architecture-heading"
+              className="text-2xl sm:text-3xl font-semibold tracking-tight text-white"
+            >
+              PostgreSQL <code className="font-mono text-emerald-300">webhook_ledger</code> + Pydantic v2 DLQ Architecture
+            </h2>
+            <p className="text-sm text-zinc-300 leading-relaxed max-w-3xl">
+              To eliminate duplicate webhook executions and silent schema failures in n8n, every
+              inbound event passes through an atomic PostgreSQL ledger, strict Pydantic v2
+              validation, and a lock-safe retry reaper before any payload can reach terminal
+              failure.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-5 space-y-2">
+              <span className="font-mono text-[11px] uppercase tracking-wider text-emerald-400">
+                01 · Atomic Idempotency Lock
+              </span>
+              <h3 className="text-sm font-semibold text-white">
+                ON CONFLICT (idempotency_key)
+              </h3>
+              <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                Every webhook writes a SHA-256{" "}
+                <code className="font-mono text-zinc-100">idempotency_key</code> into{" "}
+                <code className="font-mono text-zinc-100">webhook_ledger</code> with{" "}
+                <code className="font-mono text-zinc-100">ON CONFLICT (idempotency_key) DO NOTHING</code>{" "}
+                so upstream retries never double-execute downstream ERP or CRM mutations.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-5 space-y-2">
+              <span className="font-mono text-[11px] uppercase tracking-wider text-emerald-400">
+                02 · Strict Schema Quarantine
+              </span>
+              <h3 className="text-sm font-semibold text-white">
+                Pydantic v2 ValidationError → QUARANTINED
+              </h3>
+              <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                Malformed payloads or upstream API drift raise a strict Pydantic v2{" "}
+                <code className="font-mono text-zinc-100">ValidationError</code> and transition the
+                ledger row straight to{" "}
+                <code className="font-mono text-zinc-100">QUARANTINED</code> with structured field
+                errors rather than failing silently or burning retries.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-5 space-y-2">
+              <span className="font-mono text-[11px] uppercase tracking-wider text-emerald-400">
+                03 · Lock-Safe Retry Reaper
+              </span>
+              <h3 className="text-sm font-semibold text-white">
+                FOR UPDATE SKIP LOCKED → TERMINAL_DLQ
+              </h3>
+              <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                A scheduled reaper claims transient failures using{" "}
+                <code className="font-mono text-zinc-100">FOR UPDATE SKIP LOCKED</code> with
+                exponential backoff, promoting exhausted events to{" "}
+                <code className="font-mono text-zinc-100">TERMINAL_DLQ</code> with instant
+                Slack/Telegram replay alerts.
+              </p>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-5 space-y-2.5">
+              <p className="font-mono text-[11px] uppercase tracking-wider text-zinc-400">
+                PostgreSQL Ledger &amp; Reaper Query
+              </p>
+              <pre className="rounded-xl border border-zinc-800 bg-black p-4 text-xs font-mono text-zinc-200 overflow-x-auto leading-relaxed">
+{`-- 1. Atomic ingress deduplication
+INSERT INTO webhook_ledger (idempotency_key, payload, status)
+VALUES ($1, $2::jsonb, 'RECEIVED')
+ON CONFLICT (idempotency_key) DO NOTHING;
+
+-- 2. Lock-safe reaper with backoff -> TERMINAL_DLQ
+SELECT id, payload, attempt_count
+FROM webhook_ledger
+WHERE status = 'RETRY_PENDING' AND next_retry_at <= NOW()
+ORDER BY next_retry_at ASC
+LIMIT 25
+FOR UPDATE SKIP LOCKED;`}
+              </pre>
+            </div>
+
+            <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-5 space-y-2.5">
+              <p className="font-mono text-[11px] uppercase tracking-wider text-zinc-400">
+                Pydantic v2 Schema Quarantine Guard
+              </p>
+              <pre className="rounded-xl border border-zinc-800 bg-black p-4 text-xs font-mono text-zinc-200 overflow-x-auto leading-relaxed">
+{`from pydantic import BaseModel, ValidationError
+
+try:
+    event = WebhookPayload.model_validate(raw_body)
+except ValidationError as exc:
+    mark_ledger_status(key, "QUARANTINED", errors=exc.errors())
+    notify_ops_alert(key, "Schema drift quarantined")`}
+              </pre>
+            </div>
           </div>
         </section>
 
